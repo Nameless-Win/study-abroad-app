@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-11-09T08:08:05+00:00",
+ "exportedAt": "2026-11-28T09:02:13+00:00",
  "words": [
   {
    "lang": "zh",
@@ -566,6 +566,33 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "水果",
+   "pron": "shuǐguǒ",
+   "meaning": "Fruit",
+   "topic": "Fruit",
+   "note": "ผลไม้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "猕猴桃",
+   "pron": "míhóutáo",
+   "meaning": "Kiwi fruit",
+   "topic": "Fruit",
+   "note": "กีวี"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "橘子",
+   "pron": "júzi",
+   "meaning": "Tangerine",
+   "topic": "Fruit",
+   "note": "ส้ม (ส้มจีน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "蔬菜",
    "pron": "shūcài",
    "meaning": "Vegetables",
@@ -1070,6 +1097,78 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "可乐",
+   "pron": "kělè",
+   "meaning": "Cola",
+   "topic": "Food & ordering",
+   "note": "โคล่า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "矿泉水",
+   "pron": "kuàngquánshuǐ",
+   "meaning": "Mineral water",
+   "topic": "Food & ordering",
+   "note": "น้ำแร่"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "巧克力",
+   "pron": "qiǎokèlì",
+   "meaning": "Chocolate",
+   "topic": "Food & ordering",
+   "note": "ช็อกโกแลต"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "肉",
+   "pron": "ròu",
+   "meaning": "Meat",
+   "topic": "Food & ordering",
+   "note": "เนื้อสัตว์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "饼干",
+   "pron": "bǐnggān",
+   "meaning": "Biscuit / cookie",
+   "topic": "Food & ordering",
+   "note": "ขนมปังกรอบ, คุกกี้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "蛋糕",
+   "pron": "dàngāo",
+   "meaning": "Cake",
+   "topic": "Food & ordering",
+   "note": "เค้ก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "炒饭",
+   "pron": "chǎofàn",
+   "meaning": "Fried rice",
+   "topic": "Food & ordering",
+   "note": "ข้าวผัด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "苦",
+   "pron": "kǔ",
+   "meaning": "Bitter",
+   "topic": "Food & ordering",
+   "note": "ขม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "中国",
    "pron": "Zhōngguó",
    "meaning": "China",
@@ -1394,6 +1493,15 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "十万",
+   "pron": "shíwàn",
+   "meaning": "Hundred thousand",
+   "topic": "Numbers",
+   "note": "แสน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "头",
    "pron": "tóu",
    "meaning": "Head",
@@ -1522,9 +1630,9 @@
    "kind": "word",
    "text": "口",
    "pron": "kǒu",
-   "meaning": "Mouth (in words like 入口, 人口)",
+   "meaning": "Mouth / measure word for family members (六口人)",
    "topic": "Body",
-   "note": "ปาก"
+   "note": "ปาก, คน (ลักษณนามสมาชิกครอบครัว)"
   },
   {
    "lang": "zh",
@@ -1772,11 +1880,146 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "点",
+   "pron": "diǎn",
+   "meaning": "O'clock / a little / dot",
+   "topic": "Time",
+   "note": "นาฬิกา (โมง), นิดหน่อย, จุด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "半",
+   "pron": "bàn",
+   "meaning": "Half / half past",
+   "topic": "Time",
+   "note": "ครึ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "时间",
+   "pron": "shíjiān",
+   "meaning": "Time (how long)",
+   "topic": "Time",
+   "note": "เวลา"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "末",
+   "pron": "mò",
+   "meaning": "End / tip (周末)",
+   "topic": "Time",
+   "note": "ปลาย, ท้าย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "上午",
+   "pron": "shàngwǔ",
+   "meaning": "Morning (before noon)",
+   "topic": "Time",
+   "note": "ตอนเช้า (ก่อนเที่ยง)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "后天",
+   "pron": "hòutiān",
+   "meaning": "Day after tomorrow",
+   "topic": "Time",
+   "note": "มะรืนนี้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "前天",
+   "pron": "qiántiān",
+   "meaning": "Day before yesterday",
+   "topic": "Time",
+   "note": "เมื่อวานซืน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "星期二",
+   "pron": "xīngqī'èr",
+   "meaning": "Tuesday",
+   "topic": "Time",
+   "note": "วันอังคาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "星期四",
+   "pron": "xīngqīsì",
+   "meaning": "Thursday",
+   "topic": "Time",
+   "note": "วันพฤหัสบดี"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "星期五",
+   "pron": "xīngqīwǔ",
+   "meaning": "Friday",
+   "topic": "Time",
+   "note": "วันศุกร์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "星期六",
+   "pron": "xīngqīliù",
+   "meaning": "Saturday",
+   "topic": "Time",
+   "note": "วันเสาร์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "以后",
+   "pron": "yǐhòu",
+   "meaning": "After / later",
+   "topic": "Time",
+   "note": "หลังจาก, ต่อไป"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "每天",
+   "pron": "měi tiān",
+   "meaning": "Every day",
+   "topic": "Time",
+   "note": "ทุกวัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "有时候",
+   "pron": "yǒushíhou",
+   "meaning": "Sometimes",
+   "topic": "Time",
+   "note": "บางครั้ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "平时",
+   "pron": "píngshí",
+   "meaning": "Usually / normal times",
+   "topic": "Time",
+   "note": "ปกติ, ตามปกติ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "家",
    "pron": "jiā",
-   "meaning": "Home",
+   "meaning": "Home / family (measure word for shops, companies: 一家医院)",
    "topic": "Places",
-   "note": "บ้าน"
+   "note": "บ้าน, ครอบครัว, ร้าน (ลักษณนาม)"
   },
   {
    "lang": "zh",
@@ -1930,6 +2173,123 @@
    "meaning": "Station / bus stop",
    "topic": "Places",
    "note": "สถานี, ป้ายรถ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "楼",
+   "pron": "lóu",
+   "meaning": "Building / floor",
+   "topic": "Places",
+   "note": "ตึก, ชั้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "体育馆",
+   "pron": "tǐyùguǎn",
+   "meaning": "Gym / stadium",
+   "topic": "Places",
+   "note": "โรงยิม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "运动场",
+   "pron": "yùndòngchǎng",
+   "meaning": "Sports ground",
+   "topic": "Places",
+   "note": "สนามกีฬา"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "卫生间",
+   "pron": "wèishēngjiān",
+   "meaning": "Toilet / washroom",
+   "topic": "Places",
+   "note": "ห้องน้ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "邮局",
+   "pron": "yóujú",
+   "meaning": "Post office",
+   "topic": "Places",
+   "note": "ไปรษณีย์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "城市",
+   "pron": "chéngshì",
+   "meaning": "City",
+   "topic": "Places",
+   "note": "เมือง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "茶馆",
+   "pron": "cháguǎn",
+   "meaning": "Teahouse",
+   "topic": "Places",
+   "note": "ร้านน้ำชา"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "进口",
+   "pron": "jìnkǒu",
+   "meaning": "Entrance / import",
+   "topic": "Places",
+   "note": "ทางเข้า, นำเข้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "出口",
+   "pron": "chūkǒu",
+   "meaning": "Exit / export",
+   "topic": "Places",
+   "note": "ทางออก, ส่งออก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "商场",
+   "pron": "shāngchǎng",
+   "meaning": "Department store / mall",
+   "topic": "Places",
+   "note": "ห้างสรรพสินค้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "教学楼",
+   "pron": "jiàoxuélóu",
+   "meaning": "Classroom building",
+   "topic": "Places",
+   "note": "อาคารเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "食堂",
+   "pron": "shítáng",
+   "meaning": "Canteen",
+   "topic": "Places",
+   "note": "โรงอาหาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "公司",
+   "pron": "gōngsī",
+   "meaning": "Company",
+   "topic": "Places",
+   "note": "บริษัท"
   },
   {
    "lang": "zh",
@@ -2204,6 +2564,42 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "英文",
+   "pron": "Yīngwén",
+   "meaning": "English (language)",
+   "topic": "School",
+   "note": "ภาษาอังกฤษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "教学",
+   "pron": "jiàoxué",
+   "meaning": "Teach / teaching",
+   "topic": "School",
+   "note": "การสอน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "中文",
+   "pron": "Zhōngwén",
+   "meaning": "Chinese (language)",
+   "topic": "School",
+   "note": "ภาษาจีน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "同屋",
+   "pron": "tóngwū",
+   "meaning": "Roommate",
+   "topic": "School",
+   "note": "รูมเมท"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "对不起",
    "pron": "duìbuqǐ",
    "meaning": "Sorry",
@@ -2357,6 +2753,24 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "喂",
+   "pron": "wèi",
+   "meaning": "Hello (on the phone)",
+   "topic": "Greetings",
+   "note": "ฮัลโหล"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "客气",
+   "pron": "kèqi",
+   "meaning": "Polite",
+   "topic": "Greetings",
+   "note": "เกรงใจ, สุภาพ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "医生",
    "pron": "yīshēng",
    "meaning": "Doctor",
@@ -2470,6 +2884,60 @@
    "meaning": "Worker",
    "topic": "People",
    "note": "คนงาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "大家",
+   "pron": "dàjiā",
+   "meaning": "Everyone",
+   "topic": "People",
+   "note": "ทุกคน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "大学生",
+   "pron": "dàxuéshēng",
+   "meaning": "University student",
+   "topic": "People",
+   "note": "นักศึกษามหาวิทยาลัย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "职员",
+   "pron": "zhíyuán",
+   "meaning": "Office worker / staff",
+   "topic": "People",
+   "note": "พนักงาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "农民",
+   "pron": "nóngmín",
+   "meaning": "Farmer",
+   "topic": "People",
+   "note": "ชาวนา, เกษตรกร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "护士",
+   "pron": "hùshi",
+   "meaning": "Nurse",
+   "topic": "People",
+   "note": "พยาบาล"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "警察",
+   "pron": "jǐngchá",
+   "meaning": "Police officer",
+   "topic": "People",
+   "note": "ตำรวจ"
   },
   {
    "lang": "zh",
@@ -2852,6 +3320,105 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "一定",
+   "pron": "yídìng",
+   "meaning": "Definitely / must",
+   "topic": "Little words",
+   "note": "ต้อง, แน่นอน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "不是",
+   "pron": "bú shì",
+   "meaning": "Is not / fault",
+   "topic": "Little words",
+   "note": "ไม่ใช่, ความผิด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "不会",
+   "pron": "bú huì",
+   "meaning": "Can't / won't",
+   "topic": "Little words",
+   "note": "ไม่เป็น, ไม่น่าจะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "些",
+   "pron": "xiē",
+   "meaning": "Some / a few",
+   "topic": "Little words",
+   "note": "บ้าง, จำนวนหนึ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "吧",
+   "pron": "ba",
+   "meaning": "Particle for a suggestion (我们走吧)",
+   "topic": "Little words",
+   "note": "คำลงท้ายชักชวน (เถอะ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "就",
+   "pron": "jiù",
+   "meaning": "Exactly / right (就在那儿) / then",
+   "topic": "Little words",
+   "note": "ก็, เลย, ตรงนั้นเลย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "还",
+   "pron": "hái",
+   "meaning": "Also / still",
+   "topic": "Little words",
+   "note": "ยัง, อีกด้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "然后",
+   "pron": "ránhòu",
+   "meaning": "Then / after that",
+   "topic": "Little words",
+   "note": "จากนั้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "从",
+   "pron": "cóng",
+   "meaning": "From (从…到…)",
+   "topic": "Little words",
+   "note": "จาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "到",
+   "pron": "dào",
+   "meaning": "To / until / arrive",
+   "topic": "Little words",
+   "note": "ถึง, จนถึง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "还是",
+   "pron": "háishi",
+   "meaning": "Or (in questions) / still",
+   "topic": "Little words",
+   "note": "หรือ (ในคำถาม), ยังคง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "休息",
    "pron": "xiūxi",
    "meaning": "Rest",
@@ -3104,6 +3671,357 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "用",
+   "pron": "yòng",
+   "meaning": "Use / need",
+   "topic": "Actions",
+   "note": "ใช้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "不用",
+   "pron": "búyòng",
+   "meaning": "No need to",
+   "topic": "Actions",
+   "note": "ไม่ต้อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "给",
+   "pron": "gěi",
+   "meaning": "Give / for, to",
+   "topic": "Actions",
+   "note": "ให้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "住",
+   "pron": "zhù",
+   "meaning": "Live / stay",
+   "topic": "Actions",
+   "note": "อาศัย, พัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "回",
+   "pron": "huí",
+   "meaning": "Return / go back",
+   "topic": "Actions",
+   "note": "กลับ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "吃饭",
+   "pron": "chī fàn",
+   "meaning": "Eat (a meal)",
+   "topic": "Actions",
+   "note": "กินข้าว"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "睡觉",
+   "pron": "shuì jiào",
+   "meaning": "Sleep",
+   "topic": "Actions",
+   "note": "นอนหลับ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "打",
+   "pron": "dǎ",
+   "meaning": "Hit / play / make (a call)",
+   "topic": "Actions",
+   "note": "ตี, เล่น, โทร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "打电话",
+   "pron": "dǎ diànhuà",
+   "meaning": "Make a phone call",
+   "topic": "Actions",
+   "note": "โทรศัพท์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "做饭",
+   "pron": "zuò fàn",
+   "meaning": "Cook (a meal)",
+   "topic": "Actions",
+   "note": "ทำอาหาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "进",
+   "pron": "jìn",
+   "meaning": "Enter / come in",
+   "topic": "Actions",
+   "note": "เข้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "出",
+   "pron": "chū",
+   "meaning": "Go out / come out",
+   "topic": "Actions",
+   "note": "ออก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "飞",
+   "pron": "fēi",
+   "meaning": "Fly",
+   "topic": "Actions",
+   "note": "บิน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "听",
+   "pron": "tīng",
+   "meaning": "Listen / hear",
+   "topic": "Actions",
+   "note": "ฟัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "听说",
+   "pron": "tīngshuō",
+   "meaning": "Hear that / be told",
+   "topic": "Actions",
+   "note": "ได้ยินมาว่า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "认识",
+   "pron": "rènshi",
+   "meaning": "Know (a person) / recognise",
+   "topic": "Actions",
+   "note": "รู้จัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "知道",
+   "pron": "zhīdao",
+   "meaning": "Know (a fact)",
+   "topic": "Actions",
+   "note": "รู้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "爱",
+   "pron": "ài",
+   "meaning": "Love",
+   "topic": "Actions",
+   "note": "รัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "觉得",
+   "pron": "juéde",
+   "meaning": "Feel / think",
+   "topic": "Actions",
+   "note": "รู้สึก, คิดว่า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "准备",
+   "pron": "zhǔnbèi",
+   "meaning": "Prepare / plan to",
+   "topic": "Actions",
+   "note": "เตรียม, เตรียมจะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "安排",
+   "pron": "ānpái",
+   "meaning": "Arrangement / plan / arrange",
+   "topic": "Actions",
+   "note": "การจัดการ, กำหนดการ, จัด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "起床",
+   "pron": "qǐ chuáng",
+   "meaning": "Get up",
+   "topic": "Actions",
+   "note": "ตื่นนอน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "洗",
+   "pron": "xǐ",
+   "meaning": "Wash",
+   "topic": "Actions",
+   "note": "ล้าง, ซัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "洗澡",
+   "pron": "xǐ zǎo",
+   "meaning": "Take a shower / bath",
+   "topic": "Actions",
+   "note": "อาบน้ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "开始",
+   "pron": "kāishǐ",
+   "meaning": "Begin / start",
+   "topic": "Actions",
+   "note": "เริ่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "关",
+   "pron": "guān",
+   "meaning": "Close / turn off",
+   "topic": "Actions",
+   "note": "ปิด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "见面",
+   "pron": "jiàn miàn",
+   "meaning": "Meet",
+   "topic": "Actions",
+   "note": "พบกัน, เจอกัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "差",
+   "pron": "chà",
+   "meaning": "Lack / to (time: 差五分八点)",
+   "topic": "Actions",
+   "note": "ขาด, อีก...จะถึง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "上网",
+   "pron": "shàng wǎng",
+   "meaning": "Go online",
+   "topic": "Actions",
+   "note": "เล่นอินเทอร์เน็ต"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "下课",
+   "pron": "xià kè",
+   "meaning": "Class is over",
+   "topic": "Actions",
+   "note": "เลิกเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "游泳",
+   "pron": "yóuyǒng",
+   "meaning": "Swim",
+   "topic": "Actions",
+   "note": "ว่ายน้ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "跑步",
+   "pron": "pǎo bù",
+   "meaning": "Run / jog",
+   "topic": "Actions",
+   "note": "วิ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "打球",
+   "pron": "dǎ qiú",
+   "meaning": "Play a ball game",
+   "topic": "Actions",
+   "note": "เล่นบอล"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "爬",
+   "pron": "pá",
+   "meaning": "Climb",
+   "topic": "Actions",
+   "note": "ปีน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "爬山",
+   "pron": "pá shān",
+   "meaning": "Climb a mountain",
+   "topic": "Actions",
+   "note": "ปีนเขา"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "呼吸",
+   "pron": "hūxī",
+   "meaning": "Breathe",
+   "topic": "Actions",
+   "note": "หายใจ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "出发",
+   "pron": "chūfā",
+   "meaning": "Set off",
+   "topic": "Actions",
+   "note": "ออกเดินทาง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "上班",
+   "pron": "shàng bān",
+   "meaning": "Go to work",
+   "topic": "Actions",
+   "note": "ไปทำงาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "聊天儿",
+   "pron": "liáo tiānr",
+   "meaning": "Chat",
+   "topic": "Actions",
+   "note": "คุยเล่น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "漂亮",
    "pron": "piàoliang",
    "meaning": "Beautiful / pretty",
@@ -3145,6 +4063,132 @@
    "meaning": "High / tall",
    "topic": "Describing",
    "note": "สูง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "真",
+   "pron": "zhēn",
+   "meaning": "Really / real (真贵!)",
+   "topic": "Describing",
+   "note": "จริง ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "特别",
+   "pron": "tèbié",
+   "meaning": "Especially / special",
+   "topic": "Describing",
+   "note": "เป็นพิเศษ, พิเศษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "甜",
+   "pron": "tián",
+   "meaning": "Sweet",
+   "topic": "Describing",
+   "note": "หวาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "忙",
+   "pron": "máng",
+   "meaning": "Busy",
+   "topic": "Describing",
+   "note": "ยุ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "累",
+   "pron": "lèi",
+   "meaning": "Tired",
+   "topic": "Describing",
+   "note": "เหนื่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "高兴",
+   "pron": "gāoxìng",
+   "meaning": "Happy / glad",
+   "topic": "Describing",
+   "note": "ดีใจ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "饿",
+   "pron": "è",
+   "meaning": "Hungry",
+   "topic": "Describing",
+   "note": "หิว"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "渴",
+   "pron": "kě",
+   "meaning": "Thirsty",
+   "topic": "Describing",
+   "note": "กระหายน้ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "困",
+   "pron": "kùn",
+   "meaning": "Sleepy / trapped",
+   "topic": "Describing",
+   "note": "ง่วง, ติดอยู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "错",
+   "pron": "cuò",
+   "meaning": "Wrong / fault",
+   "topic": "Describing",
+   "note": "ผิด, ความผิด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "新鲜",
+   "pron": "xīnxiān",
+   "meaning": "Fresh",
+   "topic": "Describing",
+   "note": "สด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "非常",
+   "pron": "fēicháng",
+   "meaning": "Very / extremely",
+   "topic": "Describing",
+   "note": "มาก, อย่างยิ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "远",
+   "pron": "yuǎn",
+   "meaning": "Far",
+   "topic": "Describing",
+   "note": "ไกล"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "快乐",
+   "pron": "kuàilè",
+   "meaning": "Happy / joyful (生日快乐)",
+   "topic": "Describing",
+   "note": "มีความสุข"
   },
   {
    "lang": "zh",
@@ -3392,6 +4436,114 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "前边",
+   "pron": "qiánbian",
+   "meaning": "In front",
+   "topic": "Directions",
+   "note": "ข้างหน้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "后边",
+   "pron": "hòubian",
+   "meaning": "Behind",
+   "topic": "Directions",
+   "note": "ข้างหลัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "上边",
+   "pron": "shàngbian",
+   "meaning": "On top / above",
+   "topic": "Directions",
+   "note": "ข้างบน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "里边",
+   "pron": "lǐbian",
+   "meaning": "Inside",
+   "topic": "Directions",
+   "note": "ข้างใน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "外边",
+   "pron": "wàibian",
+   "meaning": "Outside",
+   "topic": "Directions",
+   "note": "ข้างนอก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "旁边",
+   "pron": "pángbiān",
+   "meaning": "Next to / beside",
+   "topic": "Directions",
+   "note": "ข้าง ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "东边",
+   "pron": "dōngbian",
+   "meaning": "East side",
+   "topic": "Directions",
+   "note": "ทางทิศตะวันออก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "南边",
+   "pron": "nánbian",
+   "meaning": "South side",
+   "topic": "Directions",
+   "note": "ทางทิศใต้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "西边",
+   "pron": "xībian",
+   "meaning": "West side",
+   "topic": "Directions",
+   "note": "ทางทิศตะวันตก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "北边",
+   "pron": "běibian",
+   "meaning": "North side",
+   "topic": "Directions",
+   "note": "ทางทิศเหนือ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "这里",
+   "pron": "zhèli",
+   "meaning": "Here",
+   "topic": "Directions",
+   "note": "ที่นี่"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "那里",
+   "pron": "nàli",
+   "meaning": "There",
+   "topic": "Directions",
+   "note": "ที่นั่น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "个",
    "pron": "gè",
    "meaning": "General measure word",
@@ -3442,6 +4594,303 @@
    "meaning": "Once (all the way through)",
    "topic": "Measure words",
    "note": "หนึ่งรอบ, หนึ่งครั้ง (ตั้งแต่ต้นจนจบ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "双",
+   "pron": "shuāng",
+   "meaning": "Pair (一双鞋, 一双筷子)",
+   "topic": "Measure words",
+   "note": "คู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "斤",
+   "pron": "jīn",
+   "meaning": "Jin, half a kilo (一斤苹果)",
+   "topic": "Measure words",
+   "note": "ชั่ง (ครึ่งกิโลกรัม)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "公斤",
+   "pron": "gōngjīn",
+   "meaning": "Kilogram",
+   "topic": "Measure words",
+   "note": "กิโลกรัม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "元",
+   "pron": "yuán",
+   "meaning": "Yuan (written)",
+   "topic": "Measure words",
+   "note": "หยวน (ภาษาเขียน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "角",
+   "pron": "jiǎo",
+   "meaning": "Jiao, 0.1 yuan (written)",
+   "topic": "Measure words",
+   "note": "เจี่ยว (0.1 หยวน, ภาษาเขียน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "毛",
+   "pron": "máo",
+   "meaning": "Mao, 0.1 yuan (spoken)",
+   "topic": "Measure words",
+   "note": "เหมา (0.1 หยวน, ภาษาพูด)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "分",
+   "pron": "fēn",
+   "meaning": "Fen, 0.01 yuan / minute / divide",
+   "topic": "Measure words",
+   "note": "เฟิน (0.01 หยวน), นาที, แบ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "种",
+   "pron": "zhǒng",
+   "meaning": "Kind / type (这种梨)",
+   "topic": "Measure words",
+   "note": "ชนิด, แบบ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "部",
+   "pron": "bù",
+   "meaning": "Measure word for phones, films, machines (一部手机)",
+   "topic": "Measure words",
+   "note": "เครื่อง, เรื่อง (โทรศัพท์, ภาพยนตร์)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "台",
+   "pron": "tái",
+   "meaning": "Measure word for machines (一台电脑)",
+   "topic": "Measure words",
+   "note": "เครื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "杯",
+   "pron": "bēi",
+   "meaning": "Cup / glass of (一杯咖啡)",
+   "topic": "Measure words",
+   "note": "แก้ว (ลักษณนาม)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "瓶",
+   "pron": "píng",
+   "meaning": "Bottle of (一瓶啤酒)",
+   "topic": "Measure words",
+   "note": "ขวด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "袋",
+   "pron": "dài",
+   "meaning": "Bag of (一袋牛奶)",
+   "topic": "Measure words",
+   "note": "ถุง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "盒",
+   "pron": "hé",
+   "meaning": "Box of (一盒牛奶)",
+   "topic": "Measure words",
+   "note": "กล่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "件",
+   "pron": "jiàn",
+   "meaning": "Measure word for clothes, gifts, matters (一件衣服)",
+   "topic": "Measure words",
+   "note": "ตัว, ชิ้น, เรื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "只",
+   "pron": "zhī",
+   "meaning": "Measure word for animals / one of a pair (一只狗)",
+   "topic": "Measure words",
+   "note": "ตัว (สัตว์), ข้าง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "辆",
+   "pron": "liàng",
+   "meaning": "Measure word for vehicles (一辆车)",
+   "topic": "Measure words",
+   "note": "คัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "条",
+   "pron": "tiáo",
+   "meaning": "Measure word for long thin things: rivers, fish, trousers (一条河)",
+   "topic": "Measure words",
+   "note": "สาย, ตัว, ตัว (ของยาว เช่น แม่น้ำ ปลา กางเกง)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "张",
+   "pron": "zhāng",
+   "meaning": "Measure word for flat things: tickets, paper, tables (一张票)",
+   "topic": "Measure words",
+   "note": "ใบ, แผ่น, ตัว (ของแบน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "支",
+   "pron": "zhī",
+   "meaning": "Measure word for pens and sticks (一支笔)",
+   "topic": "Measure words",
+   "note": "ด้าม, แท่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "根",
+   "pron": "gēn",
+   "meaning": "Measure word for thin sticks: straws, bananas (一根吸管)",
+   "topic": "Measure words",
+   "note": "อัน, ท่อน (ของเรียวยาว)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "团",
+   "pron": "tuán",
+   "meaning": "Ball / lump of (一团线)",
+   "topic": "Measure words",
+   "note": "ก้อน, ม้วน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "颗",
+   "pron": "kē",
+   "meaning": "Measure word for small round things: teeth, stars (一颗牙)",
+   "topic": "Measure words",
+   "note": "เม็ด, ซี่, ดวง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "粒",
+   "pron": "lì",
+   "meaning": "Grain of (一粒米)",
+   "topic": "Measure words",
+   "note": "เม็ด (ของเล็ก ๆ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "堆",
+   "pron": "duī",
+   "meaning": "Pile / heap of (一堆瓦砾)",
+   "topic": "Measure words",
+   "note": "กอง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "扇",
+   "pron": "shàn",
+   "meaning": "Measure word for doors and windows (一扇门)",
+   "topic": "Measure words",
+   "note": "บาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "组",
+   "pron": "zǔ",
+   "meaning": "Group (两人一组)",
+   "topic": "Measure words",
+   "note": "กลุ่ม (ลักษณนาม)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "刻",
+   "pron": "kè",
+   "meaning": "Quarter of an hour (差一刻八点)",
+   "topic": "Measure words",
+   "note": "สิบห้านาที"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "一下",
+   "pron": "yíxià",
+   "meaning": "A little / once (after a verb: 休息一下)",
+   "topic": "Measure words",
+   "note": "สักหน่อย, สักครั้ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "盘",
+   "pron": "pán",
+   "meaning": "Plate of (一盘饺子)",
+   "topic": "Measure words",
+   "note": "จาน (ลักษณนาม)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "份",
+   "pron": "fèn",
+   "meaning": "Portion / set of (一份牛肉炒饭)",
+   "topic": "Measure words",
+   "note": "ชุด, ที่ (อาหาร)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "群",
+   "pron": "qún",
+   "meaning": "Group / flock of (一群羊)",
+   "topic": "Measure words",
+   "note": "ฝูง, กลุ่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "顶",
+   "pron": "dǐng",
+   "meaning": "Measure word for hats (一顶帽子)",
+   "topic": "Measure words",
+   "note": "ใบ (หมวก)"
   },
   {
    "lang": "zh",
@@ -3550,6 +4999,555 @@
    "meaning": "Sound / voice",
    "topic": "Things",
    "note": "เสียง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "床",
+   "pron": "chuáng",
+   "meaning": "Bed",
+   "topic": "Things",
+   "note": "เตียง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "被子",
+   "pron": "bèizi",
+   "meaning": "Quilt / blanket",
+   "topic": "Things",
+   "note": "ผ้าห่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "枕头",
+   "pron": "zhěntou",
+   "meaning": "Pillow",
+   "topic": "Things",
+   "note": "หมอน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "木头",
+   "pron": "mùtou",
+   "meaning": "Wood / log",
+   "topic": "Things",
+   "note": "ไม้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "石头",
+   "pron": "shítou",
+   "meaning": "Stone / rock",
+   "topic": "Things",
+   "note": "หิน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "电视",
+   "pron": "diànshì",
+   "meaning": "TV",
+   "topic": "Things",
+   "note": "โทรทัศน์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "电影",
+   "pron": "diànyǐng",
+   "meaning": "Film / movie",
+   "topic": "Things",
+   "note": "ภาพยนตร์, หนัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "机",
+   "pron": "jī",
+   "meaning": "Machine (in 飞机, 手机)",
+   "topic": "Things",
+   "note": "เครื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "电子",
+   "pron": "diànzǐ",
+   "meaning": "Electron / electronic",
+   "topic": "Things",
+   "note": "อิเล็กทรอนิกส์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "电子词典",
+   "pron": "diànzǐ cídiǎn",
+   "meaning": "Electronic dictionary",
+   "topic": "Things",
+   "note": "พจนานุกรมอิเล็กทรอนิกส์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "书包",
+   "pron": "shūbāo",
+   "meaning": "Schoolbag",
+   "topic": "Things",
+   "note": "กระเป๋านักเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "报纸",
+   "pron": "bàozhǐ",
+   "meaning": "Newspaper",
+   "topic": "Things",
+   "note": "หนังสือพิมพ์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "杂志",
+   "pron": "zázhì",
+   "meaning": "Magazine",
+   "topic": "Things",
+   "note": "นิตยสาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "号码",
+   "pron": "hàomǎ",
+   "meaning": "Number (phone, room)",
+   "topic": "Things",
+   "note": "หมายเลข"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "事",
+   "pron": "shì",
+   "meaning": "Matter / thing to do",
+   "topic": "Things",
+   "note": "เรื่อง, ธุระ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "票",
+   "pron": "piào",
+   "meaning": "Ticket",
+   "topic": "Things",
+   "note": "ตั๋ว"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "礼物",
+   "pron": "lǐwù",
+   "meaning": "Gift / present",
+   "topic": "Things",
+   "note": "ของขวัญ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "筷子",
+   "pron": "kuàizi",
+   "meaning": "Chopsticks",
+   "topic": "Things",
+   "note": "ตะเกียบ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "碗",
+   "pron": "wǎn",
+   "meaning": "Bowl / bowl of (一碗米饭)",
+   "topic": "Things",
+   "note": "ชาม, ถ้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "纸",
+   "pron": "zhǐ",
+   "meaning": "Paper",
+   "topic": "Things",
+   "note": "กระดาษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "地图",
+   "pron": "dìtú",
+   "meaning": "Map",
+   "topic": "Things",
+   "note": "แผนที่"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "画儿",
+   "pron": "huàr",
+   "meaning": "Painting / drawing",
+   "topic": "Things",
+   "note": "ภาพวาด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "卡",
+   "pron": "kǎ",
+   "meaning": "Card",
+   "topic": "Things",
+   "note": "บัตร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "光盘",
+   "pron": "guāngpán",
+   "meaning": "CD / disc",
+   "topic": "Things",
+   "note": "แผ่นซีดี"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "路",
+   "pron": "lù",
+   "meaning": "Road",
+   "topic": "Things",
+   "note": "ถนน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "电视机",
+   "pron": "diànshìjī",
+   "meaning": "TV set",
+   "topic": "Things",
+   "note": "เครื่องโทรทัศน์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "洗衣机",
+   "pron": "xǐyījī",
+   "meaning": "Washing machine",
+   "topic": "Things",
+   "note": "เครื่องซักผ้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "空调",
+   "pron": "kōngtiáo",
+   "meaning": "Air conditioner",
+   "topic": "Things",
+   "note": "แอร์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "笔记本电脑",
+   "pron": "bǐjìběn diànnǎo",
+   "meaning": "Laptop",
+   "topic": "Things",
+   "note": "โน้ตบุ๊ก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "剪刀",
+   "pron": "jiǎndāo",
+   "meaning": "Scissors",
+   "topic": "Things",
+   "note": "กรรไกร"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "毛巾",
+   "pron": "máojīn",
+   "meaning": "Towel",
+   "topic": "Things",
+   "note": "ผ้าขนหนู"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "人民币",
+   "pron": "Rénmínbì",
+   "meaning": "RMB, Chinese money",
+   "topic": "Shopping",
+   "note": "เงินหยวน (เหรินหมินปี้)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "多少钱",
+   "pron": "duōshao qián",
+   "meaning": "How much (money)?",
+   "topic": "Shopping",
+   "note": "เท่าไร (ราคา)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "一共",
+   "pron": "yígòng",
+   "meaning": "Altogether / in all",
+   "topic": "Shopping",
+   "note": "ทั้งหมด, รวม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "贵",
+   "pron": "guì",
+   "meaning": "Expensive",
+   "topic": "Shopping",
+   "note": "แพง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "便宜",
+   "pron": "piányi",
+   "meaning": "Cheap",
+   "topic": "Shopping",
+   "note": "ถูก (ราคา)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "营业员",
+   "pron": "yíngyèyuán",
+   "meaning": "Shop assistant",
+   "topic": "Shopping",
+   "note": "พนักงานขาย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "找",
+   "pron": "zhǎo",
+   "meaning": "Look for / give change (找你三块)",
+   "topic": "Shopping",
+   "note": "หา, ทอนเงิน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "要",
+   "pron": "yào",
+   "meaning": "Want / need / will",
+   "topic": "Shopping",
+   "note": "ต้องการ, เอา, จะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "不要",
+   "pron": "búyào",
+   "meaning": "Don't want / don't (do)",
+   "topic": "Shopping",
+   "note": "ไม่เอา, อย่า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "需要",
+   "pron": "xūyào",
+   "meaning": "Need",
+   "topic": "Shopping",
+   "note": "ต้องการ, จำเป็น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "裤子",
+   "pron": "kùzi",
+   "meaning": "Trousers / pants",
+   "topic": "Clothes",
+   "note": "กางเกง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "短裤",
+   "pron": "duǎnkù",
+   "meaning": "Shorts",
+   "topic": "Clothes",
+   "note": "กางเกงขาสั้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "裙子",
+   "pron": "qúnzi",
+   "meaning": "Skirt",
+   "topic": "Clothes",
+   "note": "กระโปรง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "帽子",
+   "pron": "màozi",
+   "meaning": "Hat / cap",
+   "topic": "Clothes",
+   "note": "หมวก"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "鞋",
+   "pron": "xié",
+   "meaning": "Shoes",
+   "topic": "Clothes",
+   "note": "รองเท้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "袜子",
+   "pron": "wàzi",
+   "meaning": "Socks",
+   "topic": "Clothes",
+   "note": "ถุงเท้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "T恤衫",
+   "pron": "T xùshān",
+   "meaning": "T-shirt",
+   "topic": "Clothes",
+   "note": "เสื้อยืด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "衬衫",
+   "pron": "chènshān",
+   "meaning": "Shirt",
+   "topic": "Clothes",
+   "note": "เสื้อเชิ้ต"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "毛衣",
+   "pron": "máoyī",
+   "meaning": "Sweater",
+   "topic": "Clothes",
+   "note": "เสื้อไหมพรม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "棉衣",
+   "pron": "miányī",
+   "meaning": "Padded cotton jacket",
+   "topic": "Clothes",
+   "note": "เสื้อบุนวม"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "围巾",
+   "pron": "wéijīn",
+   "meaning": "Scarf",
+   "topic": "Clothes",
+   "note": "ผ้าพันคอ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "领带",
+   "pron": "lǐngdài",
+   "meaning": "Tie",
+   "topic": "Clothes",
+   "note": "เนกไท"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "木",
+   "pron": "mù",
+   "meaning": "Tree / wood",
+   "topic": "Nature",
+   "note": "ต้นไม้, ไม้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "树",
+   "pron": "shù",
+   "meaning": "Tree",
+   "topic": "Nature",
+   "note": "ต้นไม้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "花",
+   "pron": "huā",
+   "meaning": "Flower",
+   "topic": "Nature",
+   "note": "ดอกไม้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "河",
+   "pron": "hé",
+   "meaning": "River",
+   "topic": "Nature",
+   "note": "แม่น้ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "风景",
+   "pron": "fēngjǐng",
+   "meaning": "Scenery",
+   "topic": "Nature",
+   "note": "ทิวทัศน์"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "空气",
+   "pron": "kōngqì",
+   "meaning": "Air",
+   "topic": "Nature",
+   "note": "อากาศ (ที่หายใจ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "阳",
+   "pron": "yáng",
+   "meaning": "Sun / yang (positive energy)",
+   "topic": "Nature",
+   "note": "ดวงอาทิตย์, หยาง (พลังบวก)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "阴",
+   "pron": "yīn",
+   "meaning": "Moon / yin (negative energy) / cloudy",
+   "topic": "Nature",
+   "note": "ดวงจันทร์, หยิน (พลังลบ), ครึ้ม"
   }
  ]
 }
