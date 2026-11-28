@@ -343,6 +343,7 @@ input[readonly]{opacity:.85}
 .bigshow{position:fixed;inset:0;z-index:20;background:#fff;color:#000;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:calc(24px + env(safe-area-inset-top,0px)) 24px calc(24px + env(safe-area-inset-bottom,0px));text-align:center;cursor:pointer}
 .bigshow .lt{font-size:clamp(2rem,10vw,4.5rem);font-weight:800;line-height:1.3;word-break:break-word}
 .bigshow .en{font-size:1.1rem;color:#555;margin-top:18px}
+.bigshow .nt{font-size:1.1rem;color:#333;margin-top:6px;max-width:34rem;word-break:break-word}
 .bigshow.short .lt{font-size:clamp(3rem,20vw,8rem);line-height:1.15}
 .bigshow .pr{font-size:clamp(1.2rem,5vw,1.8rem);color:#333;margin-top:12px;word-break:break-word}
 /* Words */
@@ -1021,7 +1022,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 <script>
 (function(){
   // Bump on every publish (date + a letter for several in one day). "Check for updates" compares it with the website's copy.
-  const APP_VERSION = "2026-11-09e";
+  const APP_VERSION = "2026-11-28a";
   // Approximate starting rates (units per 1 US dollar). Students should replace them with real rates.
   const DEF = {USD:1, CNY:7.1, THB:33.6, JPY:150, KRW:1380, TWD:31, HKD:7.8, SGD:1.3, MYR:4.3, VND:25500, IDR:16000, PHP:57, INR:85, LAK:21500, KHR:4000, MMK:2100,
     AUD:1.5, NZD:1.7, CAD:1.38, GBP:0.76, EUR:0.88, CHF:0.82, SEK:9.6, NOK:10.3, DKK:6.6, CZK:21.5, PLN:3.7, HUF:350, RUB:85, TRY:40, AED:3.67, MXN:18.5, BRL:5.5};
@@ -4514,7 +4515,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
           const r = document.createElement("button"); r.className = "ssrow charrow";
           r.innerHTML = '<span class="ct" dir="auto"></span><span class="cm"></span>';
           r.querySelector(".ct").textContent = w.text; r.querySelector(".ct").lang = tag;
-          const cm = r.querySelector(".cm"); cm.textContent = [w.pron, w.meaning].filter(Boolean).join(" · ");
+          const cm = r.querySelector(".cm"); cm.textContent = [w.pron, w.meaning, w.note].filter(Boolean).join(" · ");
           const st = document.createElement("small"); st.className = "wst";
           st.textContent = topicOf(w)+" · "+(set==="learning" ? (s.n ? "right "+cnt(s.run||0,"time","times")+" in a row" : "not written yet") : when(s.due)+(s.n ? " · written "+cnt(s.n,"time","times") : ""));
           cm.appendChild(st);
@@ -4565,7 +4566,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
         const ct = r.querySelector(".ct"); ct.lang = tag;
         [...w.text].forEach(x=>{ if (x===c){ const mk = document.createElement("mark"); mk.textContent = x; ct.appendChild(mk); } else ct.append(x); });
         if (state.write[w.id]) ct.append(isLearning(w.id) ? " ✏️" : " ✍");
-        r.querySelector(".cm").textContent = [w.pron, w.meaning].filter(Boolean).join(" · ");
+        r.querySelector(".cm").textContent = [w.pron, w.meaning, w.note].filter(Boolean).join(" · ");
         body.appendChild(r);
       });
       if (back){ const b = document.createElement("button"); b.className = "link"; b.textContent = "← All characters"; b.style.marginTop = "10px"; b.onclick = paintList; body.appendChild(b); }
@@ -4580,10 +4581,11 @@ button.dfield{padding:0 12px;color:var(--ink)}
   function showWordBig(w){
     const h = $("bigHost"); h.innerHTML = "";
     const d = document.createElement("div"); d.className = "bigshow"+([...w.text].length<=6 ? " short" : ""); d.setAttribute("role","dialog"); d.setAttribute("aria-label", w.meaning);
-    d.innerHTML = '<div class="lt" dir="auto"></div><div class="pr"></div><div class="en"></div><div class="bigacts"></div><div class="hint">Tap anywhere to close</div>';
+    d.innerHTML = '<div class="lt" dir="auto"></div><div class="pr"></div><div class="en"></div><div class="nt" dir="auto"></div><div class="bigacts"></div><div class="hint">Tap anywhere to close</div>';
     d.querySelector(".lt").textContent = w.text; d.querySelector(".lt").lang = wordLang().tag;
     if (w.pron) d.querySelector(".pr").textContent = w.pron; else d.querySelector(".pr").remove();
     d.querySelector(".en").textContent = w.meaning;
+    if (w.note) d.querySelector(".nt").textContent = w.note; else d.querySelector(".nt").remove();   // the note: e.g. the Thai meaning from a word list
     // put it in ✏️ Learning or ✍ Learned (tap the lit one again to take it off), and see other words with each of its characters
     const acts = d.querySelector(".bigacts");
     const lg = document.createElement("button"); lg.id = "bigLearning";

@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-10-17T04:17:45+00:00",
+ "exportedAt": "2026-11-28T09:42:02+00:00",
  "words": [
   {
    "lang": "zh",
@@ -494,6 +494,186 @@
   {
    "lang": "zh",
    "kind": "sentence",
+   "text": "你家有什么人？",
+   "pron": "nǐ jiā yǒu shénme rén?",
+   "meaning": "Who is in your family?",
+   "topic": "About me",
+   "note": "บ้านคุณมีใครบ้าง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我家有爸爸、妈妈、哥哥和我。",
+   "pron": "wǒ jiā yǒu bàba, māma, gēge hé wǒ.",
+   "meaning": "My family is my dad, mum, older brother and me.",
+   "topic": "About me",
+   "note": "บ้านฉันมีพ่อ แม่ พี่ชาย และฉัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我爸爸是职员，我妈妈是医生。",
+   "pron": "wǒ bàba shì zhíyuán, wǒ māma shì yīshēng.",
+   "meaning": "My dad is an office worker, my mum is a doctor.",
+   "topic": "About me",
+   "note": "พ่อฉันเป็นพนักงานบริษัท แม่ฉันเป็นหมอ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我哥哥和我都是大学生。",
+   "pron": "wǒ gēge hé wǒ dōu shì dàxuéshēng.",
+   "meaning": "My brother and I are both university students.",
+   "topic": "About me",
+   "note": "พี่ชายกับฉันเป็นนักศึกษาทั้งคู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "她姐姐是护士。",
+   "pron": "tā jiějie shì hùshi.",
+   "meaning": "Her older sister is a nurse.",
+   "topic": "About me",
+   "note": "พี่สาวของเธอเป็นพยาบาล"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他爸爸是警察。",
+   "pron": "tā bàba shì jǐngchá.",
+   "meaning": "His dad is a police officer.",
+   "topic": "About me",
+   "note": "พ่อของเขาเป็นตำรวจ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我爷爷奶奶是农民。",
+   "pron": "wǒ yéye nǎinai shì nóngmín.",
+   "meaning": "My grandparents are farmers.",
+   "topic": "About me",
+   "note": "ปู่ย่าของฉันเป็นเกษตรกร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你有几本词典？",
+   "pron": "nǐ yǒu jǐ běn cídiǎn?",
+   "meaning": "How many dictionaries do you have?",
+   "topic": "About me",
+   "note": "คุณมีพจนานุกรมกี่เล่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我有两本词典。",
+   "pron": "wǒ yǒu liǎng běn cídiǎn.",
+   "meaning": "I have two dictionaries.",
+   "topic": "About me",
+   "note": "ฉันมีพจนานุกรมสองเล่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你们班有多少个学生？",
+   "pron": "nǐmen bān yǒu duōshao ge xuésheng?",
+   "meaning": "How many students are in your class?",
+   "topic": "About me",
+   "note": "ห้องคุณมีนักเรียนกี่คน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们班有十个男学生，八个女学生。",
+   "pron": "wǒmen bān yǒu shí ge nán xuésheng, bā ge nǚ xuésheng.",
+   "meaning": "Our class has ten male and eight female students.",
+   "topic": "About me",
+   "note": "ห้องเรามีนักเรียนชายสิบคน นักเรียนหญิงแปดคน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他们都是留学生。",
+   "pron": "tāmen dōu shì liúxuéshēng.",
+   "meaning": "They are all international students.",
+   "topic": "About me",
+   "note": "พวกเขาเป็นนักศึกษาต่างชาติทั้งหมด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我有很多中国朋友。",
+   "pron": "wǒ yǒu hěn duō Zhōngguó péngyou.",
+   "meaning": "I have lots of Chinese friends.",
+   "topic": "About me",
+   "note": "ฉันมีเพื่อนชาวจีนเยอะมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的同屋是越南人。",
+   "pron": "wǒ de tóngwū shì Yuènán rén.",
+   "meaning": "My roommate is Vietnamese.",
+   "topic": "About me",
+   "note": "รูมเมทของฉันเป็นคนเวียดนาม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "她是德国留学生。",
+   "pron": "tā shì Déguó liúxuéshēng.",
+   "meaning": "She's an international student from Germany.",
+   "topic": "About me",
+   "note": "เธอเป็นนักศึกษาต่างชาติจากเยอรมนี"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你姓什么？",
+   "pron": "nǐ xìng shénme?",
+   "meaning": "What's your surname?",
+   "topic": "About me",
+   "note": "คุณนามสกุลอะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "认识你们很高兴。",
+   "pron": "rènshi nǐmen hěn gāoxìng.",
+   "meaning": "Nice to meet you all.",
+   "topic": "About me",
+   "note": "ยินดีที่ได้รู้จักทุกคน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我也很高兴。",
+   "pron": "wǒ yě hěn gāoxìng.",
+   "meaning": "I'm glad too.",
+   "topic": "About me",
+   "note": "ฉันก็ดีใจเช่นกัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "大家好，我是新同学。",
+   "pron": "dàjiā hǎo, wǒ shì xīn tóngxué.",
+   "meaning": "Hi everyone, I'm the new classmate.",
+   "topic": "About me",
+   "note": "สวัสดีทุกคน ฉันเป็นเพื่อนร่วมชั้นคนใหม่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我弟弟今年十岁。",
+   "pron": "wǒ dìdi jīnnián shí suì.",
+   "meaning": "My younger brother is ten this year.",
+   "topic": "About me",
+   "note": "น้องชายฉันปีนี้อายุสิบขวบ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
    "text": "我饿了。",
    "pron": "wǒ è le.",
    "meaning": "I'm hungry.",
@@ -782,6 +962,159 @@
   {
    "lang": "zh",
    "kind": "sentence",
+   "text": "你想喝可乐还是喝水？",
+   "pron": "nǐ xiǎng hē kělè háishi hē shuǐ?",
+   "meaning": "Do you want cola or water?",
+   "topic": "Food & ordering",
+   "note": "คุณอยากดื่มโคล่าหรือน้ำเปล่า"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要一瓶矿泉水。",
+   "pron": "wǒ yào yì píng kuàngquánshuǐ.",
+   "meaning": "I'd like a bottle of mineral water.",
+   "topic": "Food & ordering",
+   "note": "ขอน้ำแร่หนึ่งขวด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这个咖啡太苦了。",
+   "pron": "zhège kāfēi tài kǔ le.",
+   "meaning": "This coffee is too bitter.",
+   "topic": "Food & ordering",
+   "note": "กาแฟนี้ขมเกินไป"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你喜欢吃巧克力吗？",
+   "pron": "nǐ xǐhuan chī qiǎokèlì ma?",
+   "meaning": "Do you like chocolate?",
+   "topic": "Food & ordering",
+   "note": "คุณชอบกินช็อกโกแลตไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们买一个蛋糕吧。",
+   "pron": "wǒmen mǎi yí ge dàngāo ba.",
+   "meaning": "Let's buy a cake.",
+   "topic": "Food & ordering",
+   "note": "ซื้อเค้กกันสักก้อนเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我早饭吃了两个包子和一个鸡蛋。",
+   "pron": "wǒ zǎofàn chī le liǎng ge bāozi hé yí ge jīdàn.",
+   "meaning": "For breakfast I had two steamed buns and an egg.",
+   "topic": "Food & ordering",
+   "note": "มื้อเช้าฉันกินซาลาเปาสองลูกกับไข่หนึ่งฟอง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这盘饺子真好吃！",
+   "pron": "zhè pán jiǎozi zhēn hǎochī!",
+   "meaning": "This plate of dumplings is really tasty!",
+   "topic": "Food & ordering",
+   "note": "เกี๊ยวจานนี้อร่อยจริง ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我不吃肉，我喜欢吃菜。",
+   "pron": "wǒ bù chī ròu, wǒ xǐhuan chī cài.",
+   "meaning": "I don't eat meat, I like vegetables.",
+   "topic": "Food & ordering",
+   "note": "ฉันไม่กินเนื้อสัตว์ ฉันชอบกินผัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "来一盘豆腐和一碗汤。",
+   "pron": "lái yì pán dòufu hé yì wǎn tāng.",
+   "meaning": "A plate of tofu and a bowl of soup, please.",
+   "topic": "Food & ordering",
+   "note": "ขอเต้าหู้หนึ่งจานกับซุปหนึ่งถ้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这种饼干很甜。",
+   "pron": "zhè zhǒng bǐnggān hěn tián.",
+   "meaning": "This kind of biscuit is very sweet.",
+   "topic": "Food & ordering",
+   "note": "ขนมปังกรอบชนิดนี้หวานมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想吃西瓜，也想吃芒果。",
+   "pron": "wǒ xiǎng chī xīguā, yě xiǎng chī mángguǒ.",
+   "meaning": "I want watermelon, and mango too.",
+   "topic": "Food & ordering",
+   "note": "ฉันอยากกินแตงโม และอยากกินมะม่วงด้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "猕猴桃很新鲜，也不贵。",
+   "pron": "míhóutáo hěn xīnxiān, yě bú guì.",
+   "meaning": "The kiwis are fresh and not expensive.",
+   "topic": "Food & ordering",
+   "note": "กีวีสดมาก และไม่แพงด้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我很喜欢吃荔枝和草莓。",
+   "pron": "wǒ hěn xǐhuan chī lìzhī hé cǎoméi.",
+   "meaning": "I really like lychees and strawberries.",
+   "topic": "Food & ordering",
+   "note": "ฉันชอบกินลิ้นจี่กับสตรอว์เบอร์รีมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这些橘子多少钱一斤？",
+   "pron": "zhèxiē júzi duōshao qián yì jīn?",
+   "meaning": "How much are these tangerines per jin?",
+   "topic": "Food & ordering",
+   "note": "ส้มพวกนี้ชั่งละเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我买了一些菠萝和橙子。",
+   "pron": "wǒ mǎi le yìxiē bōluó hé chéngzi.",
+   "meaning": "I bought some pineapple and oranges.",
+   "topic": "Food & ordering",
+   "note": "ฉันซื้อสับปะรดกับส้มมาบ้าง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我饿了，我们去吃饭吧。",
+   "pron": "wǒ è le, wǒmen qù chī fàn ba.",
+   "meaning": "I'm hungry, let's go and eat.",
+   "topic": "Food & ordering",
+   "note": "ฉันหิวแล้ว ไปกินข้าวกันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一杯可乐，一瓶可乐。",
+   "pron": "yì bēi kělè, yì píng kělè.",
+   "meaning": "A cup of cola, a bottle of cola.",
+   "topic": "Food & ordering",
+   "note": "โคล่าหนึ่งแก้ว โคล่าหนึ่งขวด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
    "text": "这个多少钱？",
    "pron": "zhège duōshao qián?",
    "meaning": "How much is this?",
@@ -1003,6 +1336,240 @@
    "meaning": "I don't have cash.",
    "topic": "Shopping",
    "note": "ฉันไม่มีเงินสด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "苹果多少钱一斤？",
+   "pron": "píngguǒ duōshao qián yì jīn?",
+   "meaning": "How much is half a kilo of apples?",
+   "topic": "Shopping",
+   "note": "แอปเปิลชั่งละเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "梨多少钱一斤？",
+   "pron": "lí duōshao qián yì jīn?",
+   "meaning": "How much are pears per jin?",
+   "topic": "Shopping",
+   "note": "สาลี่ชั่งละเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "三块五毛一斤。",
+   "pron": "sān kuài wǔ máo yì jīn.",
+   "meaning": "Three yuan fifty per jin.",
+   "topic": "Shopping",
+   "note": "ชั่งละสามหยวนห้าเหมา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一共七块钱。",
+   "pron": "yígòng qī kuài qián.",
+   "meaning": "Seven yuan altogether.",
+   "topic": "Shopping",
+   "note": "ทั้งหมดเจ็ดหยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我给你十块，你找我三块。",
+   "pron": "wǒ gěi nǐ shí kuài, nǐ zhǎo wǒ sān kuài.",
+   "meaning": "I give you ten yuan, you give me three back.",
+   "topic": "Shopping",
+   "note": "ฉันให้สิบหยวน คุณทอนให้ฉันสามหยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这种梨特别甜，也特别好吃。",
+   "pron": "zhè zhǒng lí tèbié tián, yě tèbié hǎochī.",
+   "meaning": "This kind of pear is very sweet and very tasty.",
+   "topic": "Shopping",
+   "note": "สาลี่ชนิดนี้หวานมาก และอร่อยมากด้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这里的水果很便宜，不贵。",
+   "pron": "zhèli de shuǐguǒ hěn piányi, bú guì.",
+   "meaning": "The fruit here is cheap, not expensive.",
+   "topic": "Shopping",
+   "note": "ผลไม้ที่นี่ถูก ไม่แพง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "真贵！",
+   "pron": "zhēn guì!",
+   "meaning": "So expensive!",
+   "topic": "Shopping",
+   "note": "แพงจริง ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "特别贵。",
+   "pron": "tèbié guì.",
+   "meaning": "Really expensive.",
+   "topic": "Shopping",
+   "note": "แพงมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这种多少钱？",
+   "pron": "zhè zhǒng duōshao qián?",
+   "meaning": "How much is this kind?",
+   "topic": "Shopping",
+   "note": "แบบนี้ราคาเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一部电子词典七百八十块钱。",
+   "pron": "yí bù diànzǐ cídiǎn qībǎi bāshí kuài qián.",
+   "meaning": "An electronic dictionary costs 780 yuan.",
+   "topic": "Shopping",
+   "note": "พจนานุกรมอิเล็กทรอนิกส์เครื่องหนึ่งราคา 780 หยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一共需要六千六百八十块钱。",
+   "pron": "yígòng xūyào liùqiān liùbǎi bāshí kuài qián.",
+   "meaning": "It costs 6,680 yuan altogether.",
+   "topic": "Shopping",
+   "note": "รวมทั้งหมดต้องใช้ 6,680 หยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你要几斤？",
+   "pron": "nǐ yào jǐ jīn?",
+   "meaning": "How many jin do you want?",
+   "topic": "Shopping",
+   "note": "คุณเอากี่ชั่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要两斤，一共多少钱？",
+   "pron": "wǒ yào liǎng jīn, yígòng duōshao qián?",
+   "meaning": "I'd like two jin. How much altogether?",
+   "topic": "Shopping",
+   "note": "ขอสองชั่ง รวมเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你还要别的吗？",
+   "pron": "nǐ hái yào bié de ma?",
+   "meaning": "Do you want anything else?",
+   "topic": "Shopping",
+   "note": "ต้องการอย่างอื่นอีกไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "不要了，谢谢。",
+   "pron": "bú yào le, xièxie.",
+   "meaning": "Nothing else, thanks.",
+   "topic": "Shopping",
+   "note": "ไม่เอาแล้ว ขอบคุณ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你们这儿有面包吗？",
+   "pron": "nǐmen zhèr yǒu miànbāo ma?",
+   "meaning": "Do you have bread here?",
+   "topic": "Shopping",
+   "note": "ที่นี่มีขนมปังไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想买一些水果。",
+   "pron": "wǒ xiǎng mǎi yìxiē shuǐguǒ.",
+   "meaning": "I want to buy some fruit.",
+   "topic": "Shopping",
+   "note": "ฉันอยากซื้อผลไม้สักหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "西瓜多少钱一公斤？",
+   "pron": "xīguā duōshao qián yì gōngjīn?",
+   "meaning": "How much is watermelon per kilo?",
+   "topic": "Shopping",
+   "note": "แตงโมกิโลละเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "十毛是一块。",
+   "pron": "shí máo shì yí kuài.",
+   "meaning": "Ten mao make one yuan.",
+   "topic": "Shopping",
+   "note": "สิบเหมาเท่ากับหนึ่งหยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这件衬衫多少钱？",
+   "pron": "zhè jiàn chènshān duōshao qián?",
+   "meaning": "How much is this shirt?",
+   "topic": "Shopping",
+   "note": "เสื้อเชิ้ตตัวนี้ราคาเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你有人民币吗？",
+   "pron": "nǐ yǒu Rénmínbì ma?",
+   "meaning": "Do you have RMB?",
+   "topic": "Shopping",
+   "note": "คุณมีเงินหยวนไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这件毛衣太贵了，我不买了。",
+   "pron": "zhè jiàn máoyī tài guì le, wǒ bù mǎi le.",
+   "meaning": "This sweater is too expensive, I won't buy it.",
+   "topic": "Shopping",
+   "note": "เสื้อไหมพรมตัวนี้แพงเกินไป ฉันไม่ซื้อแล้ว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "商场里的东西很多。",
+   "pron": "shāngchǎng li de dōngxi hěn duō.",
+   "meaning": "There are lots of things in the mall.",
+   "topic": "Shopping",
+   "note": "ในห้างมีของเยอะมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "超市的水果很新鲜。",
+   "pron": "chāoshì de shuǐguǒ hěn xīnxiān.",
+   "meaning": "The supermarket's fruit is very fresh.",
+   "topic": "Shopping",
+   "note": "ผลไม้ในซูเปอร์สดมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "营业员，我要这个。",
+   "pron": "yíngyèyuán, wǒ yào zhège.",
+   "meaning": "Excuse me (shop assistant), I'll take this one.",
+   "topic": "Shopping",
+   "note": "พนักงานครับ ผมเอาอันนี้"
   },
   {
    "lang": "zh",
@@ -1268,6 +1835,51 @@
   {
    "lang": "zh",
    "kind": "sentence",
+   "text": "我坐出租车去机场。",
+   "pron": "wǒ zuò chūzūchē qù jīchǎng.",
+   "meaning": "I take a taxi to the airport.",
+   "topic": "Transport",
+   "note": "ฉันนั่งแท็กซี่ไปสนามบิน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们坐飞机回泰国。",
+   "pron": "wǒmen zuò fēijī huí Tàiguó.",
+   "meaning": "We're flying back to Thailand.",
+   "topic": "Transport",
+   "note": "เรานั่งเครื่องบินกลับประเทศไทย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我坐公交车上班。",
+   "pron": "wǒ zuò gōngjiāochē shàng bān.",
+   "meaning": "I take the bus to work.",
+   "topic": "Transport",
+   "note": "ฉันนั่งรถเมล์ไปทำงาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我从宿舍到教室要十分钟。",
+   "pron": "wǒ cóng sùshè dào jiàoshì yào shí fēnzhōng.",
+   "meaning": "It takes ten minutes from the dorm to the classroom.",
+   "topic": "Transport",
+   "note": "จากหอพักถึงห้องเรียนใช้เวลาสิบนาที"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他会开车吗？",
+   "pron": "tā huì kāichē ma?",
+   "meaning": "Can he drive?",
+   "topic": "Transport",
+   "note": "เขาขับรถเป็นไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
    "text": "现在几点？",
    "pron": "xiànzài jǐ diǎn?",
    "meaning": "What time is it now?",
@@ -1480,6 +2092,240 @@
    "meaning": "We'll leave on time.",
    "topic": "Time",
    "note": "เราออกเดินทางตรงเวลา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "今天几月几号？",
+   "pron": "jīntiān jǐ yuè jǐ hào?",
+   "meaning": "What's the date today?",
+   "topic": "Time",
+   "note": "วันนี้วันที่เท่าไร เดือนอะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们请你吃饭，怎么样？",
+   "pron": "wǒmen qǐng nǐ chī fàn, zěnmeyàng?",
+   "meaning": "We'll treat you to a meal, OK?",
+   "topic": "Time",
+   "note": "เราเลี้ยงข้าวคุณ ดีไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "下课以后你准备做什么？",
+   "pron": "xià kè yǐhòu nǐ zhǔnbèi zuò shénme?",
+   "meaning": "What are you planning to do after class?",
+   "topic": "Time",
+   "note": "หลังเลิกเรียนคุณจะทำอะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我每天七点起床。",
+   "pron": "wǒ měi tiān qī diǎn qǐ chuáng.",
+   "meaning": "I get up at seven every day.",
+   "topic": "Time",
+   "note": "ฉันตื่นนอนเจ็ดโมงทุกวัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我先洗澡，然后吃早饭。",
+   "pron": "wǒ xiān xǐ zǎo, ránhòu chī zǎofàn.",
+   "meaning": "I shower first, then eat breakfast.",
+   "topic": "Time",
+   "note": "ฉันอาบน้ำก่อน แล้วค่อยกินอาหารเช้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "现在差一刻八点。",
+   "pron": "xiànzài chà yí kè bā diǎn.",
+   "meaning": "It's a quarter to eight now.",
+   "topic": "Time",
+   "note": "ตอนนี้อีกสิบห้านาทีแปดโมง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们八点开始上课。",
+   "pron": "wǒmen bā diǎn kāishǐ shàng kè.",
+   "meaning": "We start class at eight.",
+   "topic": "Time",
+   "note": "เราเริ่มเรียนแปดโมง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "下午我常常去图书馆。",
+   "pron": "xiàwǔ wǒ chángcháng qù túshūguǎn.",
+   "meaning": "In the afternoon I often go to the library.",
+   "topic": "Time",
+   "note": "ตอนบ่ายฉันไปห้องสมุดบ่อย ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "晚上我有时候看电视，有时候上网。",
+   "pron": "wǎnshang wǒ yǒushíhou kàn diànshì, yǒushíhou shàng wǎng.",
+   "meaning": "In the evening I sometimes watch TV and sometimes go online.",
+   "topic": "Time",
+   "note": "ตอนเย็นบางทีฉันดูทีวี บางทีก็เล่นอินเทอร์เน็ต"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "现在两点十分。",
+   "pron": "xiànzài liǎng diǎn shí fēn.",
+   "meaning": "It's ten past two.",
+   "topic": "Time",
+   "note": "ตอนนี้สองโมงสิบนาที"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "明天上午你有事吗？",
+   "pron": "míngtiān shàngwǔ nǐ yǒu shì ma?",
+   "meaning": "Are you busy tomorrow morning?",
+   "topic": "Time",
+   "note": "พรุ่งนี้เช้าคุณมีธุระไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "明天我没有事。",
+   "pron": "míngtiān wǒ méiyǒu shì.",
+   "meaning": "I'm free tomorrow.",
+   "topic": "Time",
+   "note": "พรุ่งนี้ฉันไม่มีธุระ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你今天有什么安排？",
+   "pron": "nǐ jīntiān yǒu shénme ānpái?",
+   "meaning": "What are your plans for today?",
+   "topic": "Time",
+   "note": "วันนี้คุณมีกำหนดการอะไรบ้าง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想跟朋友见面，然后去看电影。",
+   "pron": "wǒ xiǎng gēn péngyou jiàn miàn, ránhòu qù kàn diànyǐng.",
+   "meaning": "I want to meet a friend, then go to see a film.",
+   "topic": "Time",
+   "note": "ฉันอยากไปเจอเพื่อน แล้วไปดูหนัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我晚上十一点睡觉。",
+   "pron": "wǒ wǎnshang shíyī diǎn shuì jiào.",
+   "meaning": "I go to bed at eleven at night.",
+   "topic": "Time",
+   "note": "ฉันนอนตอนห้าทุ่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我从星期一到星期五都有课。",
+   "pron": "wǒ cóng xīngqīyī dào xīngqīwǔ dōu yǒu kè.",
+   "meaning": "I have classes from Monday to Friday.",
+   "topic": "Time",
+   "note": "ฉันมีเรียนตั้งแต่วันจันทร์ถึงวันศุกร์"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "周末我不上课。",
+   "pron": "zhōumò wǒ bú shàng kè.",
+   "meaning": "I don't have class at the weekend.",
+   "topic": "Time",
+   "note": "วันหยุดสุดสัปดาห์ฉันไม่มีเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "昨天是星期六，今天是星期天。",
+   "pron": "zuótiān shì xīngqīliù, jīntiān shì xīngqītiān.",
+   "meaning": "Yesterday was Saturday, today is Sunday.",
+   "topic": "Time",
+   "note": "เมื่อวานวันเสาร์ วันนี้วันอาทิตย์"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "后天是星期二。",
+   "pron": "hòutiān shì xīngqī'èr.",
+   "meaning": "The day after tomorrow is Tuesday.",
+   "topic": "Time",
+   "note": "มะรืนนี้วันอังคาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "前天我去公园了。",
+   "pron": "qiántiān wǒ qù gōngyuán le.",
+   "meaning": "I went to the park the day before yesterday.",
+   "topic": "Time",
+   "note": "เมื่อวานซืนฉันไปสวนสาธารณะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你的生日是几月几号？",
+   "pron": "nǐ de shēngrì shì jǐ yuè jǐ hào?",
+   "meaning": "When is your birthday?",
+   "topic": "Time",
+   "note": "วันเกิดคุณวันที่เท่าไร เดือนอะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你什么时候有时间？",
+   "pron": "nǐ shénme shíhou yǒu shíjiān?",
+   "meaning": "When do you have time?",
+   "topic": "Time",
+   "note": "คุณว่างเมื่อไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我星期四下午有时间。",
+   "pron": "wǒ xīngqīsì xiàwǔ yǒu shíjiān.",
+   "meaning": "I'm free on Thursday afternoon.",
+   "topic": "Time",
+   "note": "ฉันว่างบ่ายวันพฤหัสบดี"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们几点出发？",
+   "pron": "wǒmen jǐ diǎn chūfā?",
+   "meaning": "What time do we set off?",
+   "topic": "Time",
+   "note": "เราจะออกเดินทางกี่โมง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们九点在门口见面吧。",
+   "pron": "wǒmen jiǔ diǎn zài ménkǒu jiàn miàn ba.",
+   "meaning": "Let's meet at the entrance at nine.",
+   "topic": "Time",
+   "note": "เจอกันที่หน้าประตูตอนเก้าโมงเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "现在差五分十二点。",
+   "pron": "xiànzài chà wǔ fēn shí'èr diǎn.",
+   "meaning": "It's five to twelve now.",
+   "topic": "Time",
+   "note": "ตอนนี้อีกห้านาทีเที่ยง"
   },
   {
    "lang": "zh",
@@ -1714,6 +2560,96 @@
    "meaning": "Everyone, please look at the board.",
    "topic": "School",
    "note": "ทุกคนดูกระดาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "下课以后我去图书馆学习。",
+   "pron": "xià kè yǐhòu wǒ qù túshūguǎn xuéxí.",
+   "meaning": "After class I go to the library to study.",
+   "topic": "School",
+   "note": "หลังเลิกเรียนฉันไปเรียนที่ห้องสมุด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的书包里有书、笔和纸。",
+   "pron": "wǒ de shūbāo li yǒu shū, bǐ hé zhǐ.",
+   "meaning": "My schoolbag has books, pens and paper.",
+   "topic": "School",
+   "note": "ในกระเป๋านักเรียนของฉันมีหนังสือ ปากกา และกระดาษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "老师，我有一个问题。",
+   "pron": "lǎoshī, wǒ yǒu yí ge wèntí.",
+   "meaning": "Teacher, I have a question.",
+   "topic": "School",
+   "note": "อาจารย์ครับ ผมมีคำถามหนึ่งข้อ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这个汉字怎么读？",
+   "pron": "zhège hànzì zěnme dú?",
+   "meaning": "How do you read this character?",
+   "topic": "School",
+   "note": "ตัวอักษรจีนตัวนี้อ่านว่าอะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们明天考试，我要准备一下。",
+   "pron": "wǒmen míngtiān kǎoshì, wǒ yào zhǔnbèi yíxià.",
+   "meaning": "We have an exam tomorrow, I need to prepare.",
+   "topic": "School",
+   "note": "พรุ่งนี้เราสอบ ฉันต้องเตรียมตัวหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的电子词典很好用。",
+   "pron": "wǒ de diànzǐ cídiǎn hěn hǎoyòng.",
+   "meaning": "My electronic dictionary is very handy.",
+   "topic": "School",
+   "note": "พจนานุกรมอิเล็กทรอนิกส์ของฉันใช้ดีมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我用笔记本电脑写作业。",
+   "pron": "wǒ yòng bǐjìběn diànnǎo xiě zuòyè.",
+   "meaning": "I do my homework on my laptop.",
+   "topic": "School",
+   "note": "ฉันใช้โน้ตบุ๊กทำการบ้าน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "教学楼前边有很多学生。",
+   "pron": "jiàoxuélóu qiánbian yǒu hěn duō xuésheng.",
+   "meaning": "There are lots of students in front of the classroom building.",
+   "topic": "School",
+   "note": "หน้าอาคารเรียนมีนักเรียนเยอะมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们一起学习汉语吧。",
+   "pron": "wǒmen yìqǐ xuéxí Hànyǔ ba.",
+   "meaning": "Let's study Chinese together.",
+   "topic": "School",
+   "note": "เรียนภาษาจีนด้วยกันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这本书是中文的，那本是英文的。",
+   "pron": "zhè běn shū shì Zhōngwén de, nà běn shì Yīngwén de.",
+   "meaning": "This book is in Chinese, that one is in English.",
+   "topic": "School",
+   "note": "หนังสือเล่มนี้เป็นภาษาจีน เล่มนั้นเป็นภาษาอังกฤษ"
   },
   {
    "lang": "zh",
@@ -2096,6 +3032,276 @@
   {
    "lang": "zh",
    "kind": "sentence",
+   "text": "我和同屋都是大学生。",
+   "pron": "wǒ hé tóngwū dōu shì dàxuéshēng.",
+   "meaning": "My roommate and I are both university students.",
+   "topic": "Daily life",
+   "note": "ฉันกับรูมเมทเป็นนักศึกษาทั้งคู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他在一家汽车公司工作。",
+   "pron": "tā zài yì jiā qìchē gōngsī gōngzuò.",
+   "meaning": "He works at a car company.",
+   "topic": "Daily life",
+   "note": "เขาทำงานที่บริษัทรถยนต์แห่งหนึ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他从星期一到星期五上班。",
+   "pron": "tā cóng xīngqīyī dào xīngqīwǔ shàng bān.",
+   "meaning": "He works Monday to Friday.",
+   "topic": "Daily life",
+   "note": "เขาทำงานวันจันทร์ถึงวันศุกร์"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "平时我在学校食堂吃饭。",
+   "pron": "píngshí wǒ zài xuéxiào shítáng chī fàn.",
+   "meaning": "Usually I eat at the school canteen.",
+   "topic": "Daily life",
+   "note": "ปกติฉันกินข้าวที่โรงอาหารของโรงเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "周末的时候我常常做饭。",
+   "pron": "zhōumò de shíhou wǒ chángcháng zuò fàn.",
+   "meaning": "At the weekend I often cook.",
+   "topic": "Daily life",
+   "note": "ช่วงวันหยุดสุดสัปดาห์ฉันทำอาหารบ่อย ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "吃饭的时候我们常常聊天儿。",
+   "pron": "chī fàn de shíhou wǒmen chángcháng liáo tiānr.",
+   "meaning": "We often chat while we eat.",
+   "topic": "Daily life",
+   "note": "ตอนกินข้าวเรามักคุยกัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "食堂的菜很便宜，也很好吃。",
+   "pron": "shítáng de cài hěn piányi, yě hěn hǎochī.",
+   "meaning": "The canteen food is cheap and tasty.",
+   "topic": "Daily life",
+   "note": "อาหารในโรงอาหารถูกและอร่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你的手机号码是多少？",
+   "pron": "nǐ de shǒujī hàomǎ shì duōshao?",
+   "meaning": "What's your phone number?",
+   "topic": "Daily life",
+   "note": "เบอร์มือถือของคุณคืออะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "晚上我给你打电话。",
+   "pron": "wǎnshang wǒ gěi nǐ dǎ diànhuà.",
+   "meaning": "I'll call you in the evening.",
+   "topic": "Daily life",
+   "note": "ตอนเย็นฉันจะโทรหาคุณ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "不用谢。",
+   "pron": "bú yòng xiè.",
+   "meaning": "No need to thank me.",
+   "topic": "Daily life",
+   "note": "ไม่ต้องขอบคุณ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你不用来了。",
+   "pron": "nǐ bú yòng lái le.",
+   "meaning": "You don't need to come.",
+   "topic": "Daily life",
+   "note": "คุณไม่ต้องมาแล้ว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们一起吃晚饭吧。",
+   "pron": "wǒmen yìqǐ chī wǎnfàn ba.",
+   "meaning": "Let's have dinner together.",
+   "topic": "Daily life",
+   "note": "กินข้าวเย็นด้วยกันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我很累，想休息一下。",
+   "pron": "wǒ hěn lèi, xiǎng xiūxi yíxià.",
+   "meaning": "I'm tired, I want to rest a bit.",
+   "topic": "Daily life",
+   "note": "ฉันเหนื่อยมาก อยากพักสักหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们去小茶馆喝一点儿茶吧。",
+   "pron": "wǒmen qù xiǎo cháguǎn hē yìdiǎnr chá ba.",
+   "meaning": "Let's go to the little teahouse for some tea.",
+   "topic": "Daily life",
+   "note": "ไปดื่มชาที่ร้านน้ำชาเล็ก ๆ กันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "大家累不累？",
+   "pron": "dàjiā lèi bu lèi?",
+   "meaning": "Is everyone tired?",
+   "topic": "Daily life",
+   "note": "ทุกคนเหนื่อยไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我觉得有点儿累。",
+   "pron": "wǒ juéde yǒudiǎnr lèi.",
+   "meaning": "I feel a bit tired.",
+   "topic": "Daily life",
+   "note": "ฉันรู้สึกเหนื่อยนิดหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "星期六我们去爬山，好吗？",
+   "pron": "xīngqīliù wǒmen qù pá shān, hǎo ma?",
+   "meaning": "Shall we go hiking on Saturday?",
+   "topic": "Daily life",
+   "note": "วันเสาร์ไปปีนเขากันดีไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我很忙，没有时间。",
+   "pron": "wǒ hěn máng, méiyǒu shíjiān.",
+   "meaning": "I'm busy, I don't have time.",
+   "topic": "Daily life",
+   "note": "ฉันยุ่งมาก ไม่มีเวลา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "有人找你。",
+   "pron": "yǒu rén zhǎo nǐ.",
+   "meaning": "Someone is looking for you.",
+   "topic": "Daily life",
+   "note": "มีคนมาหาคุณ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我去体育馆打球。",
+   "pron": "wǒ qù tǐyùguǎn dǎ qiú.",
+   "meaning": "I'm going to the gym to play ball.",
+   "topic": "Daily life",
+   "note": "ฉันไปโรงยิมเล่นบอล"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你喜欢游泳还是跑步？",
+   "pron": "nǐ xǐhuan yóuyǒng háishi pǎo bù?",
+   "meaning": "Do you like swimming or running?",
+   "topic": "Daily life",
+   "note": "คุณชอบว่ายน้ำหรือวิ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我每天早上跑步。",
+   "pron": "wǒ měi tiān zǎoshang pǎo bù.",
+   "meaning": "I run every morning.",
+   "topic": "Daily life",
+   "note": "ฉันวิ่งทุกเช้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请关门。",
+   "pron": "qǐng guān mén.",
+   "meaning": "Please close the door.",
+   "topic": "Daily life",
+   "note": "กรุณาปิดประตู"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请开一下门。",
+   "pron": "qǐng kāi yíxià mén.",
+   "meaning": "Please open the door.",
+   "topic": "Daily life",
+   "note": "ช่วยเปิดประตูหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你会说英文吗？",
+   "pron": "nǐ huì shuō Yīngwén ma?",
+   "meaning": "Can you speak English?",
+   "topic": "Daily life",
+   "note": "คุณพูดภาษาอังกฤษได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们用中文聊天儿吧。",
+   "pron": "wǒmen yòng Zhōngwén liáo tiānr ba.",
+   "meaning": "Let's chat in Chinese.",
+   "topic": "Daily life",
+   "note": "คุยกันเป็นภาษาจีนเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我送你一本中文书。",
+   "pron": "wǒ sòng nǐ yì běn Zhōngwén shū.",
+   "meaning": "I'll give you a Chinese book.",
+   "topic": "Daily life",
+   "note": "ฉันให้หนังสือภาษาจีนคุณหนึ่งเล่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "啊，没问题！",
+   "pron": "a, méi wèntí!",
+   "meaning": "Sure, no problem!",
+   "topic": "Daily life",
+   "note": "ได้เลย ไม่มีปัญหา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "喂，你在哪儿？",
+   "pron": "wèi, nǐ zài nǎr?",
+   "meaning": "Hello, where are you?",
+   "topic": "Daily life",
+   "note": "ฮัลโหล คุณอยู่ที่ไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我在食堂，你来吧。",
+   "pron": "wǒ zài shítáng, nǐ lái ba.",
+   "meaning": "I'm in the canteen, come over.",
+   "topic": "Daily life",
+   "note": "ฉันอยู่ที่โรงอาหาร มาสิ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
    "text": "今天天气怎么样？",
    "pron": "jīntiān tiānqì zěnmeyàng?",
    "meaning": "What's the weather like today?",
@@ -2186,6 +3392,105 @@
   {
    "lang": "zh",
    "kind": "sentence",
+   "text": "今天很热，我很渴。",
+   "pron": "jīntiān hěn rè, wǒ hěn kě.",
+   "meaning": "It's hot today, I'm thirsty.",
+   "topic": "Weather",
+   "note": "วันนี้ร้อนมาก ฉันกระหายน้ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "公园里有很多树和花。",
+   "pron": "gōngyuán li yǒu hěn duō shù hé huā.",
+   "meaning": "There are lots of trees and flowers in the park.",
+   "topic": "Weather",
+   "note": "ในสวนสาธารณะมีต้นไม้และดอกไม้มากมาย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这个城市的风景非常漂亮。",
+   "pron": "zhège chéngshì de fēngjǐng fēicháng piàoliang.",
+   "meaning": "The scenery in this city is very beautiful.",
+   "topic": "Weather",
+   "note": "วิวของเมืองนี้สวยมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "山上的空气特别新鲜。",
+   "pron": "shān shang de kōngqì tèbié xīnxiān.",
+   "meaning": "The air on the mountain is especially fresh.",
+   "topic": "Weather",
+   "note": "อากาศบนภูเขาสดชื่นเป็นพิเศษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "爬山以后，我们都很累。",
+   "pron": "pá shān yǐhòu, wǒmen dōu hěn lèi.",
+   "meaning": "After the hike, we were all tired.",
+   "topic": "Weather",
+   "note": "หลังปีนเขา เราทุกคนเหนื่อยมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "今天是阴天，没有太阳。",
+   "pron": "jīntiān shì yīntiān, méiyǒu tàiyáng.",
+   "meaning": "It's cloudy today, there's no sun.",
+   "topic": "Weather",
+   "note": "วันนี้ฟ้าครึ้ม ไม่มีแดด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "河里有很多鱼。",
+   "pron": "hé li yǒu hěn duō yú.",
+   "meaning": "There are lots of fish in the river.",
+   "topic": "Weather",
+   "note": "ในแม่น้ำมีปลาเยอะมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们在山上呼吸新鲜空气。",
+   "pron": "wǒmen zài shān shang hūxī xīnxiān kōngqì.",
+   "meaning": "We breathe fresh air on the mountain.",
+   "topic": "Weather",
+   "note": "เราสูดอากาศบริสุทธิ์บนภูเขา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "外边下雨了，你有雨伞吗？",
+   "pron": "wàibian xià yǔ le, nǐ yǒu yǔsǎn ma?",
+   "meaning": "It's raining outside, do you have an umbrella?",
+   "topic": "Weather",
+   "note": "ข้างนอกฝนตกแล้ว คุณมีร่มไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我听说那里的风景非常漂亮。",
+   "pron": "wǒ tīngshuō nàli de fēngjǐng fēicháng piàoliang.",
+   "meaning": "I hear the scenery there is very beautiful.",
+   "topic": "Weather",
+   "note": "ฉันได้ยินมาว่าวิวที่นั่นสวยมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "那里的空气很新鲜。",
+   "pron": "nàli de kōngqì hěn xīnxiān.",
+   "meaning": "The air there is very fresh.",
+   "topic": "Weather",
+   "note": "อากาศที่นั่นสดชื่นมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
    "text": "我很高兴。",
    "pron": "wǒ hěn gāoxìng.",
    "meaning": "I'm very happy.",
@@ -2254,6 +3559,987 @@
    "meaning": "I'm a bit tired.",
    "topic": "Feelings",
    "note": "ฉันเหนื่อยนิดหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我买了一斤苹果。",
+   "pron": "wǒ mǎi le yì jīn píngguǒ.",
+   "meaning": "I bought half a kilo of apples.",
+   "topic": "Measure words",
+   "note": "ฉันซื้อแอปเปิลไปครึ่งกิโล"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "桌子上有三本书。",
+   "pron": "zhuōzi shang yǒu sān běn shū.",
+   "meaning": "There are three books on the table.",
+   "topic": "Measure words",
+   "note": "บนโต๊ะมีหนังสือสามเล่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要一杯咖啡。",
+   "pron": "wǒ yào yì bēi kāfēi.",
+   "meaning": "I'd like a cup of coffee.",
+   "topic": "Measure words",
+   "note": "ขอกาแฟหนึ่งแก้ว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请给我两瓶水。",
+   "pron": "qǐng gěi wǒ liǎng píng shuǐ.",
+   "meaning": "Please give me two bottles of water.",
+   "topic": "Measure words",
+   "note": "ขอน้ำสองขวด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我家有一只猫。",
+   "pron": "wǒ jiā yǒu yì zhī māo.",
+   "meaning": "My family has a cat.",
+   "topic": "Measure words",
+   "note": "บ้านฉันมีแมวหนึ่งตัว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他买了一辆车。",
+   "pron": "tā mǎi le yí liàng chē.",
+   "meaning": "He bought a car.",
+   "topic": "Measure words",
+   "note": "เขาซื้อรถหนึ่งคัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我有两双鞋。",
+   "pron": "wǒ yǒu liǎng shuāng xié.",
+   "meaning": "I have two pairs of shoes.",
+   "topic": "Measure words",
+   "note": "ฉันมีรองเท้าสองคู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这件衣服很漂亮。",
+   "pron": "zhè jiàn yīfu hěn piàoliang.",
+   "meaning": "This piece of clothing is very pretty.",
+   "topic": "Measure words",
+   "note": "เสื้อตัวนี้สวยมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想买一条裤子。",
+   "pron": "wǒ xiǎng mǎi yì tiáo kùzi.",
+   "meaning": "I want to buy a pair of trousers.",
+   "topic": "Measure words",
+   "note": "ฉันอยากซื้อกางเกงหนึ่งตัว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们班有二十个学生。",
+   "pron": "wǒmen bān yǒu èrshí ge xuésheng.",
+   "meaning": "Our class has twenty students.",
+   "topic": "Measure words",
+   "note": "ห้องเรียนเรามีนักเรียนยี่สิบคน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你家有几口人？",
+   "pron": "nǐ jiā yǒu jǐ kǒu rén?",
+   "meaning": "How many people are in your family?",
+   "topic": "Measure words",
+   "note": "บ้านคุณมีกี่คน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要一碗米饭和一碗汤。",
+   "pron": "wǒ yào yì wǎn mǐfàn hé yì wǎn tāng.",
+   "meaning": "I'd like a bowl of rice and a bowl of soup.",
+   "topic": "Measure words",
+   "note": "ขอข้าวหนึ่งถ้วยกับซุปหนึ่งถ้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "来一盘饺子吧。",
+   "pron": "lái yì pán jiǎozi ba.",
+   "meaning": "Let's have a plate of dumplings.",
+   "topic": "Measure words",
+   "note": "เอาเกี๊ยวหนึ่งจานเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要一份牛肉炒饭。",
+   "pron": "wǒ yào yí fèn niúròu chǎofàn.",
+   "meaning": "I'd like a portion of beef fried rice.",
+   "topic": "Measure words",
+   "note": "ขอข้าวผัดเนื้อหนึ่งที่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这台电脑多少钱？",
+   "pron": "zhè tái diànnǎo duōshao qián?",
+   "meaning": "How much is this computer?",
+   "topic": "Measure words",
+   "note": "คอมพิวเตอร์เครื่องนี้ราคาเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想买一部手机。",
+   "pron": "wǒ xiǎng mǎi yí bù shǒujī.",
+   "meaning": "I want to buy a mobile phone.",
+   "topic": "Measure words",
+   "note": "ฉันอยากซื้อมือถือสักเครื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们去看一部电影吧。",
+   "pron": "wǒmen qù kàn yí bù diànyǐng ba.",
+   "meaning": "Let's go and see a film.",
+   "topic": "Measure words",
+   "note": "ไปดูหนังกันสักเรื่องเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "宿舍里有一台空调。",
+   "pron": "sùshè li yǒu yì tái kōngtiáo.",
+   "meaning": "There's an air conditioner in the dorm.",
+   "topic": "Measure words",
+   "note": "ในหอพักมีแอร์หนึ่งเครื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请给我一张纸。",
+   "pron": "qǐng gěi wǒ yì zhāng zhǐ.",
+   "meaning": "Please give me a sheet of paper.",
+   "topic": "Measure words",
+   "note": "ขอกระดาษหนึ่งแผ่น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我买了两张电影票。",
+   "pron": "wǒ mǎi le liǎng zhāng diànyǐng piào.",
+   "meaning": "I bought two film tickets.",
+   "topic": "Measure words",
+   "note": "ฉันซื้อตั๋วหนังสองใบ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你有几支笔？",
+   "pron": "nǐ yǒu jǐ zhī bǐ?",
+   "meaning": "How many pens do you have?",
+   "topic": "Measure words",
+   "note": "คุณมีปากกากี่ด้าม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "学校旁边有一家银行。",
+   "pron": "xuéxiào pángbiān yǒu yì jiā yínháng.",
+   "meaning": "There's a bank next to the school.",
+   "topic": "Measure words",
+   "note": "ข้างโรงเรียนมีธนาคารแห่งหนึ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我送你一件礼物。",
+   "pron": "wǒ sòng nǐ yí jiàn lǐwù.",
+   "meaning": "I'll give you a present.",
+   "topic": "Measure words",
+   "note": "ฉันให้ของขวัญคุณหนึ่งชิ้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一个苹果多少钱？",
+   "pron": "yí ge píngguǒ duōshao qián?",
+   "meaning": "How much is one apple?",
+   "topic": "Measure words",
+   "note": "แอปเปิลลูกหนึ่งราคาเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要两斤香蕉。",
+   "pron": "wǒ yào liǎng jīn xiāngjiāo.",
+   "meaning": "I'd like two jin (one kilo) of bananas.",
+   "topic": "Measure words",
+   "note": "ขอกล้วยสองชั่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一瓶可乐三块钱。",
+   "pron": "yì píng kělè sān kuài qián.",
+   "meaning": "A bottle of cola is three yuan.",
+   "topic": "Measure words",
+   "note": "โคล่าขวดละสามหยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我喝了一杯茶。",
+   "pron": "wǒ hē le yì bēi chá.",
+   "meaning": "I drank a cup of tea.",
+   "topic": "Measure words",
+   "note": "ฉันดื่มชาไปหนึ่งแก้ว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他有一顶红色的帽子。",
+   "pron": "tā yǒu yì dǐng hóngsè de màozi.",
+   "meaning": "He has a red hat.",
+   "topic": "Measure words",
+   "note": "เขามีหมวกสีแดงหนึ่งใบ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我要买一双袜子。",
+   "pron": "wǒ yào mǎi yì shuāng wàzi.",
+   "meaning": "I want to buy a pair of socks.",
+   "topic": "Measure words",
+   "note": "ฉันจะซื้อถุงเท้าหนึ่งคู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请给我一双筷子。",
+   "pron": "qǐng gěi wǒ yì shuāng kuàizi.",
+   "meaning": "Please give me a pair of chopsticks.",
+   "topic": "Measure words",
+   "note": "ขอตะเกียบหนึ่งคู่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这把椅子是谁的？",
+   "pron": "zhè bǎ yǐzi shì shéi de?",
+   "meaning": "Whose chair is this?",
+   "topic": "Measure words",
+   "note": "เก้าอี้ตัวนี้เป็นของใคร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "那里有一群羊。",
+   "pron": "nàli yǒu yì qún yáng.",
+   "meaning": "There's a flock of sheep over there.",
+   "topic": "Measure words",
+   "note": "ตรงนั้นมีแกะฝูงหนึ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想吃一块蛋糕。",
+   "pron": "wǒ xiǎng chī yí kuài dàngāo.",
+   "meaning": "I want to eat a piece of cake.",
+   "topic": "Measure words",
+   "note": "ฉันอยากกินเค้กสักชิ้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他给我一块巧克力。",
+   "pron": "tā gěi wǒ yí kuài qiǎokèlì.",
+   "meaning": "He gave me a piece of chocolate.",
+   "topic": "Measure words",
+   "note": "เขาให้ช็อกโกแลตฉันหนึ่งชิ้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们家有一台洗衣机。",
+   "pron": "wǒmen jiā yǒu yì tái xǐyījī.",
+   "meaning": "Our home has a washing machine.",
+   "topic": "Measure words",
+   "note": "บ้านเรามีเครื่องซักผ้าหนึ่งเครื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "一盒牛奶多少钱？",
+   "pron": "yì hé niúnǎi duōshao qián?",
+   "meaning": "How much is a box of milk?",
+   "topic": "Measure words",
+   "note": "นมกล่องหนึ่งราคาเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我买了一袋牛奶。",
+   "pron": "wǒ mǎi le yí dài niúnǎi.",
+   "meaning": "I bought a bag of milk.",
+   "topic": "Measure words",
+   "note": "ฉันซื้อนมมาหนึ่งถุง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这个月我买了五本书。",
+   "pron": "zhège yuè wǒ mǎi le wǔ běn shū.",
+   "meaning": "I bought five books this month.",
+   "topic": "Measure words",
+   "note": "เดือนนี้ฉันซื้อหนังสือห้าเล่ม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "宿舍里有一张中国地图。",
+   "pron": "sùshè li yǒu yì zhāng Zhōngguó dìtú.",
+   "meaning": "There's a map of China in the dorm.",
+   "topic": "Measure words",
+   "note": "ในหอพักมีแผนที่ประเทศจีนหนึ่งแผ่น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "鱼多少钱一斤？",
+   "pron": "yú duōshao qián yì jīn?",
+   "meaning": "How much is fish per jin?",
+   "topic": "Measure words",
+   "note": "ปลาชั่งละเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我有一个哥哥和两个妹妹。",
+   "pron": "wǒ yǒu yí ge gēge hé liǎng ge mèimei.",
+   "meaning": "I have an older brother and two younger sisters.",
+   "topic": "Measure words",
+   "note": "ฉันมีพี่ชายหนึ่งคนกับน้องสาวสองคน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "教室有两扇门。",
+   "pron": "jiàoshì yǒu liǎng shàn mén.",
+   "meaning": "The classroom has two doors.",
+   "topic": "Measure words",
+   "note": "ห้องเรียนมีประตูสองบาน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我买了一个新书包。",
+   "pron": "wǒ mǎi le yí ge xīn shūbāo.",
+   "meaning": "I bought a new schoolbag.",
+   "topic": "Measure words",
+   "note": "ฉันซื้อกระเป๋านักเรียนใบใหม่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我只有一个问题。",
+   "pron": "wǒ zhǐ yǒu yí ge wèntí.",
+   "meaning": "I only have one question.",
+   "topic": "Measure words",
+   "note": "ฉันมีคำถามแค่ข้อเดียว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "留学生楼在哪儿？",
+   "pron": "liúxuéshēng lóu zài nǎr?",
+   "meaning": "Where is the international student building?",
+   "topic": "Directions",
+   "note": "ตึกนักศึกษาต่างชาติอยู่ที่ไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "教学楼在图书馆北边。",
+   "pron": "jiàoxuélóu zài túshūguǎn běibian.",
+   "meaning": "The classroom building is north of the library.",
+   "topic": "Directions",
+   "note": "อาคารเรียนอยู่ทางทิศเหนือของห้องสมุด"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "体育馆在运动场西边。",
+   "pron": "tǐyùguǎn zài yùndòngchǎng xībian.",
+   "meaning": "The gym is west of the sports ground.",
+   "topic": "Directions",
+   "note": "โรงยิมอยู่ทางทิศตะวันตกของสนามกีฬา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "饭馆在超市南边。",
+   "pron": "fànguǎn zài chāoshì nánbian.",
+   "meaning": "The restaurant is south of the supermarket.",
+   "topic": "Directions",
+   "note": "ร้านอาหารอยู่ทางทิศใต้ของซูเปอร์มาร์เก็ต"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "银行在东边，不远。",
+   "pron": "yínháng zài dōngbian, bù yuǎn.",
+   "meaning": "The bank is to the east, not far.",
+   "topic": "Directions",
+   "note": "ธนาคารอยู่ทางทิศตะวันออก ไม่ไกล"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我跟你一起去吧。",
+   "pron": "wǒ gēn nǐ yìqǐ qù ba.",
+   "meaning": "I'll go with you.",
+   "topic": "Directions",
+   "note": "ฉันไปด้วยกันกับคุณเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请问，卫生间在哪儿？",
+   "pron": "qǐngwèn, wèishēngjiān zài nǎr?",
+   "meaning": "Excuse me, where is the toilet?",
+   "topic": "Directions",
+   "note": "ขอถามหน่อย ห้องน้ำอยู่ที่ไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "卫生间就在前边。",
+   "pron": "wèishēngjiān jiù zài qiánbian.",
+   "meaning": "The toilet is just ahead.",
+   "topic": "Directions",
+   "note": "ห้องน้ำอยู่ข้างหน้านี่เอง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "商店里边有卫生间吗？",
+   "pron": "shāngdiàn lǐbian yǒu wèishēngjiān ma?",
+   "meaning": "Is there a toilet inside the shop?",
+   "topic": "Directions",
+   "note": "ในร้านมีห้องน้ำไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你看，就在那儿。",
+   "pron": "nǐ kàn, jiù zài nàr.",
+   "meaning": "Look, it's right there.",
+   "topic": "Directions",
+   "note": "ดูสิ อยู่ตรงนั้นเลย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "书店在邮局旁边。",
+   "pron": "shūdiàn zài yóujú pángbiān.",
+   "meaning": "The bookshop is next to the post office.",
+   "topic": "Directions",
+   "note": "ร้านหนังสืออยู่ข้างไปรษณีย์"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的书包在桌子上边。",
+   "pron": "wǒ de shūbāo zài zhuōzi shàngbian.",
+   "meaning": "My schoolbag is on the table.",
+   "topic": "Directions",
+   "note": "กระเป๋านักเรียนของฉันอยู่บนโต๊ะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "宿舍后边是食堂。",
+   "pron": "sùshè hòubian shì shítáng.",
+   "meaning": "Behind the dorm is the canteen.",
+   "topic": "Directions",
+   "note": "ข้างหลังหอพักคือโรงอาหาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "外边很冷，我们在里边吧。",
+   "pron": "wàibian hěn lěng, wǒmen zài lǐbian ba.",
+   "meaning": "It's cold outside, let's stay inside.",
+   "topic": "Directions",
+   "note": "ข้างนอกหนาวมาก อยู่ข้างในกันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "学校里有一个很大的运动场。",
+   "pron": "xuéxiào li yǒu yí ge hěn dà de yùndòngchǎng.",
+   "meaning": "The school has a very big sports ground.",
+   "topic": "Directions",
+   "note": "ในโรงเรียนมีสนามกีฬาใหญ่มากแห่งหนึ่ง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这儿是图书馆，那儿是教学楼。",
+   "pron": "zhèr shì túshūguǎn, nàr shì jiàoxuélóu.",
+   "meaning": "This is the library, that's the classroom building.",
+   "topic": "Directions",
+   "note": "ตรงนี้คือห้องสมุด ตรงนั้นคืออาคารเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "超市远不远？",
+   "pron": "chāoshì yuǎn bu yuǎn?",
+   "meaning": "Is the supermarket far?",
+   "topic": "Directions",
+   "note": "ซูเปอร์มาร์เก็ตไกลไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "不远，就在银行旁边。",
+   "pron": "bù yuǎn, jiù zài yínháng pángbiān.",
+   "meaning": "Not far, it's right next to the bank.",
+   "topic": "Directions",
+   "note": "ไม่ไกล อยู่ข้างธนาคารนี่เอง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我去商场买东西。",
+   "pron": "wǒ qù shāngchǎng mǎi dōngxi.",
+   "meaning": "I'm going to the mall to shop.",
+   "topic": "Directions",
+   "note": "ฉันไปห้างซื้อของ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你知道邮局在哪儿吗？",
+   "pron": "nǐ zhīdao yóujú zài nǎr ma?",
+   "meaning": "Do you know where the post office is?",
+   "topic": "Directions",
+   "note": "คุณรู้ไหมว่าไปรษณีย์อยู่ที่ไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "对不起，我不知道。",
+   "pron": "duìbuqǐ, wǒ bù zhīdao.",
+   "meaning": "Sorry, I don't know.",
+   "topic": "Directions",
+   "note": "ขอโทษ ฉันไม่รู้"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们的教室在三楼。",
+   "pron": "wǒmen de jiàoshì zài sān lóu.",
+   "meaning": "Our classroom is on the third floor.",
+   "topic": "Directions",
+   "note": "ห้องเรียนของเราอยู่ชั้นสาม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "公园里边有山，有水，还有很多花。",
+   "pron": "gōngyuán lǐbian yǒu shān, yǒu shuǐ, hái yǒu hěn duō huā.",
+   "meaning": "The park has hills, water and lots of flowers.",
+   "topic": "Directions",
+   "note": "ในสวนสาธารณะมีภูเขา มีน้ำ และยังมีดอกไม้มากมาย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我在宿舍外边。",
+   "pron": "wǒ zài sùshè wàibian.",
+   "meaning": "I'm outside the dorm.",
+   "topic": "Directions",
+   "note": "ฉันอยู่ข้างนอกหอพัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们去那里看看吧。",
+   "pron": "wǒmen qù nàli kànkan ba.",
+   "meaning": "Let's go and have a look there.",
+   "topic": "Directions",
+   "note": "ไปดูที่นั่นกันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这件T恤衫是新的。",
+   "pron": "zhè jiàn T xùshān shì xīn de.",
+   "meaning": "This T-shirt is new.",
+   "topic": "Clothes",
+   "note": "เสื้อยืดตัวนี้เป็นตัวใหม่"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "天气冷了，买一件棉衣吧。",
+   "pron": "tiānqì lěng le, mǎi yí jiàn miányī ba.",
+   "meaning": "It's getting cold, buy a padded jacket.",
+   "topic": "Clothes",
+   "note": "อากาศหนาวแล้ว ซื้อเสื้อบุนวมสักตัวเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我喜欢这条红色的裙子。",
+   "pron": "wǒ xǐhuan zhè tiáo hóngsè de qúnzi.",
+   "meaning": "I like this red skirt.",
+   "topic": "Clothes",
+   "note": "ฉันชอบกระโปรงสีแดงตัวนี้"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这条围巾很好看。",
+   "pron": "zhè tiáo wéijīn hěn hǎokàn.",
+   "meaning": "This scarf looks nice.",
+   "topic": "Clothes",
+   "note": "ผ้าพันคอผืนนี้สวยดี"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "他有很多领带。",
+   "pron": "tā yǒu hěn duō lǐngdài.",
+   "meaning": "He has lots of ties.",
+   "topic": "Clothes",
+   "note": "เขามีเนกไทเยอะมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想买两条短裤。",
+   "pron": "wǒ xiǎng mǎi liǎng tiáo duǎnkù.",
+   "meaning": "I want to buy two pairs of shorts.",
+   "topic": "Clothes",
+   "note": "ฉันอยากซื้อกางเกงขาสั้นสองตัว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这双鞋多少钱？",
+   "pron": "zhè shuāng xié duōshao qián?",
+   "meaning": "How much are these shoes?",
+   "topic": "Clothes",
+   "note": "รองเท้าคู่นี้ราคาเท่าไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这顶帽子是我妈妈送我的。",
+   "pron": "zhè dǐng màozi shì wǒ māma sòng wǒ de.",
+   "meaning": "My mum gave me this hat.",
+   "topic": "Clothes",
+   "note": "หมวกใบนี้แม่ให้ฉันมา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的衣服是在商场买的。",
+   "pron": "wǒ de yīfu shì zài shāngchǎng mǎi de.",
+   "meaning": "I bought my clothes at the mall.",
+   "topic": "Clothes",
+   "note": "เสื้อผ้าของฉันซื้อที่ห้าง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这件衬衫太小了。",
+   "pron": "zhè jiàn chènshān tài xiǎo le.",
+   "meaning": "This shirt is too small.",
+   "topic": "Clothes",
+   "note": "เสื้อเชิ้ตตัวนี้เล็กเกินไป"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "宿舍里有床、桌子和椅子。",
+   "pron": "sùshè li yǒu chuáng, zhuōzi hé yǐzi.",
+   "meaning": "The dorm has a bed, a desk and a chair.",
+   "topic": "Home",
+   "note": "ในหอพักมีเตียง โต๊ะ และเก้าอี้"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的床上有一个枕头和一条被子。",
+   "pron": "wǒ de chuáng shang yǒu yí ge zhěntou hé yì tiáo bèizi.",
+   "meaning": "On my bed there's a pillow and a quilt.",
+   "topic": "Home",
+   "note": "บนเตียงของฉันมีหมอนหนึ่งใบกับผ้าห่มหนึ่งผืน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "请把空调关了。",
+   "pron": "qǐng bǎ kōngtiáo guān le.",
+   "meaning": "Please turn off the air conditioner.",
+   "topic": "Home",
+   "note": "ช่วยปิดแอร์ด้วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "电视机在桌子上边。",
+   "pron": "diànshìjī zài zhuōzi shàngbian.",
+   "meaning": "The TV is on the table.",
+   "topic": "Home",
+   "note": "ทีวีอยู่บนโต๊ะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我在看报纸，他在看杂志。",
+   "pron": "wǒ zài kàn bàozhǐ, tā zài kàn zázhì.",
+   "meaning": "I'm reading a newspaper, he's reading a magazine.",
+   "topic": "Home",
+   "note": "ฉันกำลังอ่านหนังสือพิมพ์ เขากำลังอ่านนิตยสาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这条路车很多。",
+   "pron": "zhè tiáo lù chē hěn duō.",
+   "meaning": "There are lots of cars on this road.",
+   "topic": "Home",
+   "note": "ถนนสายนี้รถเยอะมาก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你有剪刀吗？",
+   "pron": "nǐ yǒu jiǎndāo ma?",
+   "meaning": "Do you have scissors?",
+   "topic": "Home",
+   "note": "คุณมีกรรไกรไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的毛巾是白色的。",
+   "pron": "wǒ de máojīn shì báisè de.",
+   "meaning": "My towel is white.",
+   "topic": "Home",
+   "note": "ผ้าขนหนูของฉันเป็นสีขาว"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这张画儿真漂亮！",
+   "pron": "zhè zhāng huàr zhēn piàoliang!",
+   "meaning": "This painting is really beautiful!",
+   "topic": "Home",
+   "note": "ภาพวาดภาพนี้สวยจริง ๆ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的卡在书包里。",
+   "pron": "wǒ de kǎ zài shūbāo li.",
+   "meaning": "My card is in my schoolbag.",
+   "topic": "Home",
+   "note": "บัตรของฉันอยู่ในกระเป๋านักเรียน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我每天早上七点起床，先洗澡，然后去食堂吃早饭。",
+   "pron": "wǒ měi tiān zǎoshang qī diǎn qǐ chuáng, xiān xǐ zǎo, ránhòu qù shítáng chī zǎofàn.",
+   "meaning": "Every morning I get up at seven, shower first, then go to the canteen for breakfast.",
+   "topic": "Longer sentences",
+   "note": "ทุกเช้าฉันตื่นเจ็ดโมง อาบน้ำก่อน แล้วไปกินอาหารเช้าที่โรงอาหาร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我们学校里有教学楼、图书馆、体育馆和运动场。",
+   "pron": "wǒmen xuéxiào li yǒu jiàoxuélóu, túshūguǎn, tǐyùguǎn hé yùndòngchǎng.",
+   "meaning": "Our school has classroom buildings, a library, a gym and a sports ground.",
+   "topic": "Longer sentences",
+   "note": "ในโรงเรียนเรามีอาคารเรียน ห้องสมุด โรงยิม และสนามกีฬา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我去超市买了两斤苹果、一瓶可乐和一盒牛奶。",
+   "pron": "wǒ qù chāoshì mǎi le liǎng jīn píngguǒ, yì píng kělè hé yì hé niúnǎi.",
+   "meaning": "I went to the supermarket and bought two jin of apples, a bottle of cola and a box of milk.",
+   "topic": "Longer sentences",
+   "note": "ฉันไปซูเปอร์ซื้อแอปเปิลสองชั่ง โคล่าหนึ่งขวด และนมหนึ่งกล่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这里的水果很便宜，也很新鲜，你一定要来买。",
+   "pron": "zhèli de shuǐguǒ hěn piányi, yě hěn xīnxiān, nǐ yídìng yào lái mǎi.",
+   "meaning": "The fruit here is cheap and fresh, you must come and buy some.",
+   "topic": "Longer sentences",
+   "note": "ผลไม้ที่นี่ถูกและสดมาก คุณต้องมาซื้อให้ได้"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我的同屋在一家公司工作，周末的时候我们一起做饭。",
+   "pron": "wǒ de tóngwū zài yì jiā gōngsī gōngzuò, zhōumò de shíhou wǒmen yìqǐ zuò fàn.",
+   "meaning": "My roommate works at a company; at the weekend we cook together.",
+   "topic": "Longer sentences",
+   "note": "รูมเมทของฉันทำงานที่บริษัทแห่งหนึ่ง วันหยุดสุดสัปดาห์เราทำอาหารด้วยกัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "下课以后，我们去小茶馆喝茶、聊天儿，休息一下。",
+   "pron": "xià kè yǐhòu, wǒmen qù xiǎo cháguǎn hē chá, liáo tiānr, xiūxi yíxià.",
+   "meaning": "After class we go to a little teahouse to drink tea, chat and rest a bit.",
+   "topic": "Longer sentences",
+   "note": "หลังเลิกเรียน เราไปร้านน้ำชาเล็ก ๆ ดื่มชา คุยเล่น และพักสักหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "公园里有山有水，风景非常漂亮，空气也很新鲜。",
+   "pron": "gōngyuán li yǒu shān yǒu shuǐ, fēngjǐng fēicháng piàoliang, kōngqì yě hěn xīnxiān.",
+   "meaning": "The park has hills and water; the scenery is beautiful and the air is fresh.",
+   "topic": "Longer sentences",
+   "note": "ในสวนมีภูเขามีน้ำ วิวสวยมาก อากาศก็สดชื่น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我想买一部新手机，可是太贵了，我没有那么多钱。",
+   "pron": "wǒ xiǎng mǎi yí bù xīn shǒujī, kěshì tài guì le, wǒ méiyǒu nàme duō qián.",
+   "meaning": "I want to buy a new phone, but it's too expensive; I don't have that much money.",
+   "topic": "Longer sentences",
+   "note": "ฉันอยากซื้อมือถือเครื่องใหม่ แต่แพงเกินไป ฉันไม่มีเงินมากขนาดนั้น"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "今天是我朋友的生日，我送他一本书和一支笔。",
+   "pron": "jīntiān shì wǒ péngyou de shēngrì, wǒ sòng tā yì běn shū hé yì zhī bǐ.",
+   "meaning": "Today is my friend's birthday; I'm giving him a book and a pen.",
+   "topic": "Longer sentences",
+   "note": "วันนี้วันเกิดเพื่อนฉัน ฉันให้หนังสือหนึ่งเล่มกับปากกาหนึ่งด้ามแก่เขา"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我不知道银行在哪儿，你可以跟我一起去吗？",
+   "pron": "wǒ bù zhīdao yínháng zài nǎr, nǐ kěyǐ gēn wǒ yìqǐ qù ma?",
+   "meaning": "I don't know where the bank is; can you go with me?",
+   "topic": "Longer sentences",
+   "note": "ฉันไม่รู้ว่าธนาคารอยู่ที่ไหน คุณไปด้วยกันกับฉันได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我家有五口人：爸爸、妈妈、姐姐、弟弟和我。",
+   "pron": "wǒ jiā yǒu wǔ kǒu rén: bàba, māma, jiějie, dìdi hé wǒ.",
+   "meaning": "There are five people in my family: dad, mum, my older sister, my younger brother and me.",
+   "topic": "Longer sentences",
+   "note": "บ้านฉันมีห้าคน: พ่อ แม่ พี่สาว น้องชาย และฉัน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "星期六上午我去游泳，下午跟朋友去看电影。",
+   "pron": "xīngqīliù shàngwǔ wǒ qù yóuyǒng, xiàwǔ gēn péngyou qù kàn diànyǐng.",
+   "meaning": "On Saturday morning I go swimming; in the afternoon I see a film with friends.",
+   "topic": "Longer sentences",
+   "note": "เช้าวันเสาร์ฉันไปว่ายน้ำ ตอนบ่ายไปดูหนังกับเพื่อน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "天气太热了，我很饿，也很渴，我们去吃饭吧。",
+   "pron": "tiānqì tài rè le, wǒ hěn è, yě hěn kě, wǒmen qù chī fàn ba.",
+   "meaning": "It's too hot; I'm hungry and thirsty, let's go and eat.",
+   "topic": "Longer sentences",
+   "note": "อากาศร้อนเกินไป ฉันหิวและกระหายน้ำ ไปกินข้าวกันเถอะ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "宿舍里有一台空调、一台电视机，还有一台洗衣机。",
+   "pron": "sùshè li yǒu yì tái kōngtiáo, yì tái diànshìjī, hái yǒu yì tái xǐyījī.",
+   "meaning": "The dorm has an air conditioner, a TV and also a washing machine.",
+   "topic": "Longer sentences",
+   "note": "ในหอพักมีแอร์หนึ่งเครื่อง ทีวีหนึ่งเครื่อง และยังมีเครื่องซักผ้าอีกหนึ่งเครื่อง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我从星期一到星期五都很忙，周末有时间休息。",
+   "pron": "wǒ cóng xīngqīyī dào xīngqīwǔ dōu hěn máng, zhōumò yǒu shíjiān xiūxi.",
+   "meaning": "I'm busy from Monday to Friday; at the weekend I have time to rest.",
+   "topic": "Longer sentences",
+   "note": "ฉันยุ่งตั้งแต่วันจันทร์ถึงวันศุกร์ วันหยุดสุดสัปดาห์มีเวลาพัก"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "这件衣服很漂亮，也不贵，一共一百二十块钱。",
+   "pron": "zhè jiàn yīfu hěn piàoliang, yě bú guì, yígòng yìbǎi èrshí kuài qián.",
+   "meaning": "This outfit is pretty and not expensive, 120 yuan in all.",
+   "topic": "Longer sentences",
+   "note": "ชุดนี้สวยและไม่แพง ทั้งหมด 120 หยวน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "吃饭的时候，我们常常用中文聊天儿。",
+   "pron": "chī fàn de shíhou, wǒmen chángcháng yòng Zhōngwén liáo tiānr.",
+   "meaning": "When we eat, we often chat in Chinese.",
+   "topic": "Longer sentences",
+   "note": "ตอนกินข้าว เรามักคุยกันเป็นภาษาจีน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我听说那个公园的花特别漂亮。",
+   "pron": "wǒ tīngshuō nàge gōngyuán de huā tèbié piàoliang.",
+   "meaning": "I hear the flowers in that park are especially beautiful.",
+   "topic": "Longer sentences",
+   "note": "ฉันได้ยินมาว่าดอกไม้ในสวนนั้นสวยเป็นพิเศษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "老师说明天上午八点考试，我们要早一点儿起床。",
+   "pron": "lǎoshī shuō míngtiān shàngwǔ bā diǎn kǎoshì, wǒmen yào zǎo yìdiǎnr qǐ chuáng.",
+   "meaning": "The teacher says the exam is at 8 tomorrow morning, so we need to get up a bit earlier.",
+   "topic": "Longer sentences",
+   "note": "อาจารย์บอกว่าพรุ่งนี้สอบแปดโมงเช้า เราต้องตื่นเช้าหน่อย"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "我买了三斤梨，营业员说这种梨特别甜。",
+   "pron": "wǒ mǎi le sān jīn lí, yíngyèyuán shuō zhè zhǒng lí tèbié tián.",
+   "meaning": "I bought three jin of pears; the shop assistant said this kind is especially sweet.",
+   "topic": "Longer sentences",
+   "note": "ฉันซื้อสาลี่สามชั่ง พนักงานบอกว่าสาลี่ชนิดนี้หวานเป็นพิเศษ"
   }
  ]
 }
