@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-11-28T09:02:13+00:00",
+ "exportedAt": "2026-12-09T04:04:01+00:00",
  "words": [
   {
    "lang": "zh",
@@ -1169,6 +1169,24 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "馒头",
+   "pron": "mántou",
+   "meaning": "Plain steamed bun",
+   "topic": "Food & ordering",
+   "note": "หมั่นโถว"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "粽子",
+   "pron": "zòngzi",
+   "meaning": "Sticky rice dumpling in bamboo leaves",
+   "topic": "Food & ordering",
+   "note": "บ๊ะจ่าง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "中国",
    "pron": "Zhōngguó",
    "meaning": "China",
@@ -1502,6 +1520,15 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "百万",
+   "pron": "bǎiwàn",
+   "meaning": "Million",
+   "topic": "Numbers",
+   "note": "ล้าน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "头",
    "pron": "tóu",
    "meaning": "Head",
@@ -1651,6 +1678,24 @@
    "meaning": "Brain",
    "topic": "Body",
    "note": "สมอง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "疼",
+   "pron": "téng",
+   "meaning": "Painful / to hurt (头疼)",
+   "topic": "Body",
+   "note": "เจ็บ, ปวด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "痛",
+   "pron": "tòng",
+   "meaning": "Pain / to ache",
+   "topic": "Body",
+   "note": "เจ็บ, ปวด"
   },
   {
    "lang": "zh",
@@ -3041,6 +3086,15 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "哪里",
+   "pron": "nǎlǐ",
+   "meaning": "Where",
+   "topic": "Question words",
+   "note": "ที่ไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "一起",
    "pron": "yìqǐ",
    "meaning": "Together",
@@ -3415,6 +3469,42 @@
    "meaning": "Or (in questions) / still",
    "topic": "Little words",
    "note": "หรือ (ในคำถาม), ยังคง"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "哦",
+   "pron": "ò",
+   "meaning": "Oh (I see)",
+   "topic": "Little words",
+   "note": "อ๋อ, โอ้"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "行",
+   "pron": "xíng",
+   "meaning": "OK / all right / will do",
+   "topic": "Little words",
+   "note": "ได้, โอเค"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "真的",
+   "pron": "zhēn de",
+   "meaning": "Really / true",
+   "topic": "Little words",
+   "note": "จริง ๆ, จริงเหรอ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "得",
+   "pron": "de",
+   "meaning": "Particle after a verb (听得懂 = can understand)",
+   "topic": "Little words",
+   "note": "คำช่วยหลังกริยา (听得懂 = ฟังเข้าใจได้)"
   },
   {
    "lang": "zh",
@@ -4022,6 +4112,96 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "怕",
+   "pron": "pà",
+   "meaning": "To be afraid of",
+   "topic": "Actions",
+   "note": "กลัว"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "懂",
+   "pron": "dǒng",
+   "meaning": "To understand",
+   "topic": "Actions",
+   "note": "เข้าใจ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "听懂",
+   "pron": "tīngdǒng",
+   "meaning": "To understand (what you hear)",
+   "topic": "Actions",
+   "note": "ฟังเข้าใจ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "看懂",
+   "pron": "kàndǒng",
+   "meaning": "To understand (what you read or see)",
+   "topic": "Actions",
+   "note": "อ่านเข้าใจ, ดูเข้าใจ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "听到",
+   "pron": "tīngdào",
+   "meaning": "To hear",
+   "topic": "Actions",
+   "note": "ได้ยิน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "看到",
+   "pron": "kàndào",
+   "meaning": "To see",
+   "topic": "Actions",
+   "note": "เห็น, มองเห็น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "找到",
+   "pron": "zhǎodào",
+   "meaning": "To find (successfully)",
+   "topic": "Actions",
+   "note": "หาเจอ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "结束",
+   "pron": "jiéshù",
+   "meaning": "To end / finish",
+   "topic": "Actions",
+   "note": "จบ, สิ้นสุด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "帮",
+   "pron": "bāng",
+   "meaning": "To help (帮我)",
+   "topic": "Actions",
+   "note": "ช่วย"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "帮忙",
+   "pron": "bāng máng",
+   "meaning": "To help / do a favour",
+   "topic": "Actions",
+   "note": "ช่วยเหลือ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "漂亮",
    "pron": "piàoliang",
    "meaning": "Beautiful / pretty",
@@ -4189,6 +4369,60 @@
    "meaning": "Happy / joyful (生日快乐)",
    "topic": "Describing",
    "note": "มีความสุข"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "快",
+   "pron": "kuài",
+   "meaning": "Fast / quick",
+   "topic": "Describing",
+   "note": "เร็ว"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "慢",
+   "pron": "màn",
+   "meaning": "Slow",
+   "topic": "Describing",
+   "note": "ช้า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "新",
+   "pron": "xīn",
+   "meaning": "New",
+   "topic": "Describing",
+   "note": "ใหม่"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "旧",
+   "pron": "jiù",
+   "meaning": "Old (not new)",
+   "topic": "Describing",
+   "note": "เก่า"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "低",
+   "pron": "dī",
+   "meaning": "Low",
+   "topic": "Describing",
+   "note": "ต่ำ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "近",
+   "pron": "jìn",
+   "meaning": "Near / close",
+   "topic": "Describing",
+   "note": "ใกล้"
   },
   {
    "lang": "zh",
@@ -4891,6 +5125,15 @@
    "meaning": "Measure word for hats (一顶帽子)",
    "topic": "Measure words",
    "note": "ใบ (หมวก)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "次",
+   "pron": "cì",
+   "meaning": "Time(s) (一次 = once)",
+   "topic": "Measure words",
+   "note": "ครั้ง"
   },
   {
    "lang": "zh",

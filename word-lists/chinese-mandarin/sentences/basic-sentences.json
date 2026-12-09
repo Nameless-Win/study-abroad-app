@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-11-28T09:42:02+00:00",
+ "exportedAt": "2026-12-09T04:04:01+00:00",
  "words": [
   {
    "lang": "zh",
@@ -4540,6 +4540,447 @@
    "meaning": "I bought three jin of pears; the shop assistant said this kind is especially sweet.",
    "topic": "Longer sentences",
    "note": "ฉันซื้อสาลี่สามชั่ง พนักงานบอกว่าสาลี่ชนิดนี้หวานเป็นพิเศษ"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "对吗？",
+   "pron": "duì ma?",
+   "meaning": "Is that right?",
+   "topic": "Short questions",
+   "note": "ถูกไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "能吗？",
+   "pron": "néng ma?",
+   "meaning": "Can you? / Is it possible?",
+   "topic": "Short questions",
+   "note": "ได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "怕吗？",
+   "pron": "pà ma?",
+   "meaning": "Are you scared?",
+   "topic": "Short questions",
+   "note": "กลัวไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "痛吗？",
+   "pron": "tòng ma?",
+   "meaning": "Does it hurt?",
+   "topic": "Short questions",
+   "note": "เจ็บไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "难吗？",
+   "pron": "nán ma?",
+   "meaning": "Is it difficult?",
+   "topic": "Short questions",
+   "note": "ยากไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "快吗？",
+   "pron": "kuài ma?",
+   "meaning": "Is it fast?",
+   "topic": "Short questions",
+   "note": "เร็วไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "慢吗？",
+   "pron": "màn ma?",
+   "meaning": "Is it slow?",
+   "topic": "Short questions",
+   "note": "ช้าไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "大吗？",
+   "pron": "dà ma?",
+   "meaning": "Is it big?",
+   "topic": "Short questions",
+   "note": "ใหญ่ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "小吗？",
+   "pron": "xiǎo ma?",
+   "meaning": "Is it small?",
+   "topic": "Short questions",
+   "note": "เล็กไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "多吗？",
+   "pron": "duō ma?",
+   "meaning": "Is it a lot?",
+   "topic": "Short questions",
+   "note": "เยอะไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "少吗？",
+   "pron": "shǎo ma?",
+   "meaning": "Is it too little?",
+   "topic": "Short questions",
+   "note": "น้อยไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "新吗？",
+   "pron": "xīn ma?",
+   "meaning": "Is it new?",
+   "topic": "Short questions",
+   "note": "ใหม่ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "旧吗？",
+   "pron": "jiù ma?",
+   "meaning": "Is it old?",
+   "topic": "Short questions",
+   "note": "เก่าไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "高吗？",
+   "pron": "gāo ma?",
+   "meaning": "Is it tall / high?",
+   "topic": "Short questions",
+   "note": "สูงไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "低吗？",
+   "pron": "dī ma?",
+   "meaning": "Is it low?",
+   "topic": "Short questions",
+   "note": "ต่ำไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "近吗？",
+   "pron": "jìn ma?",
+   "meaning": "Is it near?",
+   "topic": "Short questions",
+   "note": "ใกล้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "甜吗？",
+   "pron": "tián ma?",
+   "meaning": "Is it sweet?",
+   "topic": "Short questions",
+   "note": "หวานไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "辣吗？",
+   "pron": "là ma?",
+   "meaning": "Is it spicy?",
+   "topic": "Short questions",
+   "note": "เผ็ดไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "咸吗？",
+   "pron": "xián ma?",
+   "meaning": "Is it salty?",
+   "topic": "Short questions",
+   "note": "เค็มไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "忙不忙？",
+   "pron": "máng bu máng?",
+   "meaning": "Are you busy?",
+   "topic": "Short questions",
+   "note": "ยุ่งไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "好不好？",
+   "pron": "hǎo bu hǎo?",
+   "meaning": "Is that OK? / Is it good?",
+   "topic": "Short questions",
+   "note": "ดีไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "行不行？",
+   "pron": "xíng bu xíng?",
+   "meaning": "Is that all right?",
+   "topic": "Short questions",
+   "note": "ได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "要不要？",
+   "pron": "yào bu yào?",
+   "meaning": "Do you want it?",
+   "topic": "Short questions",
+   "note": "เอาไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "去不去？",
+   "pron": "qù bu qù?",
+   "meaning": "Are you going?",
+   "topic": "Short questions",
+   "note": "ไปไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "来不来？",
+   "pron": "lái bu lái?",
+   "meaning": "Are you coming?",
+   "topic": "Short questions",
+   "note": "มาไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "吃不吃？",
+   "pron": "chī bu chī?",
+   "meaning": "Will you eat (it)?",
+   "topic": "Short questions",
+   "note": "กินไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "喝不喝？",
+   "pron": "hē bu hē?",
+   "meaning": "Will you drink (it)?",
+   "topic": "Short questions",
+   "note": "ดื่มไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "买不买？",
+   "pron": "mǎi bu mǎi?",
+   "meaning": "Are you buying (it)?",
+   "topic": "Short questions",
+   "note": "ซื้อไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "看不看？",
+   "pron": "kàn bu kàn?",
+   "meaning": "Will you watch (it)?",
+   "topic": "Short questions",
+   "note": "ดูไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "听得到吗？",
+   "pron": "tīng de dào ma?",
+   "meaning": "Can you hear (me)?",
+   "topic": "Short questions",
+   "note": "ได้ยินไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "看得到吗？",
+   "pron": "kàn de dào ma?",
+   "meaning": "Can you see (it)?",
+   "topic": "Short questions",
+   "note": "มองเห็นไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "听得懂吗？",
+   "pron": "tīng de dǒng ma?",
+   "meaning": "Can you understand (what you hear)?",
+   "topic": "Short questions",
+   "note": "ฟังเข้าใจไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "看得懂吗？",
+   "pron": "kàn de dǒng ma?",
+   "meaning": "Can you understand it (reading)?",
+   "topic": "Short questions",
+   "note": "อ่านเข้าใจไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "找到了吗？",
+   "pron": "zhǎodào le ma?",
+   "meaning": "Did you find it?",
+   "topic": "Short questions",
+   "note": "หาเจอหรือยัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "准备好了吗？",
+   "pron": "zhǔnbèi hǎo le ma?",
+   "meaning": "Are you ready?",
+   "topic": "Short questions",
+   "note": "พร้อมหรือยัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "开始了吗？",
+   "pron": "kāishǐ le ma?",
+   "meaning": "Has it started?",
+   "topic": "Short questions",
+   "note": "เริ่มหรือยัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "结束了吗？",
+   "pron": "jiéshù le ma?",
+   "meaning": "Is it over?",
+   "topic": "Short questions",
+   "note": "จบหรือยัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "下班了吗？",
+   "pron": "xiàbān le ma?",
+   "meaning": "Have you finished work?",
+   "topic": "Short questions",
+   "note": "เลิกงานหรือยัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "回家了吗？",
+   "pron": "huíjiā le ma?",
+   "meaning": "Are you home yet?",
+   "topic": "Short questions",
+   "note": "กลับบ้านหรือยัง"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你去哪儿？",
+   "pron": "nǐ qù nǎr?",
+   "meaning": "Where are you going?",
+   "topic": "Short questions",
+   "note": "คุณไปไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你找谁？",
+   "pron": "nǐ zhǎo shéi?",
+   "meaning": "Who are you looking for?",
+   "topic": "Short questions",
+   "note": "คุณหาใคร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你要什么？",
+   "pron": "nǐ yào shénme?",
+   "meaning": "What do you want?",
+   "topic": "Short questions",
+   "note": "คุณต้องการอะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你叫什么？",
+   "pron": "nǐ jiào shénme?",
+   "meaning": "What's your name?",
+   "topic": "Short questions",
+   "note": "คุณชื่ออะไร"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你住哪里？",
+   "pron": "nǐ zhù nǎlǐ?",
+   "meaning": "Where do you live?",
+   "topic": "Short questions",
+   "note": "คุณอยู่ที่ไหน"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "你会中文吗？",
+   "pron": "nǐ huì Zhōngwén ma?",
+   "meaning": "Do you speak Chinese?",
+   "topic": "Short questions",
+   "note": "คุณพูดภาษาจีนได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "可以帮我吗？",
+   "pron": "kěyǐ bāng wǒ ma?",
+   "meaning": "Can you help me?",
+   "topic": "Short questions",
+   "note": "ช่วยฉันได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "可以便宜点吗？",
+   "pron": "kěyǐ piányi diǎn ma?",
+   "meaning": "Can you make it cheaper?",
+   "topic": "Short questions",
+   "note": "ลดหน่อยได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "可以再说一次吗？",
+   "pron": "kěyǐ zài shuō yí cì ma?",
+   "meaning": "Can you say it again?",
+   "topic": "Short questions",
+   "note": "พูดอีกครั้งได้ไหม"
+  },
+  {
+   "lang": "zh",
+   "kind": "sentence",
+   "text": "可以慢一点吗？",
+   "pron": "kěyǐ màn yìdiǎn ma?",
+   "meaning": "Can you speak a bit slower?",
+   "topic": "Short questions",
+   "note": "พูดช้าลงหน่อยได้ไหม"
   }
  ]
 }
