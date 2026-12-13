@@ -6,7 +6,7 @@ A free companion app for international students. It works offline, needs no acco
 
 ## Install it on your phone
 
-Watch the 1½-minute video (Android and iPhone, English captions):
+Watch the 1½-minute video (Android and iPhone):
 
 
 https://github.com/user-attachments/assets/a3e7fa7c-f411-43c7-84e1-9cc7025a9d4b
