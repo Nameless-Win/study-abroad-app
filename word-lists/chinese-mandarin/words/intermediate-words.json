@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-12-13T08:20:19+00:00",
+ "exportedAt": "2026-12-13T15:26:39+00:00",
  "words": [
   {
    "lang": "zh",
@@ -2411,15 +2411,6 @@
   {
    "lang": "zh",
    "kind": "word",
-   "text": "经常",
-   "pron": "jīngcháng",
-   "meaning": "Often",
-   "topic": "Time",
-   "note": "บ่อย ๆ"
-  },
-  {
-   "lang": "zh",
-   "kind": "word",
    "text": "总是",
    "pron": "zǒngshì",
    "meaning": "Always",
@@ -2510,20 +2501,20 @@
   {
    "lang": "zh",
    "kind": "word",
-   "text": "因为",
-   "pron": "yīnwèi",
-   "meaning": "Because",
-   "topic": "Linking words",
-   "note": "เพราะว่า"
+   "text": "一直",
+   "pron": "yìzhí",
+   "meaning": "All along / continuously",
+   "topic": "Time",
+   "note": "ตลอด, มาตลอด"
   },
   {
    "lang": "zh",
    "kind": "word",
-   "text": "所以",
-   "pron": "suǒyǐ",
-   "meaning": "So / therefore",
-   "topic": "Linking words",
-   "note": "ดังนั้น"
+   "text": "偶尔",
+   "pron": "ǒu'ěr",
+   "meaning": "Occasionally",
+   "topic": "Time",
+   "note": "บางครั้ง, นาน ๆ ครั้ง"
   },
   {
    "lang": "zh",
@@ -2704,6 +2695,15 @@
    "meaning": "In order to / for",
    "topic": "Linking words",
    "note": "เพื่อ"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "不但",
+   "pron": "búdàn",
+   "meaning": "Not only (不但…而且…)",
+   "topic": "Linking words",
+   "note": "ไม่เพียงแต่"
   }
  ]
 }

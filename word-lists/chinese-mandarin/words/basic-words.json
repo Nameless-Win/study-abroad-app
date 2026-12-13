@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-12-13T08:20:19+00:00",
+ "exportedAt": "2026-12-13T15:26:39+00:00",
  "words": [
   {
    "lang": "zh",
@@ -2069,6 +2069,15 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "经常",
+   "pron": "jīngcháng",
+   "meaning": "Often (我经常去图书馆 = I often go to the library)",
+   "topic": "Time",
+   "note": "บ่อย ๆ (我经常去图书馆 = ฉันไปห้องสมุดบ่อย ๆ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "家",
    "pron": "jiā",
    "meaning": "Home / family (measure word for shops, companies: 一家医院)",
@@ -3527,6 +3536,33 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "因为",
+   "pron": "yīnwèi",
+   "meaning": "Because (因为下雨，所以我不去 = because it's raining, I'm not going)",
+   "topic": "Little words",
+   "note": "เพราะว่า (因为下雨，所以我不去 = เพราะฝนตก ฉันจึงไม่ไป)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "所以",
+   "pron": "suǒyǐ",
+   "meaning": "So / therefore (我很累，所以想休息 = I'm tired, so I want to rest)",
+   "topic": "Little words",
+   "note": "ดังนั้น, จึง (我很累，所以想休息 = ฉันเหนื่อย จึงอยากพัก)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "每",
+   "pron": "měi",
+   "meaning": "Every / each (每天 = every day, 每个人 = everyone)",
+   "topic": "Little words",
+   "note": "ทุก (每天 = ทุกวัน, 每个人 = ทุกคน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "休息",
    "pron": "xiūxi",
    "meaning": "Rest",
@@ -4234,6 +4270,15 @@
    "meaning": "To sing (她唱歌很好听 = she sings well)",
    "topic": "Actions",
    "note": "ร้องเพลง (她唱歌很好听 = เธอร้องเพลงเพราะ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "运动",
+   "pron": "yùndòng",
+   "meaning": "To exercise / sport (我每天运动 = I exercise every day)",
+   "topic": "Actions",
+   "note": "ออกกำลังกาย, กีฬา (我每天运动 = ฉันออกกำลังกายทุกวัน)"
   },
   {
    "lang": "zh",
