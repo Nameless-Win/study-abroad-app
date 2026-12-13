@@ -1022,7 +1022,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 <script>
 (function(){
   // Bump on every publish (date + a letter for several in one day). "Check for updates" compares it with the website's copy.
-  const APP_VERSION = "2026-12-13a";
+  const APP_VERSION = "2026-12-13b";
   // Approximate starting rates (units per 1 US dollar). Students should replace them with real rates.
   const DEF = {USD:1, CNY:7.1, THB:33.6, JPY:150, KRW:1380, TWD:31, HKD:7.8, SGD:1.3, MYR:4.3, VND:25500, IDR:16000, PHP:57, INR:85, LAK:21500, KHR:4000, MMK:2100,
     AUD:1.5, NZD:1.7, CAD:1.38, GBP:0.76, EUR:0.88, CHF:0.82, SEK:9.6, NOK:10.3, DKK:6.6, CZK:21.5, PLN:3.7, HUF:350, RUB:85, TRY:40, AED:3.67, MXN:18.5, BRL:5.5};
@@ -1069,7 +1069,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
   let splitItems = [];
   let billFormOpen = false, billPendingStop = null;
   let budgetMode = "add", budgetPending = null;
-  let budgetDraft = null, limitDraft = null, focusBudget = false, focusLimit = false;
+  let budgetDraft = null, limitDraft = null;
   let editingLimit = false, yearOpen = false, viewYear = new Date().getFullYear();
   let pendingDelete = null;
   let editingBudget = false;
@@ -1573,7 +1573,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
         const modes = document.createElement("div"); modes.className="modes"; modes.setAttribute("role","group"); modes.setAttribute("aria-label","How to change the budget");
         [["add","Add money"],["set","Set new total"]].forEach(([k,t])=>{
           const mb=document.createElement("button"); mb.textContent=t; mb.setAttribute("aria-pressed", budgetMode===k);
-          mb.onclick=()=>{ budgetMode=k; budgetDraft=null; render(); $("bIn").focus(); }; modes.appendChild(mb);
+          mb.onclick=()=>{ budgetMode=k; budgetDraft=null; render(); }; modes.appendChild(mb);
         });
         box.appendChild(modes);
       }
@@ -1610,7 +1610,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       };
       $("bSave").onclick = go;
       inp.addEventListener("keydown", e=>{ if(e.key==="Enter") go(); });
-      if (focusBudget){ focusBudget=false; inp.focus(); }
       return;
     }
     const spent = spentLocal(viewMonth), left = budget - spent, p = spent/budget;
@@ -1625,8 +1624,8 @@ button.dfield{padding:0 12px;color:var(--ink)}
     $("bLeft").textContent = signed(left,LOC());
     $("bSub").textContent = fmt(spent,LOC())+" of "+fmt(budget,LOC())+" spent ("+Math.round(p*100)+"%)"+curs().filter(c=>c!==LOC()).map(c=>"  ·  ≈ "+signed(conv(left,LOC(),c,r),c)).join("");
     box.querySelector(".titlewrap").appendChild(helpButton("budget","What is the monthly budget?"));
-    $("bEdit").onclick = ()=>{ editingBudget=true; budgetMode="set"; budgetPending=null; budgetDraft=null; focusBudget=true; render(); };
-    $("bAdd").onclick = ()=>{ editingBudget=true; budgetMode="add"; budgetPending=null; budgetDraft=null; focusBudget=true; render(); };
+    $("bEdit").onclick = ()=>{ editingBudget=true; budgetMode="set"; budgetPending=null; budgetDraft=null; render(); };
+    $("bAdd").onclick = ()=>{ editingBudget=true; budgetMode="add"; budgetPending=null; budgetDraft=null; render(); };
   }
 
   function renderCalendar(items){
@@ -1696,12 +1695,11 @@ button.dfield{padding:0 12px;color:var(--ink)}
         box.append(c, rm);
       }
       box.appendChild(helpButton("limit","What is the daily limit?"));
-      if (focusLimit){ focusLimit=false; inp.focus(); }
       return;
     }
     const t = document.createElement("span"); t.textContent = "Daily limit "+fmt(L,LOC());
     const e = document.createElement("button"); e.className="link"; e.textContent="Edit";
-    e.onclick = ()=>{ editingLimit=true; limitDraft=null; focusLimit=true; render(); };
+    e.onclick = ()=>{ editingLimit=true; limitDraft=null; render(); };
     box.append(t,e,helpButton("limit","What is the daily limit?"));
   }
 
@@ -1973,7 +1971,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       r.querySelector(".what div").textContent = e.desc || "Shared bill";
       r.querySelector(".what small").textContent = prettyDate(e.date,{day:"numeric",month:"short"})+" · bill "+fmt(e.split.total,e.cur)+(back>0 ? " · "+fmt(back,e.cur)+" paid back so far" : "");
       r.querySelector(".money div").textContent = fmt(owed, e.cur);
-      r.querySelector(".money .link").onclick = ()=>{ payback = payback===e.id ? null : e.id; renderOwe(); if (payback) $("pbAmt").focus(); };
+      r.querySelector(".money .link").onclick = ()=>{ payback = payback===e.id ? null : e.id; renderOwe(); };
       host.appendChild(r);
       if (payback===e.id) host.appendChild(paybackForm(e, owed));
     });
@@ -2111,7 +2109,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     const t = document.createElement("span");
     t.textContent = "Rate for "+prettyDate(d,{day:"numeric",month:"short"})+": "+rateText(r)+(r.from>"2000-01-01" ? " (set from "+prettyDate(r.from,{day:"numeric",month:"short"})+")" : "")+". ";
     const a = document.createElement("button"); a.className="link"; a.textContent="Change rate";
-    a.onclick = ()=>{ $("rFrom").value = d; delete $("rateFields").dataset.touched; renderRateFields(rateEntryFor(d)); $("ratesCard").scrollIntoView({block:"start"}); const f=$("rateFields").querySelector("input"); if(f) f.focus(); };
+    a.onclick = ()=>{ $("rFrom").value = d; delete $("rateFields").dataset.touched; renderRateFields(rateEntryFor(d)); $("ratesCard").scrollIntoView({block:"start"}); };
     $("rateLine").append(t,a);
 
     if (!$("rFrom").value) $("rFrom").value = todayISO();
@@ -2175,7 +2173,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       // becomes spending on the day you tap "I paid them back".
       state.iou.push(entry);
       $("amount").value = ""; $("desc").value = "";
-      save(); render(); document.querySelector("#items .nm").focus();
+      save(); render();
       toast("ok", "Saved: you owe "+fmt(entry.amount, entry.cur)+". It's taken from your balance when you pay your friend back.");
       return;
     }
@@ -2185,7 +2183,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     const _m = date.slice(0,7);
     $("amount").value = ""; $("desc").value = "";
     if ($("listScroll")) $("listScroll").scrollTop = 0;   // so the new purchase is in view
-    save([_m]); render(); (addMode==="split" ? document.querySelector("#items .nm") : $("amount")).focus();
+    save([_m]); render();
     checkCrossing(_m, _before);
     const dL = state.expenses.filter(x=>x.date===date).reduce((s,x)=>s+inCur(x,LOC()),0);
     const lastAdded = state.expenses[state.expenses.length-1];
@@ -2221,7 +2219,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
   };
 
   { const lp = loadProfileLocal(); if (lp) profile = {name:String(lp.name||""), photo:String(lp.photo||""), updatedAt:lp.updatedAt||0}; }
-  $("who").onclick = ()=>{ profileOpen = !profileOpen; profileDraft = profileOpen ? {name:profile.name, photo:profile.photo} : null; $("pErr").textContent=""; render(); if (profileOpen) $("pName").focus(); };
+  $("who").onclick = ()=>{ profileOpen = !profileOpen; profileDraft = profileOpen ? {name:profile.name, photo:profile.photo} : null; $("pErr").textContent=""; render(); };
   $("pClose").onclick = ()=>{ profileOpen=false; profileDraft=null; render(); };
   $("pName").addEventListener("input", ()=>{ profileDraft.name = $("pName").value; paintAvatar($("pAvatar"), profileDraft.photo, profileDraft.name); });
   $("pName").addEventListener("keydown", e=>{ if(e.key==="Enter") $("pSave").click(); });
@@ -2689,7 +2687,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
         const n = state.expenses.filter(e=>e.rec===r.id).length, nx = nextBill(r);
         toast("ok", r.name+" saved. "+(n ? n+(n===1?" payment":" payments")+" added so far. " : "")+(nx ? "Next on "+prettyDate(nx,{day:"numeric",month:"short",year:"numeric"})+"." : ""));
       };
-      $("bfName").focus();
     }
     // list
     const list = $("billList"); list.innerHTML = "";
@@ -2808,7 +2805,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
         if (t.readOnly) return;
         t.value = (Math.round(v*100)/100).toString();
         t.dispatchEvent(new Event("input",{bubbles:true}));
-        calcExpr=""; closeCalc(); t.focus();
+        calcExpr=""; closeCalc();
       };
     }
     $("calcExpr").textContent = calcExpr.replace(/-/g,"−") || " ";
@@ -3066,7 +3063,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       formOpen.class=null; if (!n.days.includes(selWeekday)) selWeekday = n.days[0];
       save(); render(); toast("ok", editing ? "Class updated." : n.name+" added.");
     };
-    if (!editing) $("cfName").focus();
   }
 
   // ----- Deadlines & exams -----
@@ -3121,7 +3117,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       if (editing) Object.assign(editing, n); else state.tasks.push(n);
       formOpen.task=null; save(); render(); toast("ok", (editing?"Updated: ":"Added: ")+n.title+" — due "+inWords(daysUntil(n.due))+".");
     };
-    if (!editing) $("tfTitle").focus();
   }
 
   // ----- Breaks -----
@@ -3159,7 +3154,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       if (editing) Object.assign(editing,n); else state.breaks.push(n);
       formOpen.brk=null; save(); render();
     };
-    if (!editing) $("bkName").focus();
   }
 
   // ----- Words & phrases -----
@@ -4666,7 +4660,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       lastTopic = n.topic; formOpen.word = null; save(); render();
       toast("ok", (editing ? "Updated: " : "Added: ")+n.text+(wordKind && kind!==wordKind ? " (in "+KIND[kind].title+")" : ""));
     };
-    $("wfText").focus();
   }
 
   // ----- Words to and from a file: keep a copy, or share a word list with friends -----
@@ -4843,7 +4836,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       const left = daysUntil(n.expiry);
       toast(left<=n.remind?"warn":"ok", n.name+(left<0?" has expired.":" expires "+inWords(left)+"."));
     };
-    (preset ? ($("dfHas").checked ? $("dfExp") : $("dfNote")) : $("dfName")).focus();
   }
 
   // ----- document photos (kept in IndexedDB, which has far more room than normal storage) -----
@@ -4968,7 +4960,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       if (editing) Object.assign(editing,n); else state.cards.push(n);
       formOpen.card=null; save(); render();
     };
-    if (!editing) $("kfLabel").focus();
   }
 
   // ----- Emergency numbers -----
@@ -5039,7 +5030,6 @@ button.dfield{padding:0 12px;color:var(--ink)}
       if (editing) Object.assign(editing,n); else state.contacts.push(n);
       formOpen.contact=null; save(); render();
     };
-    (preset ? $("ofPhone") : $("ofName")).focus();
   }
 
   // ----- wiring -----
@@ -5303,10 +5293,10 @@ button.dfield{padding:0 12px;color:var(--ink)}
   document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{
     if (addMode===b.dataset.mode) return;
     addMode=b.dataset.mode; $("amount").value=""; if(addMode==="split" && $("cat").value==="other") $("cat").value="food";
-    render(); if(addMode==="split") document.querySelector("#items .nm").focus();
+    render();
   });
   document.querySelectorAll("[data-paid]").forEach(b=>b.onclick=()=>{ paidBy=b.dataset.paid; renderAddMode(); updateSplit(); });
-  $("addItem").onclick = ()=>{ splitItems.push(newItem()); renderItems(); const n=document.querySelectorAll("#items .nm"); n[n.length-1].focus(); };
+  $("addItem").onclick = ()=>{ splitItems.push(newItem()); renderItems(); };
   $("billNew").onclick = ()=>{ billFormOpen=true; renderBills(); };
 
   apply(loadLocal());
