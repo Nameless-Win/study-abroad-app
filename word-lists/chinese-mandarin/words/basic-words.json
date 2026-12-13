@@ -3,196 +3,196 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-12-13T15:26:39+00:00",
+ "exportedAt": "2026-12-13T15:40:27+00:00",
  "words": [
   {
    "lang": "zh",
    "kind": "word",
    "text": "狗",
    "pron": "gǒu",
-   "meaning": "Dog",
+   "meaning": "Dog (我家有一只狗 = my family has a dog)",
    "topic": "Animals",
-   "note": "สุนัข, หมา"
+   "note": "สุนัข, หมา (我家有一只狗 = บ้านฉันมีหมาหนึ่งตัว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "猫",
    "pron": "māo",
-   "meaning": "Cat",
+   "meaning": "Cat (这只猫很可爱 = this cat is very cute)",
    "topic": "Animals",
-   "note": "แมว"
+   "note": "แมว (这只猫很可爱 = แมวตัวนี้น่ารักมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鸟",
    "pron": "niǎo",
-   "meaning": "Bird",
+   "meaning": "Bird (树上有一只鸟 = there's a bird in the tree)",
    "topic": "Animals",
-   "note": "นก"
+   "note": "นก (树上有一只鸟 = บนต้นไม้มีนกหนึ่งตัว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鱼",
    "pron": "yú",
-   "meaning": "Fish",
+   "meaning": "Fish (我喜欢吃鱼 = I like eating fish)",
    "topic": "Animals",
-   "note": "ปลา"
+   "note": "ปลา (我喜欢吃鱼 = ฉันชอบกินปลา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "马",
    "pron": "mǎ",
-   "meaning": "Horse",
+   "meaning": "Horse (他会骑马 = he can ride a horse)",
    "topic": "Animals",
-   "note": "ม้า"
+   "note": "ม้า (他会骑马 = เขาขี่ม้าเป็น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "牛",
    "pron": "niú",
-   "meaning": "Cow",
+   "meaning": "Cow (这头牛很大 = this cow is very big)",
    "topic": "Animals",
-   "note": "วัว"
+   "note": "วัว (这头牛很大 = วัวตัวนี้ตัวใหญ่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "猪",
    "pron": "zhū",
-   "meaning": "Pig",
+   "meaning": "Pig (猪喜欢睡觉 = pigs like to sleep)",
    "topic": "Animals",
-   "note": "หมู"
+   "note": "หมู (猪喜欢睡觉 = หมูชอบนอน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "羊",
    "pron": "yáng",
-   "meaning": "Sheep / goat",
+   "meaning": "Sheep / goat (山上有很多羊 = there are many sheep on the hill)",
    "topic": "Animals",
-   "note": "แกะ, แพะ"
+   "note": "แกะ, แพะ (山上有很多羊 = บนภูเขามีแกะเยอะมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鸡",
    "pron": "jī",
-   "meaning": "Chicken",
+   "meaning": "Chicken (我家有三只鸡 = my family has three chickens)",
    "topic": "Animals",
-   "note": "ไก่"
+   "note": "ไก่ (我家有三只鸡 = บ้านฉันมีไก่สามตัว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鸭",
    "pron": "yā",
-   "meaning": "Duck",
+   "meaning": "Duck (河里有两只鸭子 = there are two ducks in the river)",
    "topic": "Animals",
-   "note": "เป็ด"
+   "note": "เป็ด (河里有两只鸭子 = ในแม่น้ำมีเป็ดสองตัว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "兔子",
    "pron": "tùzi",
-   "meaning": "Rabbit",
+   "meaning": "Rabbit (兔子喜欢吃胡萝卜 = rabbits like carrots)",
    "topic": "Animals",
-   "note": "กระต่าย"
+   "note": "กระต่าย (兔子喜欢吃胡萝卜 = กระต่ายชอบกินแครอท)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "老虎",
    "pron": "lǎohǔ",
-   "meaning": "Tiger",
+   "meaning": "Tiger (老虎很大 = tigers are very big)",
    "topic": "Animals",
-   "note": "เสือ"
+   "note": "เสือ (老虎很大 = เสือตัวใหญ่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "狮子",
    "pron": "shīzi",
-   "meaning": "Lion",
+   "meaning": "Lion (我在动物园看到了狮子 = I saw a lion at the zoo)",
    "topic": "Animals",
-   "note": "สิงโต"
+   "note": "สิงโต (我在动物园看到了狮子 = ฉันเห็นสิงโตที่สวนสัตว์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "大象",
    "pron": "dàxiàng",
-   "meaning": "Elephant",
+   "meaning": "Elephant (泰国有很多大象 = Thailand has many elephants)",
    "topic": "Animals",
-   "note": "ช้าง"
+   "note": "ช้าง (泰国有很多大象 = ประเทศไทยมีช้างเยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "猴子",
    "pron": "hóuzi",
-   "meaning": "Monkey",
+   "meaning": "Monkey (猴子在树上 = the monkey is in the tree)",
    "topic": "Animals",
-   "note": "ลิง"
+   "note": "ลิง (猴子在树上 = ลิงอยู่บนต้นไม้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "熊猫",
    "pron": "xióngmāo",
-   "meaning": "Panda",
+   "meaning": "Panda (成都有很多熊猫 = Chengdu has many pandas)",
    "topic": "Animals",
-   "note": "แพนด้า"
+   "note": "แพนด้า (成都有很多熊猫 = เฉิงตูมีแพนด้าเยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "熊",
    "pron": "xióng",
-   "meaning": "Bear",
+   "meaning": "Bear (这只熊很大 = this bear is very big)",
    "topic": "Animals",
-   "note": "หมี"
+   "note": "หมี (这只熊很大 = หมีตัวนี้ตัวใหญ่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "蛇",
    "pron": "shé",
-   "meaning": "Snake",
+   "meaning": "Snake (我怕蛇 = I'm afraid of snakes)",
    "topic": "Animals",
-   "note": "งู"
+   "note": "งู (我怕蛇 = ฉันกลัวงู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "老鼠",
    "pron": "lǎoshǔ",
-   "meaning": "Mouse / rat",
+   "meaning": "Mouse / rat (厨房里有老鼠 = there's a mouse in the kitchen)",
    "topic": "Animals",
-   "note": "หนู"
+   "note": "หนู (厨房里有老鼠 = ในครัวมีหนู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "蝴蝶",
    "pron": "húdié",
-   "meaning": "Butterfly",
+   "meaning": "Butterfly (花上有一只蝴蝶 = there's a butterfly on the flower)",
    "topic": "Animals",
-   "note": "ผีเสื้อ"
+   "note": "ผีเสื้อ (花上有一只蝴蝶 = บนดอกไม้มีผีเสื้อหนึ่งตัว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "红色",
    "pron": "hóngsè",
-   "meaning": "Red",
+   "meaning": "Red (我喜欢红色 = I like red)",
    "topic": "Colours",
-   "note": "สีแดง"
+   "note": "สีแดง (我喜欢红色 = ฉันชอบสีแดง)"
   },
   {
    "lang": "zh",
@@ -208,198 +208,198 @@
    "kind": "word",
    "text": "黄色",
    "pron": "huángsè",
-   "meaning": "Yellow",
+   "meaning": "Yellow (香蕉是黄色的 = bananas are yellow)",
    "topic": "Colours",
-   "note": "สีเหลือง"
+   "note": "สีเหลือง (香蕉是黄色的 = กล้วยเป็นสีเหลือง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "绿色",
    "pron": "lǜsè",
-   "meaning": "Green",
+   "meaning": "Green (树叶是绿色的 = leaves are green)",
    "topic": "Colours",
-   "note": "สีเขียว"
+   "note": "สีเขียว (树叶是绿色的 = ใบไม้เป็นสีเขียว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "蓝色",
    "pron": "lánsè",
-   "meaning": "Blue",
+   "meaning": "Blue (天是蓝色的 = the sky is blue)",
    "topic": "Colours",
-   "note": "สีน้ำเงิน, สีฟ้า"
+   "note": "สีน้ำเงิน, สีฟ้า (天是蓝色的 = ท้องฟ้าเป็นสีฟ้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "紫色",
    "pron": "zǐsè",
-   "meaning": "Purple",
+   "meaning": "Purple (葡萄是紫色的 = grapes are purple)",
    "topic": "Colours",
-   "note": "สีม่วง"
+   "note": "สีม่วง (葡萄是紫色的 = องุ่นเป็นสีม่วง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "粉红色",
    "pron": "fěnhóngsè",
-   "meaning": "Pink",
+   "meaning": "Pink (她的裙子是粉红色的 = her skirt is pink)",
    "topic": "Colours",
-   "note": "สีชมพู"
+   "note": "สีชมพู (她的裙子是粉红色的 = กระโปรงของเธอเป็นสีชมพู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "黑色",
    "pron": "hēisè",
-   "meaning": "Black",
+   "meaning": "Black (我的头发是黑色的 = my hair is black)",
    "topic": "Colours",
-   "note": "สีดำ"
+   "note": "สีดำ (我的头发是黑色的 = ผมของฉันเป็นสีดำ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "白色",
    "pron": "báisè",
-   "meaning": "White",
+   "meaning": "White (我要白色的 = I want the white one)",
    "topic": "Colours",
-   "note": "สีขาว"
+   "note": "สีขาว (我要白色的 = ฉันเอาสีขาว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "灰色",
    "pron": "huīsè",
-   "meaning": "Grey",
+   "meaning": "Grey (今天天空是灰色的 = the sky is grey today)",
    "topic": "Colours",
-   "note": "สีเทา"
+   "note": "สีเทา (今天天空是灰色的 = วันนี้ท้องฟ้าเป็นสีเทา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "棕色",
    "pron": "zōngsè",
-   "meaning": "Brown",
+   "meaning": "Brown (我的狗是棕色的 = my dog is brown)",
    "topic": "Colours",
-   "note": "สีน้ำตาล"
+   "note": "สีน้ำตาล (我的狗是棕色的 = หมาของฉันเป็นสีน้ำตาล)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "金色",
    "pron": "jīnsè",
-   "meaning": "Gold",
+   "meaning": "Gold (她有金色的头发 = she has golden hair)",
    "topic": "Colours",
-   "note": "สีทอง"
+   "note": "สีทอง (她有金色的头发 = เธอมีผมสีทอง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "天气",
    "pron": "tiānqì",
-   "meaning": "Weather",
+   "meaning": "Weather (今天天气很好 = the weather is nice today)",
    "topic": "Weather",
-   "note": "อากาศ, สภาพอากาศ"
+   "note": "อากาศ, สภาพอากาศ (今天天气很好 = วันนี้อากาศดีมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "晴天",
    "pron": "qíngtiān",
-   "meaning": "Sunny day",
+   "meaning": "Sunny day (明天是晴天 = tomorrow will be sunny)",
    "topic": "Weather",
-   "note": "วันที่ฟ้าแจ่มใส"
+   "note": "วันที่ฟ้าแจ่มใส (明天是晴天 = พรุ่งนี้อากาศแจ่มใส)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "阴天",
    "pron": "yīntiān",
-   "meaning": "Cloudy / overcast day",
+   "meaning": "Cloudy / overcast day (今天是阴天 = it's cloudy today)",
    "topic": "Weather",
-   "note": "วันที่ฟ้าครึ้ม"
+   "note": "วันที่ฟ้าครึ้ม (今天是阴天 = วันนี้ฟ้าครึ้ม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下雨",
    "pron": "xià yǔ",
-   "meaning": "To rain",
+   "meaning": "To rain (外面下雨了 = it's raining outside)",
    "topic": "Weather",
-   "note": "ฝนตก"
+   "note": "ฝนตก (外面下雨了 = ข้างนอกฝนตกแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下雪",
    "pron": "xià xuě",
-   "meaning": "To snow",
+   "meaning": "To snow (北京冬天下雪 = it snows in Beijing in winter)",
    "topic": "Weather",
-   "note": "หิมะตก"
+   "note": "หิมะตก (北京冬天下雪 = ปักกิ่งหิมะตกในฤดูหนาว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "风",
    "pron": "fēng",
-   "meaning": "Wind",
+   "meaning": "Wind (今天风很大 = it's very windy today)",
    "topic": "Weather",
-   "note": "ลม"
+   "note": "ลม (今天风很大 = วันนี้ลมแรงมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "云",
    "pron": "yún",
-   "meaning": "Cloud",
+   "meaning": "Cloud (天上有很多云 = there are lots of clouds in the sky)",
    "topic": "Weather",
-   "note": "เมฆ"
+   "note": "เมฆ (天上有很多云 = บนฟ้ามีเมฆเยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "太阳",
    "pron": "tàiyáng",
-   "meaning": "Sun",
+   "meaning": "Sun (太阳出来了 = the sun has come out)",
    "topic": "Weather",
-   "note": "พระอาทิตย์"
+   "note": "พระอาทิตย์ (太阳出来了 = พระอาทิตย์ขึ้นแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "雨伞",
    "pron": "yǔsǎn",
-   "meaning": "Umbrella",
+   "meaning": "Umbrella (别忘了带雨伞 = don't forget your umbrella)",
    "topic": "Weather",
-   "note": "ร่ม"
+   "note": "ร่ม (别忘了带雨伞 = อย่าลืมเอาร่มไปด้วย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "热",
    "pron": "rè",
-   "meaning": "Hot",
+   "meaning": "Hot (今天太热了 = it's too hot today)",
    "topic": "Weather",
-   "note": "ร้อน"
+   "note": "ร้อน (今天太热了 = วันนี้ร้อนเกินไป)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "冷",
    "pron": "lěng",
-   "meaning": "Cold",
+   "meaning": "Cold (冬天很冷 = winter is very cold)",
    "topic": "Weather",
-   "note": "หนาว"
+   "note": "หนาว (冬天很冷 = ฤดูหนาวหนาวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "暖和",
    "pron": "nuǎnhuo",
-   "meaning": "Warm",
+   "meaning": "Warm (今天很暖和 = it's warm today)",
    "topic": "Weather",
-   "note": "อบอุ่น"
+   "note": "อบอุ่น (今天很暖和 = วันนี้อากาศอบอุ่น)"
   },
   {
    "lang": "zh",
@@ -415,45 +415,45 @@
    "kind": "word",
    "text": "雾",
    "pron": "wù",
-   "meaning": "Fog",
+   "meaning": "Fog (早上有雾 = it's foggy in the morning)",
    "topic": "Weather",
-   "note": "หมอก"
+   "note": "หมอก (早上有雾 = ตอนเช้ามีหมอก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下雨天",
    "pron": "xià yǔ tiān",
-   "meaning": "Rainy day",
+   "meaning": "Rainy day (下雨天我不想出去 = I don't want to go out on rainy days)",
    "topic": "Weather",
-   "note": "วันฝนตก"
+   "note": "วันฝนตก (下雨天我不想出去 = วันที่ฝนตกฉันไม่อยากออกไปข้างนอก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下雪天",
    "pron": "xià xuě tiān",
-   "meaning": "Snowy day",
+   "meaning": "Snowy day (下雪天很冷 = snowy days are very cold)",
    "topic": "Weather",
-   "note": "วันหิมะตก"
+   "note": "วันหิมะตก (下雪天很冷 = วันที่หิมะตกหนาวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "苹果",
    "pron": "píngguǒ",
-   "meaning": "Apple",
+   "meaning": "Apple (我每天吃一个苹果 = I eat an apple every day)",
    "topic": "Fruit",
-   "note": "แอปเปิล"
+   "note": "แอปเปิล (我每天吃一个苹果 = ฉันกินแอปเปิลวันละลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "香蕉",
    "pron": "xiāngjiāo",
-   "meaning": "Banana",
+   "meaning": "Banana (香蕉多少钱一斤？ = how much is half a kilo of bananas?)",
    "topic": "Fruit",
-   "note": "กล้วย"
+   "note": "กล้วย (香蕉多少钱一斤？ = กล้วยครึ่งกิโลเท่าไหร่)"
   },
   {
    "lang": "zh",
@@ -469,297 +469,297 @@
    "kind": "word",
    "text": "葡萄",
    "pron": "pútao",
-   "meaning": "Grape",
+   "meaning": "Grape (这些葡萄很甜 = these grapes are very sweet)",
    "topic": "Fruit",
-   "note": "องุ่น"
+   "note": "องุ่น (这些葡萄很甜 = องุ่นพวกนี้หวานมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "西瓜",
    "pron": "xīguā",
-   "meaning": "Watermelon",
+   "meaning": "Watermelon (夏天我喜欢吃西瓜 = I like watermelon in summer)",
    "topic": "Fruit",
-   "note": "แตงโม"
+   "note": "แตงโม (夏天我喜欢吃西瓜 = หน้าร้อนฉันชอบกินแตงโม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "草莓",
    "pron": "cǎoméi",
-   "meaning": "Strawberry",
+   "meaning": "Strawberry (草莓很好吃 = strawberries are delicious)",
    "topic": "Fruit",
-   "note": "สตรอว์เบอร์รี"
+   "note": "สตรอว์เบอร์รี (草莓很好吃 = สตรอว์เบอร์รีอร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "芒果",
    "pron": "mángguǒ",
-   "meaning": "Mango",
+   "meaning": "Mango (泰国的芒果很甜 = Thai mangoes are very sweet)",
    "topic": "Fruit",
-   "note": "มะม่วง"
+   "note": "มะม่วง (泰国的芒果很甜 = มะม่วงไทยหวานมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "梨",
    "pron": "lí",
-   "meaning": "Pear",
+   "meaning": "Pear (我买了两个梨 = I bought two pears)",
    "topic": "Fruit",
-   "note": "สาลี่"
+   "note": "สาลี่ (我买了两个梨 = ฉันซื้อลูกแพร์สองลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "桃子",
    "pron": "táozi",
-   "meaning": "Peach",
+   "meaning": "Peach (这个桃子很大 = this peach is very big)",
    "topic": "Fruit",
-   "note": "ลูกพีช"
+   "note": "ลูกพีช (这个桃子很大 = ลูกพีชลูกนี้ใหญ่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "菠萝",
    "pron": "bōluó",
-   "meaning": "Pineapple",
+   "meaning": "Pineapple (我要一个菠萝 = I'd like a pineapple)",
    "topic": "Fruit",
-   "note": "สับปะรด"
+   "note": "สับปะรด (我要一个菠萝 = ฉันเอาสับปะรดหนึ่งลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "柠檬",
    "pron": "níngméng",
-   "meaning": "Lemon",
+   "meaning": "Lemon (柠檬很酸 = lemons are very sour)",
    "topic": "Fruit",
-   "note": "เลมอน, มะนาวเหลือง"
+   "note": "เลมอน, มะนาวเหลือง (柠檬很酸 = มะนาวเปรี้ยวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "椰子",
    "pron": "yēzi",
-   "meaning": "Coconut",
+   "meaning": "Coconut (我想喝椰子水 = I want to drink coconut water)",
    "topic": "Fruit",
-   "note": "มะพร้าว"
+   "note": "มะพร้าว (我想喝椰子水 = ฉันอยากดื่มน้ำมะพร้าว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "榴莲",
    "pron": "liúlián",
-   "meaning": "Durian",
+   "meaning": "Durian (你喜欢吃榴莲吗？ = do you like durian?)",
    "topic": "Fruit",
-   "note": "ทุเรียน"
+   "note": "ทุเรียน (你喜欢吃榴莲吗？ = คุณชอบกินทุเรียนไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "荔枝",
    "pron": "lìzhī",
-   "meaning": "Lychee",
+   "meaning": "Lychee (荔枝很甜 = lychees are very sweet)",
    "topic": "Fruit",
-   "note": "ลิ้นจี่"
+   "note": "ลิ้นจี่ (荔枝很甜 = ลิ้นจี่หวานมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "水果",
    "pron": "shuǐguǒ",
-   "meaning": "Fruit",
+   "meaning": "Fruit (我喜欢吃水果 = I like eating fruit)",
    "topic": "Fruit",
-   "note": "ผลไม้"
+   "note": "ผลไม้ (我喜欢吃水果 = ฉันชอบกินผลไม้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "猕猴桃",
    "pron": "míhóutáo",
-   "meaning": "Kiwi fruit",
+   "meaning": "Kiwi fruit (猕猴桃有点儿酸 = kiwi fruit is a little sour)",
    "topic": "Fruit",
-   "note": "กีวี"
+   "note": "กีวี (猕猴桃有点儿酸 = กีวีเปรี้ยวนิดหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "橘子",
    "pron": "júzi",
-   "meaning": "Tangerine",
+   "meaning": "Tangerine (这个橘子很甜 = this tangerine is very sweet)",
    "topic": "Fruit",
-   "note": "ส้ม (ส้มจีน)"
+   "note": "ส้ม (ส้มจีน) (这个橘子很甜 = ส้มลูกนี้หวานมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "蔬菜",
    "pron": "shūcài",
-   "meaning": "Vegetables",
+   "meaning": "Vegetables (多吃蔬菜 = eat more vegetables)",
    "topic": "Vegetables",
-   "note": "ผัก"
+   "note": "ผัก (多吃蔬菜 = กินผักเยอะ ๆ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "白菜",
    "pron": "báicài",
-   "meaning": "Chinese cabbage",
+   "meaning": "Chinese cabbage (白菜很便宜 = Chinese cabbage is cheap)",
    "topic": "Vegetables",
-   "note": "ผักกาดขาว"
+   "note": "ผักกาดขาว (白菜很便宜 = ผักกาดขาวราคาถูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "土豆",
    "pron": "tǔdòu",
-   "meaning": "Potato",
+   "meaning": "Potato (我喜欢吃土豆 = I like potatoes)",
    "topic": "Vegetables",
-   "note": "มันฝรั่ง"
+   "note": "มันฝรั่ง (我喜欢吃土豆 = ฉันชอบกินมันฝรั่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "西红柿",
    "pron": "xīhóngshì",
-   "meaning": "Tomato",
+   "meaning": "Tomato (西红柿炒鸡蛋 = tomato fried with egg)",
    "topic": "Vegetables",
-   "note": "มะเขือเทศ"
+   "note": "มะเขือเทศ (西红柿炒鸡蛋 = มะเขือเทศผัดไข่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "黄瓜",
    "pron": "huángguā",
-   "meaning": "Cucumber",
+   "meaning": "Cucumber (我买了两根黄瓜 = I bought two cucumbers)",
    "topic": "Vegetables",
-   "note": "แตงกวา"
+   "note": "แตงกวา (我买了两根黄瓜 = ฉันซื้อแตงกวาสองลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "胡萝卜",
    "pron": "húluóbo",
-   "meaning": "Carrot",
+   "meaning": "Carrot (胡萝卜是橙色的 = carrots are orange)",
    "topic": "Vegetables",
-   "note": "แครอท"
+   "note": "แครอท (胡萝卜是橙色的 = แครอทเป็นสีส้ม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "洋葱",
    "pron": "yángcōng",
-   "meaning": "Onion",
+   "meaning": "Onion (不要洋葱 = no onion, please)",
    "topic": "Vegetables",
-   "note": "หอมหัวใหญ่"
+   "note": "หอมหัวใหญ่ (不要洋葱 = ไม่ใส่หัวหอม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "大蒜",
    "pron": "dàsuàn",
-   "meaning": "Garlic",
+   "meaning": "Garlic (这个菜有大蒜 = this dish has garlic)",
    "topic": "Vegetables",
-   "note": "กระเทียม"
+   "note": "กระเทียม (这个菜有大蒜 = อาหารจานนี้ใส่กระเทียม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "辣椒",
    "pron": "làjiāo",
-   "meaning": "Chilli pepper",
+   "meaning": "Chilli pepper (我不吃辣椒 = I don't eat chilli)",
    "topic": "Vegetables",
-   "note": "พริก"
+   "note": "พริก (我不吃辣椒 = ฉันไม่กินพริก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "茄子",
    "pron": "qiézi",
-   "meaning": "Eggplant / aubergine",
+   "meaning": "Eggplant / aubergine (我要一个茄子 = I'd like an eggplant)",
    "topic": "Vegetables",
-   "note": "มะเขือ"
+   "note": "มะเขือ (我要一个茄子 = ฉันเอามะเขือยาวหนึ่งลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "蘑菇",
    "pron": "mógu",
-   "meaning": "Mushroom",
+   "meaning": "Mushroom (蘑菇汤很好喝 = mushroom soup is tasty)",
    "topic": "Vegetables",
-   "note": "เห็ด"
+   "note": "เห็ด (蘑菇汤很好喝 = ซุปเห็ดอร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "玉米",
    "pron": "yùmǐ",
-   "meaning": "Corn",
+   "meaning": "Corn (我想吃玉米 = I want to eat corn)",
    "topic": "Vegetables",
-   "note": "ข้าวโพด"
+   "note": "ข้าวโพด (我想吃玉米 = ฉันอยากกินข้าวโพด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "家人",
    "pron": "jiārén",
-   "meaning": "Family members",
+   "meaning": "Family members (我很想家人 = I miss my family a lot)",
    "topic": "Family",
-   "note": "คนในครอบครัว"
+   "note": "คนในครอบครัว (我很想家人 = ฉันคิดถึงครอบครัวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "爸爸",
    "pron": "bàba",
-   "meaning": "Dad",
+   "meaning": "Dad (我爸爸是医生 = my dad is a doctor)",
    "topic": "Family",
-   "note": "พ่อ"
+   "note": "พ่อ (我爸爸是医生 = พ่อของฉันเป็นหมอ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "妈妈",
    "pron": "māma",
-   "meaning": "Mum",
+   "meaning": "Mum (我给妈妈打电话 = I'm calling my mum)",
    "topic": "Family",
-   "note": "แม่"
+   "note": "แม่ (我给妈妈打电话 = ฉันโทรหาแม่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "哥哥",
    "pron": "gēge",
-   "meaning": "Older brother",
+   "meaning": "Older brother (我有一个哥哥 = I have an older brother)",
    "topic": "Family",
-   "note": "พี่ชาย"
+   "note": "พี่ชาย (我有一个哥哥 = ฉันมีพี่ชายหนึ่งคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "姐姐",
    "pron": "jiějie",
-   "meaning": "Older sister",
+   "meaning": "Older sister (我姐姐在北京工作 = my older sister works in Beijing)",
    "topic": "Family",
-   "note": "พี่สาว"
+   "note": "พี่สาว (我姐姐在北京工作 = พี่สาวของฉันทำงานที่ปักกิ่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "弟弟",
    "pron": "dìdi",
-   "meaning": "Younger brother",
+   "meaning": "Younger brother (我弟弟八岁 = my younger brother is eight)",
    "topic": "Family",
-   "note": "น้องชาย"
+   "note": "น้องชาย (我弟弟八岁 = น้องชายของฉันอายุแปดขวบ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "妹妹",
    "pron": "mèimei",
-   "meaning": "Younger sister",
+   "meaning": "Younger sister (我妹妹是学生 = my younger sister is a student)",
    "topic": "Family",
-   "note": "น้องสาว"
+   "note": "น้องสาว (我妹妹是学生 = น้องสาวของฉันเป็นนักเรียน)"
   },
   {
    "lang": "zh",
@@ -802,99 +802,99 @@
    "kind": "word",
    "text": "儿子",
    "pron": "érzi",
-   "meaning": "Son",
+   "meaning": "Son (他有一个儿子 = he has a son)",
    "topic": "Family",
-   "note": "ลูกชาย"
+   "note": "ลูกชาย (他有一个儿子 = เขามีลูกชายหนึ่งคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "女儿",
    "pron": "nǚ'ér",
-   "meaning": "Daughter",
+   "meaning": "Daughter (她女儿很漂亮 = her daughter is very pretty)",
    "topic": "Family",
-   "note": "ลูกสาว"
+   "note": "ลูกสาว (她女儿很漂亮 = ลูกสาวของเธอสวยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "丈夫",
    "pron": "zhàngfu",
-   "meaning": "Husband",
+   "meaning": "Husband (她丈夫是老师 = her husband is a teacher)",
    "topic": "Family",
-   "note": "สามี"
+   "note": "สามี (她丈夫是老师 = สามีของเธอเป็นครู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "妻子",
    "pron": "qīzi",
-   "meaning": "Wife",
+   "meaning": "Wife (他妻子是中国人 = his wife is Chinese)",
    "topic": "Family",
-   "note": "ภรรยา"
+   "note": "ภรรยา (他妻子是中国人 = ภรรยาของเขาเป็นคนจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "朋友",
    "pron": "péngyou",
-   "meaning": "Friend",
+   "meaning": "Friend (他是我的好朋友 = he's my good friend)",
    "topic": "Family",
-   "note": "เพื่อน"
+   "note": "เพื่อน (他是我的好朋友 = เขาเป็นเพื่อนที่ดีของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "米饭",
    "pron": "mǐfàn",
-   "meaning": "Cooked rice",
+   "meaning": "Cooked rice (我要一碗米饭 = a bowl of rice, please)",
    "topic": "Food & ordering",
-   "note": "ข้าวสวย"
+   "note": "ข้าวสวย (我要一碗米饭 = ขอข้าวสวยหนึ่งชาม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "面条",
    "pron": "miàntiáo",
-   "meaning": "Noodles",
+   "meaning": "Noodles (我想吃面条 = I want to eat noodles)",
    "topic": "Food & ordering",
-   "note": "เส้นก๋วยเตี๋ยว, บะหมี่"
+   "note": "เส้นก๋วยเตี๋ยว, บะหมี่ (我想吃面条 = ฉันอยากกินบะหมี่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "饺子",
    "pron": "jiǎozi",
-   "meaning": "Dumplings",
+   "meaning": "Dumplings (我们一起包饺子吧 = let's make dumplings together)",
    "topic": "Food & ordering",
-   "note": "เกี๊ยว"
+   "note": "เกี๊ยว (我们一起包饺子吧 = เรามาห่อเกี๊ยวด้วยกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "包子",
    "pron": "bāozi",
-   "meaning": "Steamed bun",
+   "meaning": "Steamed bun (早饭我吃了两个包子 = I had two steamed buns for breakfast)",
    "topic": "Food & ordering",
-   "note": "ซาลาเปา"
+   "note": "ซาลาเปา (早饭我吃了两个包子 = มื้อเช้าฉันกินซาลาเปาสองลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "面包",
    "pron": "miànbāo",
-   "meaning": "Bread",
+   "meaning": "Bread (我买了一个面包 = I bought some bread)",
    "topic": "Food & ordering",
-   "note": "ขนมปัง"
+   "note": "ขนมปัง (我买了一个面包 = ฉันซื้อขนมปังหนึ่งก้อน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鸡蛋",
    "pron": "jīdàn",
-   "meaning": "Egg",
+   "meaning": "Egg (我每天吃一个鸡蛋 = I eat an egg every day)",
    "topic": "Food & ordering",
-   "note": "ไข่ไก่"
+   "note": "ไข่ไก่ (我每天吃一个鸡蛋 = ฉันกินไข่วันละฟอง)"
   },
   {
    "lang": "zh",
@@ -910,594 +910,594 @@
    "kind": "word",
    "text": "猪肉",
    "pron": "zhūròu",
-   "meaning": "Pork",
+   "meaning": "Pork (我不吃猪肉 = I don't eat pork)",
    "topic": "Food & ordering",
-   "note": "เนื้อหมู"
+   "note": "เนื้อหมู (我不吃猪肉 = ฉันไม่กินหมู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "牛肉",
    "pron": "niúròu",
-   "meaning": "Beef",
+   "meaning": "Beef (牛肉面很好吃 = beef noodles are delicious)",
    "topic": "Food & ordering",
-   "note": "เนื้อวัว"
+   "note": "เนื้อวัว (牛肉面很好吃 = บะหมี่เนื้ออร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "海鲜",
    "pron": "hǎixiān",
-   "meaning": "Seafood",
+   "meaning": "Seafood (我对海鲜过敏 = I'm allergic to seafood)",
    "topic": "Food & ordering",
-   "note": "อาหารทะเล"
+   "note": "อาหารทะเล (我对海鲜过敏 = ฉันแพ้อาหารทะเล)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "豆腐",
    "pron": "dòufu",
-   "meaning": "Tofu",
+   "meaning": "Tofu (麻婆豆腐很辣 = mapo tofu is very spicy)",
    "topic": "Food & ordering",
-   "note": "เต้าหู้"
+   "note": "เต้าหู้ (麻婆豆腐很辣 = เต้าหู้หมาโผวเผ็ดมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "汤",
    "pron": "tāng",
-   "meaning": "Soup",
+   "meaning": "Soup (这个汤很好喝 = this soup is tasty)",
    "topic": "Food & ordering",
-   "note": "ซุป"
+   "note": "ซุป (这个汤很好喝 = ซุปนี้อร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "火锅",
    "pron": "huǒguō",
-   "meaning": "Hotpot",
+   "meaning": "Hotpot (重庆火锅很有名 = Chongqing hotpot is famous)",
    "topic": "Food & ordering",
-   "note": "หม้อไฟ (สุกี้, ชาบู)"
+   "note": "หม้อไฟ (สุกี้, ชาบู) (重庆火锅很有名 = หม้อไฟฉงชิ่งมีชื่อเสียงมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "早饭",
    "pron": "zǎofàn",
-   "meaning": "Breakfast",
+   "meaning": "Breakfast (你吃早饭了吗？ = have you had breakfast?)",
    "topic": "Food & ordering",
-   "note": "อาหารเช้า"
+   "note": "อาหารเช้า (你吃早饭了吗？ = คุณกินข้าวเช้าหรือยัง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "午饭",
    "pron": "wǔfàn",
-   "meaning": "Lunch",
+   "meaning": "Lunch (我们一起吃午饭吧 = let's have lunch together)",
    "topic": "Food & ordering",
-   "note": "อาหารกลางวัน"
+   "note": "อาหารกลางวัน (我们一起吃午饭吧 = เราไปกินข้าวเที่ยงด้วยกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "晚饭",
    "pron": "wǎnfàn",
-   "meaning": "Dinner",
+   "meaning": "Dinner (晚饭吃什么？ = what's for dinner?)",
    "topic": "Food & ordering",
-   "note": "อาหารเย็น"
+   "note": "อาหารเย็น (晚饭吃什么？ = มื้อเย็นกินอะไรดี)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "水",
    "pron": "shuǐ",
-   "meaning": "Water",
+   "meaning": "Water (我想喝水 = I want to drink water)",
    "topic": "Food & ordering",
-   "note": "น้ำ"
+   "note": "น้ำ (我想喝水 = ฉันอยากดื่มน้ำ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "茶",
    "pron": "chá",
-   "meaning": "Tea",
+   "meaning": "Tea (你喝茶吗？ = do you drink tea?)",
    "topic": "Food & ordering",
-   "note": "ชา"
+   "note": "ชา (你喝茶吗？ = คุณดื่มชาไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "咖啡",
    "pron": "kāfēi",
-   "meaning": "Coffee",
+   "meaning": "Coffee (我要一杯咖啡 = a cup of coffee, please)",
    "topic": "Food & ordering",
-   "note": "กาแฟ"
+   "note": "กาแฟ (我要一杯咖啡 = ขอกาแฟหนึ่งแก้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "牛奶",
    "pron": "niúnǎi",
-   "meaning": "Milk",
+   "meaning": "Milk (我每天喝牛奶 = I drink milk every day)",
    "topic": "Food & ordering",
-   "note": "นม"
+   "note": "นม (我每天喝牛奶 = ฉันดื่มนมทุกวัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "果汁",
    "pron": "guǒzhī",
-   "meaning": "Juice",
+   "meaning": "Juice (我要一杯果汁 = a glass of juice, please)",
    "topic": "Food & ordering",
-   "note": "น้ำผลไม้"
+   "note": "น้ำผลไม้ (我要一杯果汁 = ขอน้ำผลไม้หนึ่งแก้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "啤酒",
    "pron": "píjiǔ",
-   "meaning": "Beer",
+   "meaning": "Beer (他喜欢喝啤酒 = he likes drinking beer)",
    "topic": "Food & ordering",
-   "note": "เบียร์"
+   "note": "เบียร์ (他喜欢喝啤酒 = เขาชอบดื่มเบียร์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "糖",
    "pron": "táng",
-   "meaning": "Sugar / sweets",
+   "meaning": "Sugar / sweets (咖啡不要糖 = no sugar in the coffee)",
    "topic": "Food & ordering",
-   "note": "น้ำตาล, ลูกอม"
+   "note": "น้ำตาล, ลูกอม (咖啡不要糖 = กาแฟไม่ใส่น้ำตาล)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "盐",
    "pron": "yán",
-   "meaning": "Salt",
+   "meaning": "Salt (少放点儿盐 = less salt, please)",
    "topic": "Food & ordering",
-   "note": "เกลือ"
+   "note": "เกลือ (少放点儿盐 = ใส่เกลือน้อยหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "好吃",
    "pron": "hǎochī",
-   "meaning": "Tasty",
+   "meaning": "Tasty (这个菜很好吃 = this dish is delicious)",
    "topic": "Food & ordering",
-   "note": "อร่อย"
+   "note": "อร่อย (这个菜很好吃 = อาหารจานนี้อร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "盘子",
    "pron": "pánzi",
-   "meaning": "Plate",
+   "meaning": "Plate (请给我一个盘子 = please give me a plate)",
    "topic": "Food & ordering",
-   "note": "จาน"
+   "note": "จาน (请给我一个盘子 = ขอจานหนึ่งใบ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "菜",
    "pron": "cài",
-   "meaning": "Dish / vegetable",
+   "meaning": "Dish / vegetable (这个菜叫什么？ = what's this dish called?)",
    "topic": "Food & ordering",
-   "note": "อาหาร (กับข้าว), ผัก"
+   "note": "อาหาร (กับข้าว), ผัก (这个菜叫什么？ = อาหารจานนี้ชื่ออะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "饭",
    "pron": "fàn",
-   "meaning": "Meal / cooked rice",
+   "meaning": "Meal / cooked rice (我们去吃饭吧 = let's go and eat)",
    "topic": "Food & ordering",
-   "note": "ข้าว, มื้ออาหาร"
+   "note": "ข้าว, มื้ออาหาร (我们去吃饭吧 = เราไปกินข้าวกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "可乐",
    "pron": "kělè",
-   "meaning": "Cola",
+   "meaning": "Cola (我要一瓶可乐 = a bottle of cola, please)",
    "topic": "Food & ordering",
-   "note": "โคล่า"
+   "note": "โคล่า (我要一瓶可乐 = ขอโค้กหนึ่งขวด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "矿泉水",
    "pron": "kuàngquánshuǐ",
-   "meaning": "Mineral water",
+   "meaning": "Mineral water (一瓶矿泉水多少钱？ = how much is a bottle of mineral water?)",
    "topic": "Food & ordering",
-   "note": "น้ำแร่"
+   "note": "น้ำแร่ (一瓶矿泉水多少钱？ = น้ำแร่ขวดหนึ่งเท่าไหร่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "巧克力",
    "pron": "qiǎokèlì",
-   "meaning": "Chocolate",
+   "meaning": "Chocolate (我喜欢吃巧克力 = I like chocolate)",
    "topic": "Food & ordering",
-   "note": "ช็อกโกแลต"
+   "note": "ช็อกโกแลต (我喜欢吃巧克力 = ฉันชอบกินช็อกโกแลต)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "肉",
    "pron": "ròu",
-   "meaning": "Meat",
+   "meaning": "Meat (我不吃肉 = I don't eat meat)",
    "topic": "Food & ordering",
-   "note": "เนื้อสัตว์"
+   "note": "เนื้อสัตว์ (我不吃肉 = ฉันไม่กินเนื้อสัตว์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "饼干",
    "pron": "bǐnggān",
-   "meaning": "Biscuit / cookie",
+   "meaning": "Biscuit / cookie (我买了一盒饼干 = I bought a box of biscuits)",
    "topic": "Food & ordering",
-   "note": "ขนมปังกรอบ, คุกกี้"
+   "note": "ขนมปังกรอบ, คุกกี้ (我买了一盒饼干 = ฉันซื้อขนมปังกรอบหนึ่งกล่อง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "蛋糕",
    "pron": "dàngāo",
-   "meaning": "Cake",
+   "meaning": "Cake (生日蛋糕 = birthday cake)",
    "topic": "Food & ordering",
-   "note": "เค้ก"
+   "note": "เค้ก (生日蛋糕 = เค้กวันเกิด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "炒饭",
    "pron": "chǎofàn",
-   "meaning": "Fried rice",
+   "meaning": "Fried rice (我要一份炒饭 = one fried rice, please)",
    "topic": "Food & ordering",
-   "note": "ข้าวผัด"
+   "note": "ข้าวผัด (我要一份炒饭 = ขอข้าวผัดหนึ่งที่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "苦",
    "pron": "kǔ",
-   "meaning": "Bitter",
+   "meaning": "Bitter (这个咖啡太苦了 = this coffee is too bitter)",
    "topic": "Food & ordering",
-   "note": "ขม"
+   "note": "ขม (这个咖啡太苦了 = กาแฟนี้ขมเกินไป)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "馒头",
    "pron": "mántou",
-   "meaning": "Plain steamed bun",
+   "meaning": "Plain steamed bun (早饭我吃馒头 = I have steamed buns for breakfast)",
    "topic": "Food & ordering",
-   "note": "หมั่นโถว"
+   "note": "หมั่นโถว (早饭我吃馒头 = มื้อเช้าฉันกินหมั่นโถว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "粽子",
    "pron": "zòngzi",
-   "meaning": "Sticky rice dumpling in bamboo leaves",
+   "meaning": "Sticky rice dumpling in bamboo leaves (端午节吃粽子 = people eat zongzi at the Dragon Boat Festival)",
    "topic": "Food & ordering",
-   "note": "บ๊ะจ่าง"
+   "note": "บ๊ะจ่าง (端午节吃粽子 = เทศกาลไหว้บ๊ะจ่างกินบ๊ะจ่าง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "中国",
    "pron": "Zhōngguó",
-   "meaning": "China",
+   "meaning": "China (我在中国学习 = I study in China)",
    "topic": "Countries",
-   "note": "ประเทศจีน"
+   "note": "ประเทศจีน (我在中国学习 = ฉันเรียนอยู่ที่ประเทศจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "泰国",
    "pron": "Tàiguó",
-   "meaning": "Thailand",
+   "meaning": "Thailand (我是从泰国来的 = I'm from Thailand)",
    "topic": "Countries",
-   "note": "ประเทศไทย"
+   "note": "ประเทศไทย (我是从泰国来的 = ฉันมาจากประเทศไทย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "日本",
    "pron": "Rìběn",
-   "meaning": "Japan",
+   "meaning": "Japan (他去过日本 = he has been to Japan)",
    "topic": "Countries",
-   "note": "ญี่ปุ่น"
+   "note": "ญี่ปุ่น (他去过日本 = เขาเคยไปญี่ปุ่น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "韩国",
    "pron": "Hánguó",
-   "meaning": "South Korea",
+   "meaning": "South Korea (她是韩国人 = she's Korean)",
    "topic": "Countries",
-   "note": "เกาหลีใต้"
+   "note": "เกาหลีใต้ (她是韩国人 = เธอเป็นคนเกาหลี)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "美国",
    "pron": "Měiguó",
-   "meaning": "United States",
+   "meaning": "United States (我朋友在美国 = my friend is in the US)",
    "topic": "Countries",
-   "note": "สหรัฐอเมริกา"
+   "note": "สหรัฐอเมริกา (我朋友在美国 = เพื่อนของฉันอยู่ที่อเมริกา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "英国",
    "pron": "Yīngguó",
-   "meaning": "United Kingdom",
+   "meaning": "United Kingdom (他在英国上大学 = he goes to university in the UK)",
    "topic": "Countries",
-   "note": "อังกฤษ, สหราชอาณาจักร"
+   "note": "อังกฤษ, สหราชอาณาจักร (他在英国上大学 = เขาเรียนมหาวิทยาลัยที่อังกฤษ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "法国",
    "pron": "Fǎguó",
-   "meaning": "France",
+   "meaning": "France (我想去法国 = I want to go to France)",
    "topic": "Countries",
-   "note": "ฝรั่งเศส"
+   "note": "ฝรั่งเศส (我想去法国 = ฉันอยากไปฝรั่งเศส)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "德国",
    "pron": "Déguó",
-   "meaning": "Germany",
+   "meaning": "Germany (德国的啤酒很有名 = German beer is famous)",
    "topic": "Countries",
-   "note": "เยอรมนี"
+   "note": "เยอรมนี (德国的啤酒很有名 = เบียร์เยอรมันมีชื่อเสียง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "俄罗斯",
    "pron": "Éluósī",
-   "meaning": "Russia",
+   "meaning": "Russia (俄罗斯冬天很冷 = Russia is very cold in winter)",
    "topic": "Countries",
-   "note": "รัสเซีย"
+   "note": "รัสเซีย (俄罗斯冬天很冷 = ฤดูหนาวที่รัสเซียหนาวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "越南",
    "pron": "Yuènán",
-   "meaning": "Vietnam",
+   "meaning": "Vietnam (越南菜很好吃 = Vietnamese food is delicious)",
    "topic": "Countries",
-   "note": "เวียดนาม"
+   "note": "เวียดนาม (越南菜很好吃 = อาหารเวียดนามอร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "老挝",
    "pron": "Lǎowō",
-   "meaning": "Laos",
+   "meaning": "Laos (老挝在泰国旁边 = Laos is next to Thailand)",
    "topic": "Countries",
-   "note": "ลาว"
+   "note": "ลาว (老挝在泰国旁边 = ลาวอยู่ข้างประเทศไทย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "柬埔寨",
    "pron": "Jiǎnpǔzhài",
-   "meaning": "Cambodia",
+   "meaning": "Cambodia (我去过柬埔寨 = I've been to Cambodia)",
    "topic": "Countries",
-   "note": "กัมพูชา"
+   "note": "กัมพูชา (我去过柬埔寨 = ฉันเคยไปกัมพูชา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "缅甸",
    "pron": "Miǎndiàn",
-   "meaning": "Myanmar",
+   "meaning": "Myanmar (他是缅甸人 = he's from Myanmar)",
    "topic": "Countries",
-   "note": "เมียนมา"
+   "note": "เมียนมา (他是缅甸人 = เขาเป็นคนพม่า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "马来西亚",
    "pron": "Mǎláixīyà",
-   "meaning": "Malaysia",
+   "meaning": "Malaysia (马来西亚很热 = Malaysia is very hot)",
    "topic": "Countries",
-   "note": "มาเลเซีย"
+   "note": "มาเลเซีย (马来西亚很热 = มาเลเซียร้อนมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "新加坡",
    "pron": "Xīnjiāpō",
-   "meaning": "Singapore",
+   "meaning": "Singapore (新加坡很干净 = Singapore is very clean)",
    "topic": "Countries",
-   "note": "สิงคโปร์"
+   "note": "สิงคโปร์ (新加坡很干净 = สิงคโปร์สะอาดมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "印度尼西亚",
    "pron": "Yìndùníxīyà",
-   "meaning": "Indonesia",
+   "meaning": "Indonesia (印度尼西亚有很多岛 = Indonesia has many islands)",
    "topic": "Countries",
-   "note": "อินโดนีเซีย"
+   "note": "อินโดนีเซีย (印度尼西亚有很多岛 = อินโดนีเซียมีเกาะเยอะมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "印度",
    "pron": "Yìndù",
-   "meaning": "India",
+   "meaning": "India (印度菜很辣 = Indian food is very spicy)",
    "topic": "Countries",
-   "note": "อินเดีย"
+   "note": "อินเดีย (印度菜很辣 = อาหารอินเดียเผ็ดมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "澳大利亚",
    "pron": "Àodàlìyà",
-   "meaning": "Australia",
+   "meaning": "Australia (澳大利亚有很多袋鼠 = Australia has lots of kangaroos)",
    "topic": "Countries",
-   "note": "ออสเตรเลีย"
+   "note": "ออสเตรเลีย (澳大利亚有很多袋鼠 = ออสเตรเลียมีจิงโจ้เยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "中国人",
    "pron": "Zhōngguórén",
-   "meaning": "Chinese person",
+   "meaning": "Chinese person (他是中国人 = he's Chinese)",
    "topic": "Countries",
-   "note": "คนจีน"
+   "note": "คนจีน (他是中国人 = เขาเป็นคนจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "泰国人",
    "pron": "Tàiguórén",
-   "meaning": "Thai person",
+   "meaning": "Thai person (我是泰国人 = I'm Thai)",
    "topic": "Countries",
-   "note": "คนไทย"
+   "note": "คนไทย (我是泰国人 = ฉันเป็นคนไทย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "国",
    "pron": "guó",
-   "meaning": "Country",
+   "meaning": "Country (你是哪国人？ = which country are you from?)",
    "topic": "Countries",
-   "note": "ประเทศ"
+   "note": "ประเทศ (你是哪国人？ = คุณเป็นคนประเทศอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "零",
    "pron": "líng",
-   "meaning": "Zero",
+   "meaning": "Zero (二零二六年 = the year 2026)",
    "topic": "Numbers",
-   "note": "ศูนย์"
+   "note": "ศูนย์ (二零二六年 = ปี 2026)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "一",
    "pron": "yī",
-   "meaning": "One",
+   "meaning": "One (一个人 = one person)",
    "topic": "Numbers",
-   "note": "หนึ่ง"
+   "note": "หนึ่ง (一个人 = หนึ่งคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "二",
    "pron": "èr",
-   "meaning": "Two",
+   "meaning": "Two (二月 = February)",
    "topic": "Numbers",
-   "note": "สอง"
+   "note": "สอง (二月 = เดือนกุมภาพันธ์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "三",
    "pron": "sān",
-   "meaning": "Three",
+   "meaning": "Three (三个苹果 = three apples)",
    "topic": "Numbers",
-   "note": "สาม"
+   "note": "สาม (三个苹果 = แอปเปิลสามลูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "四",
    "pron": "sì",
-   "meaning": "Four",
+   "meaning": "Four (四点 = four o'clock)",
    "topic": "Numbers",
-   "note": "สี่"
+   "note": "สี่ (四点 = สี่โมง / สี่นาฬิกา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "五",
    "pron": "wǔ",
-   "meaning": "Five",
+   "meaning": "Five (五块钱 = five yuan)",
    "topic": "Numbers",
-   "note": "ห้า"
+   "note": "ห้า (五块钱 = ห้าหยวน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "六",
    "pron": "liù",
-   "meaning": "Six",
+   "meaning": "Six (六月 = June)",
    "topic": "Numbers",
-   "note": "หก"
+   "note": "หก (六月 = เดือนมิถุนายน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "七",
    "pron": "qī",
-   "meaning": "Seven",
+   "meaning": "Seven (七天 = seven days)",
    "topic": "Numbers",
-   "note": "เจ็ด"
+   "note": "เจ็ด (七天 = เจ็ดวัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "八",
    "pron": "bā",
-   "meaning": "Eight",
+   "meaning": "Eight (八个学生 = eight students)",
    "topic": "Numbers",
-   "note": "แปด"
+   "note": "แปด (八个学生 = นักเรียนแปดคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "九",
    "pron": "jiǔ",
-   "meaning": "Nine",
+   "meaning": "Nine (九点上课 = class starts at nine)",
    "topic": "Numbers",
-   "note": "เก้า"
+   "note": "เก้า (九点上课 = เรียนเก้าโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "十",
    "pron": "shí",
-   "meaning": "Ten",
+   "meaning": "Ten (十分钟 = ten minutes)",
    "topic": "Numbers",
-   "note": "สิบ"
+   "note": "สิบ (十分钟 = สิบนาที)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "百",
    "pron": "bǎi",
-   "meaning": "Hundred",
+   "meaning": "Hundred (一百块 = one hundred yuan)",
    "topic": "Numbers",
-   "note": "ร้อย"
+   "note": "ร้อย (一百块 = หนึ่งร้อยหยวน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "千",
    "pron": "qiān",
-   "meaning": "Thousand",
+   "meaning": "Thousand (两千块 = two thousand yuan)",
    "topic": "Numbers",
-   "note": "พัน"
+   "note": "พัน (两千块 = สองพันหยวน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "万",
    "pron": "wàn",
-   "meaning": "Ten thousand",
+   "meaning": "Ten thousand (一万块 = ten thousand yuan)",
    "topic": "Numbers",
-   "note": "หมื่น"
+   "note": "หมื่น (一万块 = หนึ่งหมื่นหยวน)"
   },
   {
    "lang": "zh",
@@ -1513,144 +1513,144 @@
    "kind": "word",
    "text": "十万",
    "pron": "shíwàn",
-   "meaning": "Hundred thousand",
+   "meaning": "Hundred thousand (十万人 = a hundred thousand people)",
    "topic": "Numbers",
-   "note": "แสน"
+   "note": "แสน (十万人 = หนึ่งแสนคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "百万",
    "pron": "bǎiwàn",
-   "meaning": "Million",
+   "meaning": "Million (一百万人 = a million people)",
    "topic": "Numbers",
-   "note": "ล้าน"
+   "note": "ล้าน (一百万人 = หนึ่งล้านคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "头",
    "pron": "tóu",
-   "meaning": "Head",
+   "meaning": "Head (我头疼 = I have a headache)",
    "topic": "Body",
-   "note": "หัว, ศีรษะ"
+   "note": "หัว, ศีรษะ (我头疼 = ฉันปวดหัว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "脸",
    "pron": "liǎn",
-   "meaning": "Face",
+   "meaning": "Face (我去洗脸 = I'm going to wash my face)",
    "topic": "Body",
-   "note": "หน้า, ใบหน้า"
+   "note": "หน้า, ใบหน้า (我去洗脸 = ฉันไปล้างหน้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "眼睛",
    "pron": "yǎnjing",
-   "meaning": "Eye",
+   "meaning": "Eye (她的眼睛很大 = her eyes are big)",
    "topic": "Body",
-   "note": "ตา"
+   "note": "ตา (她的眼睛很大 = ตาของเธอโตมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "耳朵",
    "pron": "ěrduo",
-   "meaning": "Ear",
+   "meaning": "Ear (我耳朵疼 = my ear hurts)",
    "topic": "Body",
-   "note": "หู"
+   "note": "หู (我耳朵疼 = ฉันเจ็บหู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鼻子",
    "pron": "bízi",
-   "meaning": "Nose",
+   "meaning": "Nose (他的鼻子很高 = he has a tall nose)",
    "topic": "Body",
-   "note": "จมูก"
+   "note": "จมูก (他的鼻子很高 = จมูกของเขาโด่งมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "嘴",
    "pron": "zuǐ",
-   "meaning": "Mouth",
+   "meaning": "Mouth (张开嘴 = open your mouth)",
    "topic": "Body",
-   "note": "ปาก"
+   "note": "ปาก (张开嘴 = อ้าปาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "牙齿",
    "pron": "yáchǐ",
-   "meaning": "Tooth",
+   "meaning": "Tooth (我牙齿疼 = I have toothache)",
    "topic": "Body",
-   "note": "ฟัน"
+   "note": "ฟัน (我牙齿疼 = ฉันปวดฟัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "头发",
    "pron": "tóufa",
-   "meaning": "Hair",
+   "meaning": "Hair (她的头发很长 = her hair is long)",
    "topic": "Body",
-   "note": "ผม"
+   "note": "ผม (她的头发很长 = ผมของเธอยาวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "脖子",
    "pron": "bózi",
-   "meaning": "Neck",
+   "meaning": "Neck (我脖子疼 = my neck hurts)",
    "topic": "Body",
-   "note": "คอ"
+   "note": "คอ (我脖子疼 = ฉันปวดคอ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "手",
    "pron": "shǒu",
-   "meaning": "Hand",
+   "meaning": "Hand (先洗手 = wash your hands first)",
    "topic": "Body",
-   "note": "มือ"
+   "note": "มือ (先洗手 = ล้างมือก่อน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "腿",
    "pron": "tuǐ",
-   "meaning": "Leg",
+   "meaning": "Leg (我的腿很累 = my legs are tired)",
    "topic": "Body",
-   "note": "ขา"
+   "note": "ขา (我的腿很累 = ขาของฉันเมื่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "脚",
    "pron": "jiǎo",
-   "meaning": "Foot",
+   "meaning": "Foot (我脚疼 = my foot hurts)",
    "topic": "Body",
-   "note": "เท้า"
+   "note": "เท้า (我脚疼 = ฉันเจ็บเท้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "肚子",
    "pron": "dùzi",
-   "meaning": "Belly / stomach",
+   "meaning": "Belly / stomach (我肚子疼 = I have a stomach ache)",
    "topic": "Body",
-   "note": "ท้อง"
+   "note": "ท้อง (我肚子疼 = ฉันปวดท้อง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "心",
    "pron": "xīn",
-   "meaning": "Heart",
+   "meaning": "Heart (我很开心 = I'm very happy)",
    "topic": "Body",
-   "note": "หัวใจ"
+   "note": "หัวใจ (我很开心 = ฉันดีใจมาก)"
   },
   {
    "lang": "zh",
@@ -1675,9 +1675,9 @@
    "kind": "word",
    "text": "脑",
    "pron": "nǎo",
-   "meaning": "Brain",
+   "meaning": "Brain (电脑 = computer (electric brain))",
    "topic": "Body",
-   "note": "สมอง"
+   "note": "สมอง (电脑 = คอมพิวเตอร์ (สมองไฟฟ้า))"
   },
   {
    "lang": "zh",
@@ -1693,9 +1693,9 @@
    "kind": "word",
    "text": "痛",
    "pron": "tòng",
-   "meaning": "Pain / to ache",
+   "meaning": "Pain / to ache (我头痛 = I have a headache)",
    "topic": "Body",
-   "note": "เจ็บ, ปวด"
+   "note": "เจ็บ, ปวด (我头痛 = ฉันปวดหัว)"
   },
   {
    "lang": "zh",
@@ -1711,153 +1711,153 @@
    "kind": "word",
    "text": "今天",
    "pron": "jīntiān",
-   "meaning": "Today",
+   "meaning": "Today (今天星期几？ = what day is it today?)",
    "topic": "Time",
-   "note": "วันนี้"
+   "note": "วันนี้ (今天星期几？ = วันนี้วันอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "明天",
    "pron": "míngtiān",
-   "meaning": "Tomorrow",
+   "meaning": "Tomorrow (明天见 = see you tomorrow)",
    "topic": "Time",
-   "note": "พรุ่งนี้"
+   "note": "พรุ่งนี้ (明天见 = พรุ่งนี้เจอกัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "昨天",
    "pron": "zuótiān",
-   "meaning": "Yesterday",
+   "meaning": "Yesterday (昨天我很忙 = I was busy yesterday)",
    "topic": "Time",
-   "note": "เมื่อวาน"
+   "note": "เมื่อวาน (昨天我很忙 = เมื่อวานฉันยุ่งมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "现在",
    "pron": "xiànzài",
-   "meaning": "Now",
+   "meaning": "Now (现在几点？ = what time is it now?)",
    "topic": "Time",
-   "note": "ตอนนี้"
+   "note": "ตอนนี้ (现在几点？ = ตอนนี้กี่โมงแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "早上",
    "pron": "zǎoshang",
-   "meaning": "Morning",
+   "meaning": "Morning (早上好 = good morning)",
    "topic": "Time",
-   "note": "ตอนเช้า"
+   "note": "ตอนเช้า (早上好 = อรุณสวัสดิ์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "中午",
    "pron": "zhōngwǔ",
-   "meaning": "Noon",
+   "meaning": "Noon (中午我在食堂吃饭 = I eat in the canteen at noon)",
    "topic": "Time",
-   "note": "ตอนเที่ยง"
+   "note": "ตอนเที่ยง (中午我在食堂吃饭 = ตอนเที่ยงฉันกินข้าวที่โรงอาหาร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下午",
    "pron": "xiàwǔ",
-   "meaning": "Afternoon",
+   "meaning": "Afternoon (下午三点见 = see you at 3 in the afternoon)",
    "topic": "Time",
-   "note": "ตอนบ่าย"
+   "note": "ตอนบ่าย (下午三点见 = เจอกันบ่ายสามโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "晚上",
    "pron": "wǎnshang",
-   "meaning": "Evening / night",
+   "meaning": "Evening / night (晚上我在宿舍 = I'm in the dorm in the evening)",
    "topic": "Time",
-   "note": "ตอนเย็น, กลางคืน"
+   "note": "ตอนเย็น, กลางคืน (晚上我在宿舍 = ตอนเย็นฉันอยู่หอพัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期",
    "pron": "xīngqī",
-   "meaning": "Week",
+   "meaning": "Week (下个星期 = next week)",
    "topic": "Time",
-   "note": "สัปดาห์"
+   "note": "สัปดาห์ (下个星期 = สัปดาห์หน้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "月",
    "pron": "yuè",
-   "meaning": "Month",
+   "meaning": "Month (这个月 = this month)",
    "topic": "Time",
-   "note": "เดือน"
+   "note": "เดือน (这个月 = เดือนนี้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "年",
    "pron": "nián",
-   "meaning": "Year",
+   "meaning": "Year (我在中国住了一年 = I've lived in China for a year)",
    "topic": "Time",
-   "note": "ปี"
+   "note": "ปี (我在中国住了一年 = ฉันอยู่ที่จีนมาหนึ่งปีแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "小时",
    "pron": "xiǎoshí",
-   "meaning": "Hour",
+   "meaning": "Hour (我学了两个小时 = I studied for two hours)",
    "topic": "Time",
-   "note": "ชั่วโมง"
+   "note": "ชั่วโมง (我学了两个小时 = ฉันเรียนไปสองชั่วโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "分钟",
    "pron": "fēnzhōng",
-   "meaning": "Minute",
+   "meaning": "Minute (等我五分钟 = wait five minutes for me)",
    "topic": "Time",
-   "note": "นาที"
+   "note": "นาที (等我五分钟 = รอฉันห้านาที)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "周末",
    "pron": "zhōumò",
-   "meaning": "Weekend",
+   "meaning": "Weekend (周末你做什么？ = what do you do at the weekend?)",
    "topic": "Time",
-   "note": "วันหยุดสุดสัปดาห์"
+   "note": "วันหยุดสุดสัปดาห์ (周末你做什么？ = สุดสัปดาห์คุณทำอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期一",
    "pron": "xīngqīyī",
-   "meaning": "Monday",
+   "meaning": "Monday (星期一有考试 = there's an exam on Monday)",
    "topic": "Time",
-   "note": "วันจันทร์"
+   "note": "วันจันทร์ (星期一有考试 = วันจันทร์มีสอบ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期天",
    "pron": "xīngqītiān",
-   "meaning": "Sunday",
+   "meaning": "Sunday (星期天我休息 = I rest on Sunday)",
    "topic": "Time",
-   "note": "วันอาทิตย์"
+   "note": "วันอาทิตย์ (星期天我休息 = วันอาทิตย์ฉันพัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "今年",
    "pron": "jīnnián",
-   "meaning": "This year",
+   "meaning": "This year (我今年二十岁 = I'm twenty this year)",
    "topic": "Time",
-   "note": "ปีนี้"
+   "note": "ปีนี้ (我今年二十岁 = ปีนี้ฉันอายุยี่สิบ)"
   },
   {
    "lang": "zh",
@@ -1873,9 +1873,9 @@
    "kind": "word",
    "text": "星期三",
    "pron": "xīngqīsān",
-   "meaning": "Wednesday",
+   "meaning": "Wednesday (星期三下午没有课 = no class on Wednesday afternoon)",
    "topic": "Time",
-   "note": "วันพุธ"
+   "note": "วันพุธ (星期三下午没有课 = บ่ายวันพุธไม่มีเรียน)"
   },
   {
    "lang": "zh",
@@ -1891,18 +1891,18 @@
    "kind": "word",
    "text": "日历",
    "pron": "rìlì",
-   "meaning": "Calendar",
+   "meaning": "Calendar (看一下日历 = have a look at the calendar)",
    "topic": "Time",
-   "note": "ปฏิทิน"
+   "note": "ปฏิทิน (看一下日历 = ดูปฏิทินหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "生日",
    "pron": "shēngrì",
-   "meaning": "Birthday",
+   "meaning": "Birthday (生日快乐！ = happy birthday!)",
    "topic": "Time",
-   "note": "วันเกิด"
+   "note": "วันเกิด (生日快乐！ = สุขสันต์วันเกิด)"
   },
   {
    "lang": "zh",
@@ -1918,36 +1918,36 @@
    "kind": "word",
    "text": "日",
    "pron": "rì",
-   "meaning": "Sun / day",
+   "meaning": "Sun / day (五月一日 = the 1st of May)",
    "topic": "Time",
-   "note": "วัน, ดวงอาทิตย์"
+   "note": "วัน, ดวงอาทิตย์ (五月一日 = วันที่ 1 พฤษภาคม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "天",
    "pron": "tiān",
-   "meaning": "Sky / day",
+   "meaning": "Sky / day (我学了三天 = I studied for three days)",
    "topic": "Time",
-   "note": "ท้องฟ้า, วัน"
+   "note": "ท้องฟ้า, วัน (我学了三天 = ฉันเรียนมาสามวัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "点",
    "pron": "diǎn",
-   "meaning": "O'clock / a little / dot",
+   "meaning": "O'clock / a little / dot (八点上课 = class is at eight)",
    "topic": "Time",
-   "note": "นาฬิกา (โมง), นิดหน่อย, จุด"
+   "note": "นาฬิกา (โมง), นิดหน่อย, จุด (八点上课 = เรียนแปดโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "半",
    "pron": "bàn",
-   "meaning": "Half / half past",
+   "meaning": "Half / half past (现在七点半 = it's half past seven)",
    "topic": "Time",
-   "note": "ครึ่ง"
+   "note": "ครึ่ง (现在七点半 = ตอนนี้เจ็ดโมงครึ่ง)"
   },
   {
    "lang": "zh",
@@ -1981,90 +1981,90 @@
    "kind": "word",
    "text": "后天",
    "pron": "hòutiān",
-   "meaning": "Day after tomorrow",
+   "meaning": "Day after tomorrow (后天我回国 = I go home the day after tomorrow)",
    "topic": "Time",
-   "note": "มะรืนนี้"
+   "note": "มะรืนนี้ (后天我回国 = มะรืนนี้ฉันกลับประเทศ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "前天",
    "pron": "qiántiān",
-   "meaning": "Day before yesterday",
+   "meaning": "Day before yesterday (前天下雨了 = it rained the day before yesterday)",
    "topic": "Time",
-   "note": "เมื่อวานซืน"
+   "note": "เมื่อวานซืน (前天下雨了 = เมื่อวานซืนฝนตก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期二",
    "pron": "xīngqī'èr",
-   "meaning": "Tuesday",
+   "meaning": "Tuesday (星期二有汉语课 = there's Chinese class on Tuesday)",
    "topic": "Time",
-   "note": "วันอังคาร"
+   "note": "วันอังคาร (星期二有汉语课 = วันอังคารมีเรียนภาษาจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期四",
    "pron": "xīngqīsì",
-   "meaning": "Thursday",
+   "meaning": "Thursday (星期四我很忙 = I'm busy on Thursday)",
    "topic": "Time",
-   "note": "วันพฤหัสบดี"
+   "note": "วันพฤหัสบดี (星期四我很忙 = วันพฤหัสฉันยุ่งมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期五",
    "pron": "xīngqīwǔ",
-   "meaning": "Friday",
+   "meaning": "Friday (星期五晚上见 = see you Friday evening)",
    "topic": "Time",
-   "note": "วันศุกร์"
+   "note": "วันศุกร์ (星期五晚上见 = เจอกันเย็นวันศุกร์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "星期六",
    "pron": "xīngqīliù",
-   "meaning": "Saturday",
+   "meaning": "Saturday (星期六我们去爬山 = we're going hiking on Saturday)",
    "topic": "Time",
-   "note": "วันเสาร์"
+   "note": "วันเสาร์ (星期六我们去爬山 = วันเสาร์เราไปปีนเขากัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "以后",
    "pron": "yǐhòu",
-   "meaning": "After / later",
+   "meaning": "After / later (下课以后 = after class)",
    "topic": "Time",
-   "note": "หลังจาก, ต่อไป"
+   "note": "หลังจาก, ต่อไป (下课以后 = หลังเลิกเรียน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "每天",
    "pron": "měi tiān",
-   "meaning": "Every day",
+   "meaning": "Every day (我每天学汉语 = I study Chinese every day)",
    "topic": "Time",
-   "note": "ทุกวัน"
+   "note": "ทุกวัน (我每天学汉语 = ฉันเรียนภาษาจีนทุกวัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "有时候",
    "pron": "yǒushíhou",
-   "meaning": "Sometimes",
+   "meaning": "Sometimes (有时候我做饭 = sometimes I cook)",
    "topic": "Time",
-   "note": "บางครั้ง"
+   "note": "บางครั้ง (有时候我做饭 = บางครั้งฉันทำอาหาร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "平时",
    "pron": "píngshí",
-   "meaning": "Usually / normal times",
+   "meaning": "Usually / normal times (平时我七点起床 = I usually get up at seven)",
    "topic": "Time",
-   "note": "ปกติ, ตามปกติ"
+   "note": "ปกติ, ตามปกติ (平时我七点起床 = ปกติฉันตื่นเจ็ดโมง)"
   },
   {
    "lang": "zh",
@@ -2089,414 +2089,414 @@
    "kind": "word",
    "text": "学校",
    "pron": "xuéxiào",
-   "meaning": "School",
+   "meaning": "School (我们学校很大 = our school is very big)",
    "topic": "Places",
-   "note": "โรงเรียน"
+   "note": "โรงเรียน (我们学校很大 = โรงเรียนของเราใหญ่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "大学",
    "pron": "dàxué",
-   "meaning": "University",
+   "meaning": "University (我在重庆大学学习 = I study at Chongqing University)",
    "topic": "Places",
-   "note": "มหาวิทยาลัย"
+   "note": "มหาวิทยาลัย (我在重庆大学学习 = ฉันเรียนที่มหาวิทยาลัยฉงชิ่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "宿舍",
    "pron": "sùshè",
-   "meaning": "Dormitory",
+   "meaning": "Dormitory (我住在宿舍 = I live in the dorm)",
    "topic": "Places",
-   "note": "หอพัก"
+   "note": "หอพัก (我住在宿舍 = ฉันอยู่หอพัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "图书馆",
    "pron": "túshūguǎn",
-   "meaning": "Library",
+   "meaning": "Library (我去图书馆看书 = I'm going to the library to read)",
    "topic": "Places",
-   "note": "ห้องสมุด"
+   "note": "ห้องสมุด (我去图书馆看书 = ฉันไปอ่านหนังสือที่ห้องสมุด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "医院",
    "pron": "yīyuàn",
-   "meaning": "Hospital",
+   "meaning": "Hospital (医院在哪儿？ = where's the hospital?)",
    "topic": "Places",
-   "note": "โรงพยาบาล"
+   "note": "โรงพยาบาล (医院在哪儿？ = โรงพยาบาลอยู่ที่ไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "药店",
    "pron": "yàodiàn",
-   "meaning": "Pharmacy",
+   "meaning": "Pharmacy (附近有药店吗？ = is there a pharmacy nearby?)",
    "topic": "Places",
-   "note": "ร้านขายยา"
+   "note": "ร้านขายยา (附近有药店吗？ = แถวนี้มีร้านขายยาไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "银行",
    "pron": "yínháng",
-   "meaning": "Bank",
+   "meaning": "Bank (我去银行换钱 = I'm going to the bank to change money)",
    "topic": "Places",
-   "note": "ธนาคาร"
+   "note": "ธนาคาร (我去银行换钱 = ฉันไปแลกเงินที่ธนาคาร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "超市",
    "pron": "chāoshì",
-   "meaning": "Supermarket",
+   "meaning": "Supermarket (我去超市买东西 = I'm going to the supermarket to shop)",
    "topic": "Places",
-   "note": "ซูเปอร์มาร์เก็ต"
+   "note": "ซูเปอร์มาร์เก็ต (我去超市买东西 = ฉันไปซื้อของที่ซูเปอร์มาร์เก็ต)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "商店",
    "pron": "shāngdiàn",
-   "meaning": "Shop",
+   "meaning": "Shop (这个商店几点关门？ = what time does this shop close?)",
    "topic": "Places",
-   "note": "ร้านค้า"
+   "note": "ร้านค้า (这个商店几点关门？ = ร้านนี้ปิดกี่โมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "饭馆",
    "pron": "fànguǎn",
-   "meaning": "Restaurant",
+   "meaning": "Restaurant (这个饭馆很好吃 = this restaurant is very good)",
    "topic": "Places",
-   "note": "ร้านอาหาร"
+   "note": "ร้านอาหาร (这个饭馆很好吃 = ร้านอาหารนี้อร่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "厕所",
    "pron": "cèsuǒ",
-   "meaning": "Toilet",
+   "meaning": "Toilet (厕所在哪儿？ = where's the toilet?)",
    "topic": "Places",
-   "note": "ห้องน้ำ"
+   "note": "ห้องน้ำ (厕所在哪儿？ = ห้องน้ำอยู่ที่ไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "机场",
    "pron": "jīchǎng",
-   "meaning": "Airport",
+   "meaning": "Airport (去机场要多长时间？ = how long does it take to the airport?)",
    "topic": "Places",
-   "note": "สนามบิน"
+   "note": "สนามบิน (去机场要多长时间？ = ไปสนามบินใช้เวลานานเท่าไหร่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "火车站",
    "pron": "huǒchēzhàn",
-   "meaning": "Train station",
+   "meaning": "Train station (我在火车站等你 = I'll wait for you at the train station)",
    "topic": "Places",
-   "note": "สถานีรถไฟ"
+   "note": "สถานีรถไฟ (我在火车站等你 = ฉันรอคุณที่สถานีรถไฟ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "山",
    "pron": "shān",
-   "meaning": "Mountain",
+   "meaning": "Mountain (重庆有很多山 = Chongqing has many hills)",
    "topic": "Places",
-   "note": "ภูเขา"
+   "note": "ภูเขา (重庆有很多山 = ฉงชิ่งมีภูเขาเยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "公园",
    "pron": "gōngyuán",
-   "meaning": "Park",
+   "meaning": "Park (我们去公园走走吧 = let's go for a walk in the park)",
    "topic": "Places",
-   "note": "สวนสาธารณะ"
+   "note": "สวนสาธารณะ (我们去公园走走吧 = เราไปเดินเล่นที่สวนสาธารณะกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "书店",
    "pron": "shūdiàn",
-   "meaning": "Bookshop",
+   "meaning": "Bookshop (书店在二楼 = the bookshop is on the 2nd floor)",
    "topic": "Places",
-   "note": "ร้านหนังสือ"
+   "note": "ร้านหนังสือ (书店在二楼 = ร้านหนังสืออยู่ชั้นสอง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "车站",
    "pron": "chēzhàn",
-   "meaning": "Station / bus stop",
+   "meaning": "Station / bus stop (车站离这儿很近 = the station is very close to here)",
    "topic": "Places",
-   "note": "สถานี, ป้ายรถ"
+   "note": "สถานี, ป้ายรถ (车站离这儿很近 = สถานีอยู่ใกล้ที่นี่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "楼",
    "pron": "lóu",
-   "meaning": "Building / floor",
+   "meaning": "Building / floor (我住在三楼 = I live on the 3rd floor)",
    "topic": "Places",
-   "note": "ตึก, ชั้น"
+   "note": "ตึก, ชั้น (我住在三楼 = ฉันอยู่ชั้นสาม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "体育馆",
    "pron": "tǐyùguǎn",
-   "meaning": "Gym / stadium",
+   "meaning": "Gym / stadium (我们在体育馆打球 = we play ball at the gym)",
    "topic": "Places",
-   "note": "โรงยิม"
+   "note": "โรงยิม (我们在体育馆打球 = เราเล่นบอลที่โรงยิม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "运动场",
    "pron": "yùndòngchǎng",
-   "meaning": "Sports ground",
+   "meaning": "Sports ground (我在运动场跑步 = I run at the sports ground)",
    "topic": "Places",
-   "note": "สนามกีฬา"
+   "note": "สนามกีฬา (我在运动场跑步 = ฉันวิ่งที่สนามกีฬา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "卫生间",
    "pron": "wèishēngjiān",
-   "meaning": "Toilet / washroom",
+   "meaning": "Toilet / washroom (卫生间在那边 = the toilet is over there)",
    "topic": "Places",
-   "note": "ห้องน้ำ"
+   "note": "ห้องน้ำ (卫生间在那边 = ห้องน้ำอยู่ทางนั้น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "邮局",
    "pron": "yóujú",
-   "meaning": "Post office",
+   "meaning": "Post office (邮局几点开门？ = when does the post office open?)",
    "topic": "Places",
-   "note": "ไปรษณีย์"
+   "note": "ไปรษณีย์ (邮局几点开门？ = ไปรษณีย์เปิดกี่โมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "城市",
    "pron": "chéngshì",
-   "meaning": "City",
+   "meaning": "City (重庆是一个大城市 = Chongqing is a big city)",
    "topic": "Places",
-   "note": "เมือง"
+   "note": "เมือง (重庆是一个大城市 = ฉงชิ่งเป็นเมืองใหญ่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "茶馆",
    "pron": "cháguǎn",
-   "meaning": "Teahouse",
+   "meaning": "Teahouse (我们去茶馆喝茶 = let's have tea at the teahouse)",
    "topic": "Places",
-   "note": "ร้านน้ำชา"
+   "note": "ร้านน้ำชา (我们去茶馆喝茶 = เราไปดื่มชาที่ร้านน้ำชากัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "进口",
    "pron": "jìnkǒu",
-   "meaning": "Entrance / import",
+   "meaning": "Entrance / import (进口在这边 = the entrance is this way)",
    "topic": "Places",
-   "note": "ทางเข้า, นำเข้า"
+   "note": "ทางเข้า, นำเข้า (进口在这边 = ทางเข้าอยู่ทางนี้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "出口",
    "pron": "chūkǒu",
-   "meaning": "Exit / export",
+   "meaning": "Exit / export (地铁出口在哪儿？ = where's the metro exit?)",
    "topic": "Places",
-   "note": "ทางออก, ส่งออก"
+   "note": "ทางออก, ส่งออก (地铁出口在哪儿？ = ทางออกรถไฟใต้ดินอยู่ที่ไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "商场",
    "pron": "shāngchǎng",
-   "meaning": "Department store / mall",
+   "meaning": "Department store / mall (周末商场人很多 = the mall is busy at the weekend)",
    "topic": "Places",
-   "note": "ห้างสรรพสินค้า"
+   "note": "ห้างสรรพสินค้า (周末商场人很多 = สุดสัปดาห์ห้างคนเยอะมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "教学楼",
    "pron": "jiàoxuélóu",
-   "meaning": "Classroom building",
+   "meaning": "Classroom building (我在教学楼上课 = I have class in the teaching building)",
    "topic": "Places",
-   "note": "อาคารเรียน"
+   "note": "อาคารเรียน (我在教学楼上课 = ฉันเรียนที่อาคารเรียน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "食堂",
    "pron": "shítáng",
-   "meaning": "Canteen",
+   "meaning": "Canteen (食堂的饭很便宜 = canteen food is cheap)",
    "topic": "Places",
-   "note": "โรงอาหาร"
+   "note": "โรงอาหาร (食堂的饭很便宜 = อาหารในโรงอาหารถูกมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "公司",
    "pron": "gōngsī",
-   "meaning": "Company",
+   "meaning": "Company (他在公司上班 = he works at a company)",
    "topic": "Places",
-   "note": "บริษัท"
+   "note": "บริษัท (他在公司上班 = เขาทำงานที่บริษัท)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "地铁",
    "pron": "dìtiě",
-   "meaning": "Metro / subway",
+   "meaning": "Metro / subway (我坐地铁去学校 = I take the metro to school)",
    "topic": "Transport",
-   "note": "รถไฟใต้ดิน"
+   "note": "รถไฟใต้ดิน (我坐地铁去学校 = ฉันนั่งรถไฟใต้ดินไปโรงเรียน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "公交车",
    "pron": "gōngjiāochē",
-   "meaning": "Bus",
+   "meaning": "Bus (我们坐公交车吧 = let's take the bus)",
    "topic": "Transport",
-   "note": "รถเมล์"
+   "note": "รถเมล์ (我们坐公交车吧 = เรานั่งรถเมล์กันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "出租车",
    "pron": "chūzūchē",
-   "meaning": "Taxi",
+   "meaning": "Taxi (我们打出租车 = let's take a taxi)",
    "topic": "Transport",
-   "note": "แท็กซี่"
+   "note": "แท็กซี่ (我们打出租车 = เรานั่งแท็กซี่กัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "火车",
    "pron": "huǒchē",
-   "meaning": "Train",
+   "meaning": "Train (我坐火车回家 = I go home by train)",
    "topic": "Transport",
-   "note": "รถไฟ"
+   "note": "รถไฟ (我坐火车回家 = ฉันนั่งรถไฟกลับบ้าน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "高铁",
    "pron": "gāotiě",
-   "meaning": "High-speed train",
+   "meaning": "High-speed train (坐高铁很快 = the high-speed train is fast)",
    "topic": "Transport",
-   "note": "รถไฟความเร็วสูง"
+   "note": "รถไฟความเร็วสูง (坐高铁很快 = นั่งรถไฟความเร็วสูงเร็วมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "飞机",
    "pron": "fēijī",
-   "meaning": "Plane",
+   "meaning": "Plane (我坐飞机回泰国 = I fly back to Thailand)",
    "topic": "Transport",
-   "note": "เครื่องบิน"
+   "note": "เครื่องบิน (我坐飞机回泰国 = ฉันนั่งเครื่องบินกลับไทย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "汽车",
    "pron": "qìchē",
-   "meaning": "Car",
+   "meaning": "Car (他有一辆汽车 = he has a car)",
    "topic": "Transport",
-   "note": "รถยนต์"
+   "note": "รถยนต์ (他有一辆汽车 = เขามีรถยนต์หนึ่งคัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "自行车",
    "pron": "zìxíngchē",
-   "meaning": "Bicycle",
+   "meaning": "Bicycle (我骑自行车去上课 = I ride a bike to class)",
    "topic": "Transport",
-   "note": "จักรยาน"
+   "note": "จักรยาน (我骑自行车去上课 = ฉันขี่จักรยานไปเรียน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "老师",
    "pron": "lǎoshī",
-   "meaning": "Teacher",
+   "meaning": "Teacher (王老师好！ = hello, Teacher Wang!)",
    "topic": "School",
-   "note": "ครู, อาจารย์"
+   "note": "ครู, อาจารย์ (王老师好！ = สวัสดีครับ/ค่ะ อาจารย์หวัง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "学生",
    "pron": "xuésheng",
-   "meaning": "Student",
+   "meaning": "Student (我是留学生 = I'm an international student)",
    "topic": "School",
-   "note": "นักเรียน, นักศึกษา"
+   "note": "นักเรียน, นักศึกษา (我是留学生 = ฉันเป็นนักศึกษาต่างชาติ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "书",
    "pron": "shū",
-   "meaning": "Book",
+   "meaning": "Book (这本书很有意思 = this book is interesting)",
    "topic": "School",
-   "note": "หนังสือ"
+   "note": "หนังสือ (这本书很有意思 = หนังสือเล่มนี้น่าสนใจ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "笔",
    "pron": "bǐ",
-   "meaning": "Pen",
+   "meaning": "Pen (可以借我一支笔吗？ = can I borrow a pen?)",
    "topic": "School",
-   "note": "ปากกา"
+   "note": "ปากกา (可以借我一支笔吗？ = ขอยืมปากกาหน่อยได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "本子",
    "pron": "běnzi",
-   "meaning": "Notebook",
+   "meaning": "Notebook (我买了一个本子 = I bought a notebook)",
    "topic": "School",
-   "note": "สมุด"
+   "note": "สมุด (我买了一个本子 = ฉันซื้อสมุดหนึ่งเล่ม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "教室",
    "pron": "jiàoshì",
-   "meaning": "Classroom",
+   "meaning": "Classroom (教室在三楼 = the classroom is on the 3rd floor)",
    "topic": "School",
-   "note": "ห้องเรียน"
+   "note": "ห้องเรียน (教室在三楼 = ห้องเรียนอยู่ชั้นสาม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "作业",
    "pron": "zuòyè",
-   "meaning": "Homework",
+   "meaning": "Homework (今天的作业很多 = there's a lot of homework today)",
    "topic": "School",
-   "note": "การบ้าน"
+   "note": "การบ้าน (今天的作业很多 = การบ้านวันนี้เยอะมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "考试",
    "pron": "kǎoshì",
-   "meaning": "Exam",
+   "meaning": "Exam (明天有考试 = there's an exam tomorrow)",
    "topic": "School",
-   "note": "การสอบ"
+   "note": "การสอบ (明天有考试 = พรุ่งนี้มีสอบ)"
   },
   {
    "lang": "zh",
@@ -2512,63 +2512,63 @@
    "kind": "word",
    "text": "电脑",
    "pron": "diànnǎo",
-   "meaning": "Computer",
+   "meaning": "Computer (我的电脑坏了 = my computer is broken)",
    "topic": "School",
-   "note": "คอมพิวเตอร์"
+   "note": "คอมพิวเตอร์ (我的电脑坏了 = คอมพิวเตอร์ของฉันเสีย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "手机",
    "pron": "shǒujī",
-   "meaning": "Mobile phone",
+   "meaning": "Mobile phone (我的手机没电了 = my phone is out of battery)",
    "topic": "School",
-   "note": "โทรศัพท์มือถือ"
+   "note": "โทรศัพท์มือถือ (我的手机没电了 = โทรศัพท์ของฉันแบตหมด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "问题",
    "pron": "wèntí",
-   "meaning": "Question / problem",
+   "meaning": "Question / problem (我有一个问题 = I have a question)",
    "topic": "School",
-   "note": "คำถาม, ปัญหา"
+   "note": "คำถาม, ปัญหา (我有一个问题 = ฉันมีคำถามหนึ่งข้อ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "学习",
    "pron": "xuéxí",
-   "meaning": "Study / learn",
+   "meaning": "Study / learn (我在中国学习汉语 = I study Chinese in China)",
    "topic": "School",
-   "note": "เรียน, ศึกษา"
+   "note": "เรียน, ศึกษา (我在中国学习汉语 = ฉันเรียนภาษาจีนที่ประเทศจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "词典",
    "pron": "cídiǎn",
-   "meaning": "Dictionary",
+   "meaning": "Dictionary (这个字我查一下词典 = let me look this character up in the dictionary)",
    "topic": "School",
-   "note": "พจนานุกรม"
+   "note": "พจนานุกรม (这个字我查一下词典 = ตัวนี้ขอเปิดพจนานุกรมดูก่อน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "留学生",
    "pron": "liúxuéshēng",
-   "meaning": "International student",
+   "meaning": "International student (我们班有很多留学生 = our class has many international students)",
    "topic": "School",
-   "note": "นักศึกษาต่างชาติ"
+   "note": "นักศึกษาต่างชาติ (我们班有很多留学生 = ห้องเรามีนักศึกษาต่างชาติเยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "课",
    "pron": "kè",
-   "meaning": "Class / lesson",
+   "meaning": "Class / lesson (今天有三节课 = I have three classes today)",
    "topic": "School",
-   "note": "วิชา, บทเรียน"
+   "note": "วิชา, บทเรียน (今天有三节课 = วันนี้มีเรียนสามคาบ)"
   },
   {
    "lang": "zh",
@@ -2584,27 +2584,27 @@
    "kind": "word",
    "text": "同学",
    "pron": "tóngxué",
-   "meaning": "Classmate",
+   "meaning": "Classmate (他是我的同学 = he's my classmate)",
    "topic": "School",
-   "note": "เพื่อนร่วมชั้น"
+   "note": "เพื่อนร่วมชั้น (他是我的同学 = เขาเป็นเพื่อนร่วมชั้นของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "字",
    "pron": "zì",
-   "meaning": "Character / word",
+   "meaning": "Character / word (这个字怎么读？ = how do you read this character?)",
    "topic": "School",
-   "note": "ตัวอักษร"
+   "note": "ตัวอักษร (这个字怎么读？ = ตัวนี้อ่านว่าอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "汉字",
    "pron": "hànzì",
-   "meaning": "Chinese character",
+   "meaning": "Chinese character (汉字很难写 = Chinese characters are hard to write)",
    "topic": "School",
-   "note": "อักษรจีน"
+   "note": "อักษรจีน (汉字很难写 = ตัวอักษรจีนเขียนยากมาก)"
   },
   {
    "lang": "zh",
@@ -2638,9 +2638,9 @@
    "kind": "word",
    "text": "教学",
    "pron": "jiàoxué",
-   "meaning": "Teach / teaching",
+   "meaning": "Teach / teaching (教学楼在哪儿？ = where's the teaching building?)",
    "topic": "School",
-   "note": "การสอน"
+   "note": "การสอน (教学楼在哪儿？ = อาคารเรียนอยู่ที่ไหน)"
   },
   {
    "lang": "zh",
@@ -2656,90 +2656,90 @@
    "kind": "word",
    "text": "同屋",
    "pron": "tóngwū",
-   "meaning": "Roommate",
+   "meaning": "Roommate (我的同屋是韩国人 = my roommate is Korean)",
    "topic": "School",
-   "note": "รูมเมท"
+   "note": "รูมเมท (我的同屋是韩国人 = รูมเมทของฉันเป็นคนเกาหลี)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "对不起",
    "pron": "duìbuqǐ",
-   "meaning": "Sorry",
+   "meaning": "Sorry (对不起，我来晚了 = sorry, I'm late)",
    "topic": "Greetings",
-   "note": "ขอโทษ"
+   "note": "ขอโทษ (对不起，我来晚了 = ขอโทษที่มาสาย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "没关系",
    "pron": "méi guānxi",
-   "meaning": "It doesn't matter / that's OK",
+   "meaning": "It doesn't matter / that's OK (没关系，不用担心 = it's fine, don't worry)",
    "topic": "Greetings",
-   "note": "ไม่เป็นไร"
+   "note": "ไม่เป็นไร (没关系，不用担心 = ไม่เป็นไร ไม่ต้องห่วง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "谢谢",
    "pron": "xièxie",
-   "meaning": "Thank you",
+   "meaning": "Thank you (谢谢你的帮助 = thank you for your help)",
    "topic": "Greetings",
-   "note": "ขอบคุณ"
+   "note": "ขอบคุณ (谢谢你的帮助 = ขอบคุณที่ช่วยเหลือ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "不客气",
    "pron": "bú kèqi",
-   "meaning": "You're welcome",
+   "meaning": "You're welcome (不客气！ = you're welcome!)",
    "topic": "Greetings",
-   "note": "ไม่ต้องเกรงใจ, ยินดี"
+   "note": "ไม่ต้องเกรงใจ, ยินดี (不客气！ = ไม่เป็นไร / ยินดีครับ/ค่ะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "再见",
    "pron": "zàijiàn",
-   "meaning": "Goodbye",
+   "meaning": "Goodbye (明天再见！ = see you tomorrow!)",
    "topic": "Greetings",
-   "note": "ลาก่อน, แล้วพบกันใหม่"
+   "note": "ลาก่อน, แล้วพบกันใหม่ (明天再见！ = พรุ่งนี้เจอกันใหม่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "请",
    "pron": "qǐng",
-   "meaning": "Please / invite",
+   "meaning": "Please / invite (请坐 = please sit down)",
    "topic": "Greetings",
-   "note": "กรุณา, เชิญ"
+   "note": "กรุณา, เชิญ (请坐 = เชิญนั่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "请问",
    "pron": "qǐngwèn",
-   "meaning": "Excuse me, may I ask…",
+   "meaning": "Excuse me, may I ask… (请问，地铁站在哪儿？ = excuse me, where's the metro station?)",
    "topic": "Greetings",
-   "note": "ขอถามหน่อย"
+   "note": "ขอถามหน่อย (请问，地铁站在哪儿？ = ขอโทษนะ สถานีรถไฟใต้ดินอยู่ที่ไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "没问题",
    "pron": "méi wèntí",
-   "meaning": "No problem",
+   "meaning": "No problem (没问题，我帮你 = no problem, I'll help you)",
    "topic": "Greetings",
-   "note": "ไม่มีปัญหา"
+   "note": "ไม่มีปัญหา (没问题，我帮你 = ไม่มีปัญหา ฉันช่วยเอง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "姓",
    "pron": "xìng",
-   "meaning": "Be surnamed / surname",
+   "meaning": "Be surnamed / surname (我姓王 = my surname is Wang)",
    "topic": "Greetings",
-   "note": "นามสกุล, แซ่"
+   "note": "นามสกุล, แซ่ (我姓王 = ฉันแซ่หวัง)"
   },
   {
    "lang": "zh",
@@ -2755,36 +2755,36 @@
    "kind": "word",
    "text": "叫",
    "pron": "jiào",
-   "meaning": "Be called / call",
+   "meaning": "Be called / call (我叫大卫 = my name is David)",
    "topic": "Greetings",
-   "note": "ชื่อว่า, เรียก"
+   "note": "ชื่อว่า, เรียก (我叫大卫 = ฉันชื่อเดวิด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "名字",
    "pron": "míngzi",
-   "meaning": "Name",
+   "meaning": "Name (你叫什么名字？ = what's your name?)",
    "topic": "Greetings",
-   "note": "ชื่อ"
+   "note": "ชื่อ (你叫什么名字？ = คุณชื่ออะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "先生",
    "pron": "xiānsheng",
-   "meaning": "Mr. / sir",
+   "meaning": "Mr. / sir (王先生，你好 = hello, Mr Wang)",
    "topic": "Greetings",
-   "note": "คุณ (ผู้ชาย), นาย"
+   "note": "คุณ (ผู้ชาย), นาย (王先生，你好 = สวัสดีครับคุณหวัง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "小姐",
    "pron": "xiǎojiě",
-   "meaning": "Ms. / Miss",
+   "meaning": "Ms. / Miss (李小姐是我的同事 = Ms Li is my colleague)",
    "topic": "Greetings",
-   "note": "คุณ (ผู้หญิง), นางสาว"
+   "note": "คุณ (ผู้หญิง), นางสาว (李小姐是我的同事 = คุณหลี่เป็นเพื่อนร่วมงานของฉัน)"
   },
   {
    "lang": "zh",
@@ -2827,36 +2827,36 @@
    "kind": "word",
    "text": "客气",
    "pron": "kèqi",
-   "meaning": "Polite",
+   "meaning": "Polite (别客气 = don't mention it / make yourself at home)",
    "topic": "Greetings",
-   "note": "เกรงใจ, สุภาพ"
+   "note": "เกรงใจ, สุภาพ (别客气 = ไม่ต้องเกรงใจ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "医生",
    "pron": "yīshēng",
-   "meaning": "Doctor",
+   "meaning": "Doctor (我要看医生 = I need to see a doctor)",
    "topic": "People",
-   "note": "แพทย์, หมอ"
+   "note": "แพทย์, หมอ (我要看医生 = ฉันต้องไปหาหมอ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "我",
    "pron": "wǒ",
-   "meaning": "I / me",
+   "meaning": "I / me (我是学生 = I'm a student)",
    "topic": "People",
-   "note": "ฉัน, ผม"
+   "note": "ฉัน, ผม (我是学生 = ฉันเป็นนักเรียน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "你",
    "pron": "nǐ",
-   "meaning": "You",
+   "meaning": "You (你好吗？ = how are you?)",
    "topic": "People",
-   "note": "คุณ, เธอ"
+   "note": "คุณ, เธอ (你好吗？ = คุณสบายดีไหม)"
   },
   {
    "lang": "zh",
@@ -2872,18 +2872,18 @@
    "kind": "word",
    "text": "他",
    "pron": "tā",
-   "meaning": "He / him",
+   "meaning": "He / him (他是我哥哥 = he's my older brother)",
    "topic": "People",
-   "note": "เขา (ผู้ชาย)"
+   "note": "เขา (ผู้ชาย) (他是我哥哥 = เขาเป็นพี่ชายของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "她",
    "pron": "tā",
-   "meaning": "She / her",
+   "meaning": "She / her (她是我的老师 = she's my teacher)",
    "topic": "People",
-   "note": "เธอ, เขา (ผู้หญิง)"
+   "note": "เธอ, เขา (ผู้หญิง) (她是我的老师 = เธอเป็นครูของฉัน)"
   },
   {
    "lang": "zh",
@@ -2899,9 +2899,9 @@
    "kind": "word",
    "text": "我们",
    "pron": "wǒmen",
-   "meaning": "We / us",
+   "meaning": "We / us (我们一起去吧 = let's go together)",
    "topic": "People",
-   "note": "พวกเรา"
+   "note": "พวกเรา (我们一起去吧 = เราไปด้วยกันเถอะ)"
   },
   {
    "lang": "zh",
@@ -2917,126 +2917,126 @@
    "kind": "word",
    "text": "人",
    "pron": "rén",
-   "meaning": "Person / people",
+   "meaning": "Person / people (你们家有几个人？ = how many people are in your family?)",
    "topic": "People",
-   "note": "คน"
+   "note": "คน (你们家有几个人？ = บ้านคุณมีกี่คน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "男",
    "pron": "nán",
-   "meaning": "Male",
+   "meaning": "Male (男厕所在左边 = the men's toilet is on the left)",
    "topic": "People",
-   "note": "ผู้ชาย, เพศชาย"
+   "note": "ผู้ชาย, เพศชาย (男厕所在左边 = ห้องน้ำชายอยู่ทางซ้าย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "女",
    "pron": "nǚ",
-   "meaning": "Female",
+   "meaning": "Female (她是女学生 = she's a female student)",
    "topic": "People",
-   "note": "ผู้หญิง, เพศหญิง"
+   "note": "ผู้หญิง, เพศหญิง (她是女学生 = เธอเป็นนักเรียนหญิง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "工人",
    "pron": "gōngrén",
-   "meaning": "Worker",
+   "meaning": "Worker (他爸爸是工人 = his dad is a worker)",
    "topic": "People",
-   "note": "คนงาน"
+   "note": "คนงาน (他爸爸是工人 = พ่อของเขาเป็นคนงาน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "大家",
    "pron": "dàjiā",
-   "meaning": "Everyone",
+   "meaning": "Everyone (大家好！ = hello, everyone!)",
    "topic": "People",
-   "note": "ทุกคน"
+   "note": "ทุกคน (大家好！ = สวัสดีทุกคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "大学生",
    "pron": "dàxuéshēng",
-   "meaning": "University student",
+   "meaning": "University student (我是大学生 = I'm a university student)",
    "topic": "People",
-   "note": "นักศึกษามหาวิทยาลัย"
+   "note": "นักศึกษามหาวิทยาลัย (我是大学生 = ฉันเป็นนักศึกษามหาวิทยาลัย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "职员",
    "pron": "zhíyuán",
-   "meaning": "Office worker / staff",
+   "meaning": "Office worker / staff (她是银行职员 = she works at a bank)",
    "topic": "People",
-   "note": "พนักงาน"
+   "note": "พนักงาน (她是银行职员 = เธอเป็นพนักงานธนาคาร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "农民",
    "pron": "nóngmín",
-   "meaning": "Farmer",
+   "meaning": "Farmer (他爷爷是农民 = his grandpa is a farmer)",
    "topic": "People",
-   "note": "ชาวนา, เกษตรกร"
+   "note": "ชาวนา, เกษตรกร (他爷爷是农民 = ปู่ของเขาเป็นชาวนา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "护士",
    "pron": "hùshi",
-   "meaning": "Nurse",
+   "meaning": "Nurse (护士很忙 = the nurses are very busy)",
    "topic": "People",
-   "note": "พยาบาล"
+   "note": "พยาบาล (护士很忙 = พยาบาลยุ่งมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "警察",
    "pron": "jǐngchá",
-   "meaning": "Police officer",
+   "meaning": "Police officer (有问题可以问警察 = you can ask the police if there's a problem)",
    "topic": "People",
-   "note": "ตำรวจ"
+   "note": "ตำรวจ (有问题可以问警察 = มีปัญหาถามตำรวจได้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "什么",
    "pron": "shénme",
-   "meaning": "What",
+   "meaning": "What (你想吃什么？ = what do you want to eat?)",
    "topic": "Question words",
-   "note": "อะไร"
+   "note": "อะไร (你想吃什么？ = คุณอยากกินอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "谁",
    "pron": "shéi",
-   "meaning": "Who / whom",
+   "meaning": "Who / whom (他是谁？ = who is he?)",
    "topic": "Question words",
-   "note": "ใคร"
+   "note": "ใคร (他是谁？ = เขาเป็นใคร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "哪",
    "pron": "nǎ",
-   "meaning": "Which",
+   "meaning": "Which (你是哪国人？ = which country are you from?)",
    "topic": "Question words",
-   "note": "ไหน, อันไหน"
+   "note": "ไหน, อันไหน (你是哪国人？ = คุณเป็นคนประเทศไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "哪儿",
    "pron": "nǎr",
-   "meaning": "Where",
+   "meaning": "Where (你去哪儿？ = where are you going?)",
    "topic": "Question words",
-   "note": "ที่ไหน"
+   "note": "ที่ไหน (你去哪儿？ = คุณจะไปไหน)"
   },
   {
    "lang": "zh",
@@ -3052,36 +3052,36 @@
    "kind": "word",
    "text": "几点",
    "pron": "jǐ diǎn",
-   "meaning": "What time",
+   "meaning": "What time (现在几点？ = what time is it?)",
    "topic": "Question words",
-   "note": "กี่โมง"
+   "note": "กี่โมง (现在几点？ = ตอนนี้กี่โมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "多少",
    "pron": "duōshao",
-   "meaning": "How many / how much",
+   "meaning": "How many / how much (这个多少钱？ = how much is this?)",
    "topic": "Question words",
-   "note": "เท่าไร, กี่"
+   "note": "เท่าไร, กี่ (这个多少钱？ = อันนี้เท่าไหร่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "怎么",
    "pron": "zěnme",
-   "meaning": "How",
+   "meaning": "How (去机场怎么走？ = how do I get to the airport?)",
    "topic": "Question words",
-   "note": "อย่างไร, ยังไง"
+   "note": "อย่างไร, ยังไง (去机场怎么走？ = ไปสนามบินไปทางไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "怎么样",
    "pron": "zěnmeyàng",
-   "meaning": "How is it? / how about…?",
+   "meaning": "How is it? / how about…? (这个菜怎么样？ = how's this dish?)",
    "topic": "Question words",
-   "note": "เป็นอย่างไร"
+   "note": "เป็นอย่างไร (这个菜怎么样？ = อาหารจานนี้เป็นยังไงบ้าง)"
   },
   {
    "lang": "zh",
@@ -3106,18 +3106,18 @@
    "kind": "word",
    "text": "哪里",
    "pron": "nǎlǐ",
-   "meaning": "Where",
+   "meaning": "Where (你住在哪里？ = where do you live?)",
    "topic": "Question words",
-   "note": "ที่ไหน"
+   "note": "ที่ไหน (你住在哪里？ = คุณอยู่ที่ไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "一起",
    "pron": "yìqǐ",
-   "meaning": "Together",
+   "meaning": "Together (我们一起吃饭吧 = let's eat together)",
    "topic": "Little words",
-   "note": "ด้วยกัน"
+   "note": "ด้วยกัน (我们一起吃饭吧 = เราไปกินข้าวด้วยกันเถอะ)"
   },
   {
    "lang": "zh",
@@ -3133,9 +3133,9 @@
    "kind": "word",
    "text": "了",
    "pron": "le",
-   "meaning": "Particle: done / something changed",
+   "meaning": "Particle: done / something changed (我吃饭了 = I've eaten)",
    "topic": "Little words",
-   "note": "แสดงว่าเกิดขึ้นแล้ว"
+   "note": "แสดงว่าเกิดขึ้นแล้ว (我吃饭了 = ฉันกินข้าวแล้ว)"
   },
   {
    "lang": "zh",
@@ -3151,9 +3151,9 @@
    "kind": "word",
    "text": "不",
    "pron": "bù",
-   "meaning": "Not / no",
+   "meaning": "Not / no (我不喝酒 = I don't drink alcohol)",
    "topic": "Little words",
-   "note": "ไม่"
+   "note": "ไม่ (我不喝酒 = ฉันไม่ดื่มเหล้า)"
   },
   {
    "lang": "zh",
@@ -3169,9 +3169,9 @@
    "kind": "word",
    "text": "没有",
    "pron": "méiyǒu",
-   "meaning": "Not have / didn't",
+   "meaning": "Not have / didn't (我没有钱 = I don't have money)",
    "topic": "Little words",
-   "note": "ไม่มี, ไม่ได้"
+   "note": "ไม่มี, ไม่ได้ (我没有钱 = ฉันไม่มีเงิน)"
   },
   {
    "lang": "zh",
@@ -3187,72 +3187,72 @@
    "kind": "word",
    "text": "有",
    "pron": "yǒu",
-   "meaning": "Have / there is",
+   "meaning": "Have / there is (我有一个问题 = I have a question)",
    "topic": "Little words",
-   "note": "มี"
+   "note": "มี (我有一个问题 = ฉันมีคำถามข้อหนึ่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "在",
    "pron": "zài",
-   "meaning": "Be at / in / on",
+   "meaning": "Be at / in / on (我在宿舍 = I'm in the dorm)",
    "topic": "Little words",
-   "note": "อยู่ที่"
+   "note": "อยู่ที่ (我在宿舍 = ฉันอยู่ที่หอพัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "这",
    "pron": "zhè",
-   "meaning": "This",
+   "meaning": "This (这是我的书 = this is my book)",
    "topic": "Little words",
-   "note": "นี่, นี้"
+   "note": "นี่, นี้ (这是我的书 = นี่คือหนังสือของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "那",
    "pron": "nà",
-   "meaning": "That",
+   "meaning": "That (那是什么？ = what's that?)",
    "topic": "Little words",
-   "note": "นั่น, นั้น"
+   "note": "นั่น, นั้น (那是什么？ = นั่นคืออะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "这些",
    "pron": "zhèxiē",
-   "meaning": "These",
+   "meaning": "These (这些是我的 = these are mine)",
    "topic": "Little words",
-   "note": "เหล่านี้"
+   "note": "เหล่านี้ (这些是我的 = พวกนี้เป็นของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "也",
    "pron": "yě",
-   "meaning": "Also / too",
+   "meaning": "Also / too (我也是学生 = I'm a student too)",
    "topic": "Little words",
-   "note": "ก็, ด้วย"
+   "note": "ก็, ด้วย (我也是学生 = ฉันก็เป็นนักเรียนเหมือนกัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "都",
    "pron": "dōu",
-   "meaning": "All / both",
+   "meaning": "All / both (我们都是泰国人 = we're all Thai)",
    "topic": "Little words",
-   "note": "ทั้งหมด, ล้วน"
+   "note": "ทั้งหมด, ล้วน (我们都是泰国人 = พวกเราเป็นคนไทยทุกคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "很",
    "pron": "hěn",
-   "meaning": "Very",
+   "meaning": "Very (今天很热 = it's very hot today)",
    "topic": "Little words",
-   "note": "มาก"
+   "note": "มาก (今天很热 = วันนี้ร้อนมาก)"
   },
   {
    "lang": "zh",
@@ -3268,90 +3268,90 @@
    "kind": "word",
    "text": "和",
    "pron": "hé",
-   "meaning": "And / with",
+   "meaning": "And / with (我和我朋友 = my friend and I)",
    "topic": "Little words",
-   "note": "และ, กับ"
+   "note": "และ, กับ (我和我朋友 = ฉันกับเพื่อน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "跟",
    "pron": "gēn",
-   "meaning": "With / follow",
+   "meaning": "With / follow (我跟你一起去 = I'll go with you)",
    "topic": "Little words",
-   "note": "กับ, ตาม"
+   "note": "กับ, ตาม (我跟你一起去 = ฉันจะไปกับคุณ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "再",
    "pron": "zài",
-   "meaning": "Again",
+   "meaning": "Again (请再说一遍 = please say it again)",
    "topic": "Little words",
-   "note": "อีก, อีกครั้ง"
+   "note": "อีก, อีกครั้ง (请再说一遍 = ช่วยพูดอีกครั้ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "先",
    "pron": "xiān",
-   "meaning": "First / before",
+   "meaning": "First / before (你先走吧 = you go first)",
    "topic": "Little words",
-   "note": "ก่อน"
+   "note": "ก่อน (你先走吧 = คุณไปก่อนเลย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "常常",
    "pron": "chángcháng",
-   "meaning": "Often",
+   "meaning": "Often (我常常去超市 = I often go to the supermarket)",
    "topic": "Little words",
-   "note": "บ่อยๆ"
+   "note": "บ่อยๆ (我常常去超市 = ฉันไปซูเปอร์มาร์เก็ตบ่อย ๆ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "一点儿",
    "pron": "yìdiǎnr",
-   "meaning": "A little",
+   "meaning": "A little (我会说一点儿汉语 = I can speak a little Chinese)",
    "topic": "Little words",
-   "note": "นิดหน่อย"
+   "note": "นิดหน่อย (我会说一点儿汉语 = ฉันพูดภาษาจีนได้นิดหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "多",
    "pron": "duō",
-   "meaning": "Many / much",
+   "meaning": "Many / much (人很多 = there are lots of people)",
    "topic": "Little words",
-   "note": "มาก"
+   "note": "มาก (人很多 = คนเยอะมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "少",
    "pron": "shǎo",
-   "meaning": "Few / little",
+   "meaning": "Few / little (少放辣椒 = less chilli, please)",
    "topic": "Little words",
-   "note": "น้อย"
+   "note": "น้อย (少放辣椒 = ใส่พริกน้อยหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "不少",
    "pron": "bù shǎo",
-   "meaning": "Quite a lot",
+   "meaning": "Quite a lot (他有不少朋友 = he has quite a lot of friends)",
    "topic": "Little words",
-   "note": "ไม่น้อย, มากมาย"
+   "note": "ไม่น้อย, มากมาย (他有不少朋友 = เขามีเพื่อนไม่น้อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "对",
    "pron": "duì",
-   "meaning": "Right / correct",
+   "meaning": "Right / correct (你说得对 = you're right)",
    "topic": "Little words",
-   "note": "ถูก, ใช่"
+   "note": "ถูก, ใช่ (你说得对 = คุณพูดถูก)"
   },
   {
    "lang": "zh",
@@ -3367,63 +3367,63 @@
    "kind": "word",
    "text": "能",
    "pron": "néng",
-   "meaning": "Can / be able to",
+   "meaning": "Can / be able to (我能进来吗？ = may I come in?)",
    "topic": "Little words",
-   "note": "สามารถ, ทำได้"
+   "note": "สามารถ, ทำได้ (我能进来吗？ = ฉันเข้ามาได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "可以",
    "pron": "kěyǐ",
-   "meaning": "Can / may",
+   "meaning": "Can / may (可以用微信吗？ = can I pay with WeChat?)",
    "topic": "Little words",
-   "note": "ได้, สามารถ"
+   "note": "ได้, สามารถ (可以用微信吗？ = จ่ายด้วยวีแชทได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "想",
    "pron": "xiǎng",
-   "meaning": "Think / want to",
+   "meaning": "Think / want to (我想回家 = I want to go home)",
    "topic": "Little words",
-   "note": "คิด, อยากจะ"
+   "note": "คิด, อยากจะ (我想回家 = ฉันอยากกลับบ้าน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "一定",
    "pron": "yídìng",
-   "meaning": "Definitely / must",
+   "meaning": "Definitely / must (我一定去 = I'll definitely go)",
    "topic": "Little words",
-   "note": "ต้อง, แน่นอน"
+   "note": "ต้อง, แน่นอน (我一定去 = ฉันไปแน่นอน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "不是",
    "pron": "bú shì",
-   "meaning": "Is not / fault",
+   "meaning": "Is not / fault (他不是老师 = he isn't a teacher)",
    "topic": "Little words",
-   "note": "ไม่ใช่, ความผิด"
+   "note": "ไม่ใช่, ความผิด (他不是老师 = เขาไม่ใช่ครู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "不会",
    "pron": "bú huì",
-   "meaning": "Can't / won't",
+   "meaning": "Can't / won't (我不会开车 = I can't drive)",
    "topic": "Little words",
-   "note": "ไม่เป็น, ไม่น่าจะ"
+   "note": "ไม่เป็น, ไม่น่าจะ (我不会开车 = ฉันขับรถไม่เป็น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "些",
    "pron": "xiē",
-   "meaning": "Some / a few",
+   "meaning": "Some / a few (买一些水果 = buy some fruit)",
    "topic": "Little words",
-   "note": "บ้าง, จำนวนหนึ่ง"
+   "note": "บ้าง, จำนวนหนึ่ง (买一些水果 = ซื้อผลไม้สักหน่อย)"
   },
   {
    "lang": "zh",
@@ -3448,18 +3448,18 @@
    "kind": "word",
    "text": "还",
    "pron": "hái",
-   "meaning": "Also / still",
+   "meaning": "Also / still (我还没吃饭 = I still haven't eaten)",
    "topic": "Little words",
-   "note": "ยัง, อีกด้วย"
+   "note": "ยัง, อีกด้วย (我还没吃饭 = ฉันยังไม่ได้กินข้าว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "然后",
    "pron": "ránhòu",
-   "meaning": "Then / after that",
+   "meaning": "Then / after that (先吃饭，然后去看电影 = eat first, then go to the cinema)",
    "topic": "Little words",
-   "note": "จากนั้น"
+   "note": "จากนั้น (先吃饭，然后去看电影 = กินข้าวก่อน แล้วค่อยไปดูหนัง)"
   },
   {
    "lang": "zh",
@@ -3475,9 +3475,9 @@
    "kind": "word",
    "text": "到",
    "pron": "dào",
-   "meaning": "To / until / arrive",
+   "meaning": "To / until / arrive (我到了 = I've arrived)",
    "topic": "Little words",
-   "note": "ถึง, จนถึง"
+   "note": "ถึง, จนถึง (我到了 = ฉันถึงแล้ว)"
   },
   {
    "lang": "zh",
@@ -3502,18 +3502,18 @@
    "kind": "word",
    "text": "行",
    "pron": "xíng",
-   "meaning": "OK / all right / will do",
+   "meaning": "OK / all right / will do (行，没问题 = OK, no problem)",
    "topic": "Little words",
-   "note": "ได้, โอเค"
+   "note": "ได้, โอเค (行，没问题 = ได้ ไม่มีปัญหา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "真的",
    "pron": "zhēn de",
-   "meaning": "Really / true",
+   "meaning": "Really / true (真的吗？ = really?)",
    "topic": "Little words",
-   "note": "จริง ๆ, จริงเหรอ"
+   "note": "จริง ๆ, จริงเหรอ (真的吗？ = จริงเหรอ)"
   },
   {
    "lang": "zh",
@@ -3565,90 +3565,90 @@
    "kind": "word",
    "text": "休息",
    "pron": "xiūxi",
-   "meaning": "Rest",
+   "meaning": "Rest (我想休息一下 = I want to rest for a bit)",
    "topic": "Actions",
-   "note": "พักผ่อน"
+   "note": "พักผ่อน (我想休息一下 = ฉันอยากพักสักหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "买",
    "pron": "mǎi",
-   "meaning": "Buy",
+   "meaning": "Buy (我去买水 = I'm going to buy water)",
    "topic": "Actions",
-   "note": "ซื้อ"
+   "note": "ซื้อ (我去买水 = ฉันไปซื้อน้ำ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "卖",
    "pron": "mài",
-   "meaning": "Sell",
+   "meaning": "Sell (这里卖咖啡吗？ = do you sell coffee here?)",
    "topic": "Actions",
-   "note": "ขาย"
+   "note": "ขาย (这里卖咖啡吗？ = ที่นี่ขายกาแฟไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "工作",
    "pron": "gōngzuò",
-   "meaning": "Job / to work",
+   "meaning": "Job / to work (我爸爸在银行工作 = my dad works at a bank)",
    "topic": "Actions",
-   "note": "งาน, ทำงาน"
+   "note": "งาน, ทำงาน (我爸爸在银行工作 = พ่อของฉันทำงานที่ธนาคาร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "去",
    "pron": "qù",
-   "meaning": "Go",
+   "meaning": "Go (我去学校 = I'm going to school)",
    "topic": "Actions",
-   "note": "ไป"
+   "note": "ไป (我去学校 = ฉันไปโรงเรียน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "来",
    "pron": "lái",
-   "meaning": "Come",
+   "meaning": "Come (你什么时候来？ = when are you coming?)",
    "topic": "Actions",
-   "note": "มา"
+   "note": "มา (你什么时候来？ = คุณจะมาเมื่อไหร่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "回来",
    "pron": "huílai",
-   "meaning": "Come back",
+   "meaning": "Come back (我晚上回来 = I'll be back in the evening)",
    "topic": "Actions",
-   "note": "กลับมา"
+   "note": "กลับมา (我晚上回来 = ฉันจะกลับมาตอนเย็น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "看",
    "pron": "kàn",
-   "meaning": "Look / watch / read",
+   "meaning": "Look / watch / read (我在看电视 = I'm watching TV)",
    "topic": "Actions",
-   "note": "มอง, ดู"
+   "note": "มอง, ดู (我在看电视 = ฉันกำลังดูทีวี)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "看见",
    "pron": "kànjiàn",
-   "meaning": "See",
+   "meaning": "See (我看见他了 = I saw him)",
    "topic": "Actions",
-   "note": "เห็น"
+   "note": "เห็น (我看见他了 = ฉันเห็นเขาแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "见",
    "pron": "jiàn",
-   "meaning": "See / meet",
+   "meaning": "See / meet (明天见 = see you tomorrow)",
    "topic": "Actions",
-   "note": "เห็น, พบ"
+   "note": "เห็น, พบ (明天见 = พรุ่งนี้เจอกัน)"
   },
   {
    "lang": "zh",
@@ -3673,54 +3673,54 @@
    "kind": "word",
    "text": "写",
    "pron": "xiě",
-   "meaning": "Write",
+   "meaning": "Write (这个字怎么写？ = how do you write this character?)",
    "topic": "Actions",
-   "note": "เขียน"
+   "note": "เขียน (这个字怎么写？ = ตัวนี้เขียนยังไง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "说",
    "pron": "shuō",
-   "meaning": "Speak / say",
+   "meaning": "Speak / say (请说慢一点儿 = please speak more slowly)",
    "topic": "Actions",
-   "note": "พูด"
+   "note": "พูด (请说慢一点儿 = ช่วยพูดช้าลงหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "问",
    "pron": "wèn",
-   "meaning": "Ask",
+   "meaning": "Ask (我可以问一个问题吗？ = may I ask a question?)",
    "topic": "Actions",
-   "note": "ถาม"
+   "note": "ถาม (我可以问一个问题吗？ = ขอถามคำถามหนึ่งข้อได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "吃",
    "pron": "chī",
-   "meaning": "Eat",
+   "meaning": "Eat (你吃饭了吗？ = have you eaten?)",
    "topic": "Actions",
-   "note": "กิน"
+   "note": "กิน (你吃饭了吗？ = คุณกินข้าวหรือยัง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "喝",
    "pron": "hē",
-   "meaning": "Drink",
+   "meaning": "Drink (你想喝什么？ = what would you like to drink?)",
    "topic": "Actions",
-   "note": "ดื่ม"
+   "note": "ดื่ม (你想喝什么？ = คุณอยากดื่มอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "做",
    "pron": "zuò",
-   "meaning": "Do / make",
+   "meaning": "Do / make (你在做什么？ = what are you doing?)",
    "topic": "Actions",
-   "note": "ทำ"
+   "note": "ทำ (你在做什么？ = คุณกำลังทำอะไรอยู่)"
   },
   {
    "lang": "zh",
@@ -3736,27 +3736,27 @@
    "kind": "word",
    "text": "喜欢",
    "pron": "xǐhuan",
-   "meaning": "Like",
+   "meaning": "Like (我喜欢中国菜 = I like Chinese food)",
    "topic": "Actions",
-   "note": "ชอบ"
+   "note": "ชอบ (我喜欢中国菜 = ฉันชอบอาหารจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "学",
    "pron": "xué",
-   "meaning": "Learn",
+   "meaning": "Learn (我在学汉语 = I'm learning Chinese)",
    "topic": "Actions",
-   "note": "เรียน"
+   "note": "เรียน (我在学汉语 = ฉันกำลังเรียนภาษาจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "开",
    "pron": "kāi",
-   "meaning": "Open / drive / turn on",
+   "meaning": "Open / drive / turn on (请开门 = please open the door)",
    "topic": "Actions",
-   "note": "เปิด, ขับ"
+   "note": "เปิด, ขับ (请开门 = กรุณาเปิดประตู)"
   },
   {
    "lang": "zh",
@@ -3772,9 +3772,9 @@
    "kind": "word",
    "text": "打开",
    "pron": "dǎkāi",
-   "meaning": "Open / turn on",
+   "meaning": "Open / turn on (打开窗户 = open the window)",
    "topic": "Actions",
-   "note": "เปิด"
+   "note": "เปิด (打开窗户 = เปิดหน้าต่าง)"
   },
   {
    "lang": "zh",
@@ -3790,9 +3790,9 @@
    "kind": "word",
    "text": "起",
    "pron": "qǐ",
-   "meaning": "Rise / get up",
+   "meaning": "Rise / get up (我六点就起来了 = I got up at six)",
    "topic": "Actions",
-   "note": "ลุกขึ้น"
+   "note": "ลุกขึ้น (我六点就起来了 = ฉันตื่นตั้งแต่หกโมง)"
   },
   {
    "lang": "zh",
@@ -3808,54 +3808,54 @@
    "kind": "word",
    "text": "生",
    "pron": "shēng",
-   "meaning": "Give birth / be born",
+   "meaning": "Give birth / be born (我是在泰国出生的 = I was born in Thailand)",
    "topic": "Actions",
-   "note": "เกิด, คลอด"
+   "note": "เกิด, คลอด (我是在泰国出生的 = ฉันเกิดที่ประเทศไทย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "用",
    "pron": "yòng",
-   "meaning": "Use / need",
+   "meaning": "Use / need (我可以用一下吗？ = may I use it for a moment?)",
    "topic": "Actions",
-   "note": "ใช้"
+   "note": "ใช้ (我可以用一下吗？ = ขอใช้หน่อยได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "不用",
    "pron": "búyòng",
-   "meaning": "No need to",
+   "meaning": "No need to (不用谢 = no need to thank me)",
    "topic": "Actions",
-   "note": "ไม่ต้อง"
+   "note": "ไม่ต้อง (不用谢 = ไม่ต้องขอบคุณ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "给",
    "pron": "gěi",
-   "meaning": "Give / for, to",
+   "meaning": "Give / for, to (请给我一杯水 = please give me a glass of water)",
    "topic": "Actions",
-   "note": "ให้"
+   "note": "ให้ (请给我一杯水 = ขอน้ำหนึ่งแก้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "住",
    "pron": "zhù",
-   "meaning": "Live / stay",
+   "meaning": "Live / stay (我住在宿舍 = I live in the dorm)",
    "topic": "Actions",
-   "note": "อาศัย, พัก"
+   "note": "อาศัย, พัก (我住在宿舍 = ฉันพักอยู่ที่หอพัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "回",
    "pron": "huí",
-   "meaning": "Return / go back",
+   "meaning": "Return / go back (我想回家 = I want to go home)",
    "topic": "Actions",
-   "note": "กลับ"
+   "note": "กลับ (我想回家 = ฉันอยากกลับบ้าน)"
   },
   {
    "lang": "zh",
@@ -3871,9 +3871,9 @@
    "kind": "word",
    "text": "睡觉",
    "pron": "shuì jiào",
-   "meaning": "Sleep",
+   "meaning": "Sleep (我十一点睡觉 = I go to bed at eleven)",
    "topic": "Actions",
-   "note": "นอนหลับ"
+   "note": "นอนหลับ (我十一点睡觉 = ฉันนอนห้าทุ่ม)"
   },
   {
    "lang": "zh",
@@ -3889,9 +3889,9 @@
    "kind": "word",
    "text": "打电话",
    "pron": "dǎ diànhuà",
-   "meaning": "Make a phone call",
+   "meaning": "Make a phone call (我给妈妈打电话 = I call my mum)",
    "topic": "Actions",
-   "note": "โทรศัพท์"
+   "note": "โทรศัพท์ (我给妈妈打电话 = ฉันโทรหาแม่)"
   },
   {
    "lang": "zh",
@@ -3907,45 +3907,45 @@
    "kind": "word",
    "text": "进",
    "pron": "jìn",
-   "meaning": "Enter / come in",
+   "meaning": "Enter / come in (请进！ = come in, please!)",
    "topic": "Actions",
-   "note": "เข้า"
+   "note": "เข้า (请进！ = เชิญเข้ามา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "出",
    "pron": "chū",
-   "meaning": "Go out / come out",
+   "meaning": "Go out / come out (我出去一下 = I'm popping out for a moment)",
    "topic": "Actions",
-   "note": "ออก"
+   "note": "ออก (我出去一下 = ฉันออกไปข้างนอกแป๊บหนึ่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "飞",
    "pron": "fēi",
-   "meaning": "Fly",
+   "meaning": "Fly (飞机飞得很高 = the plane flies very high)",
    "topic": "Actions",
-   "note": "บิน"
+   "note": "บิน (飞机飞得很高 = เครื่องบินบินสูงมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "听",
    "pron": "tīng",
-   "meaning": "Listen / hear",
+   "meaning": "Listen / hear (我喜欢听音乐 = I like listening to music)",
    "topic": "Actions",
-   "note": "ฟัง"
+   "note": "ฟัง (我喜欢听音乐 = ฉันชอบฟังเพลง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "听说",
    "pron": "tīngshuō",
-   "meaning": "Hear that / be told",
+   "meaning": "Hear that / be told (听说明天下雨 = I heard it'll rain tomorrow)",
    "topic": "Actions",
-   "note": "ได้ยินมาว่า"
+   "note": "ได้ยินมาว่า (听说明天下雨 = ได้ยินว่าพรุ่งนี้ฝนจะตก)"
   },
   {
    "lang": "zh",
@@ -3970,90 +3970,90 @@
    "kind": "word",
    "text": "爱",
    "pron": "ài",
-   "meaning": "Love",
+   "meaning": "Love (我爱你 = I love you)",
    "topic": "Actions",
-   "note": "รัก"
+   "note": "รัก (我爱你 = ฉันรักคุณ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "觉得",
    "pron": "juéde",
-   "meaning": "Feel / think",
+   "meaning": "Feel / think (我觉得很好 = I think it's good)",
    "topic": "Actions",
-   "note": "รู้สึก, คิดว่า"
+   "note": "รู้สึก, คิดว่า (我觉得很好 = ฉันคิดว่าดีมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "准备",
    "pron": "zhǔnbèi",
-   "meaning": "Prepare / plan to",
+   "meaning": "Prepare / plan to (我在准备考试 = I'm preparing for the exam)",
    "topic": "Actions",
-   "note": "เตรียม, เตรียมจะ"
+   "note": "เตรียม, เตรียมจะ (我在准备考试 = ฉันกำลังเตรียมสอบ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "安排",
    "pron": "ānpái",
-   "meaning": "Arrangement / plan / arrange",
+   "meaning": "Arrangement / plan / arrange (明天有什么安排？ = what are the plans for tomorrow?)",
    "topic": "Actions",
-   "note": "การจัดการ, กำหนดการ, จัด"
+   "note": "การจัดการ, กำหนดการ, จัด (明天有什么安排？ = พรุ่งนี้มีแผนอะไรบ้าง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "起床",
    "pron": "qǐ chuáng",
-   "meaning": "Get up",
+   "meaning": "Get up (我七点起床 = I get up at seven)",
    "topic": "Actions",
-   "note": "ตื่นนอน"
+   "note": "ตื่นนอน (我七点起床 = ฉันตื่นนอนเจ็ดโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "洗",
    "pron": "xǐ",
-   "meaning": "Wash",
+   "meaning": "Wash (我要洗衣服 = I need to wash clothes)",
    "topic": "Actions",
-   "note": "ล้าง, ซัก"
+   "note": "ล้าง, ซัก (我要洗衣服 = ฉันต้องซักผ้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "洗澡",
    "pron": "xǐ zǎo",
-   "meaning": "Take a shower / bath",
+   "meaning": "Take a shower / bath (我先洗澡 = I'll shower first)",
    "topic": "Actions",
-   "note": "อาบน้ำ"
+   "note": "อาบน้ำ (我先洗澡 = ฉันอาบน้ำก่อน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "开始",
    "pron": "kāishǐ",
-   "meaning": "Begin / start",
+   "meaning": "Begin / start (几点开始上课？ = what time does class start?)",
    "topic": "Actions",
-   "note": "เริ่ม"
+   "note": "เริ่ม (几点开始上课？ = เริ่มเรียนกี่โมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "关",
    "pron": "guān",
-   "meaning": "Close / turn off",
+   "meaning": "Close / turn off (请关灯 = please turn off the light)",
    "topic": "Actions",
-   "note": "ปิด"
+   "note": "ปิด (请关灯 = กรุณาปิดไฟ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "见面",
    "pron": "jiàn miàn",
-   "meaning": "Meet",
+   "meaning": "Meet (我们在哪儿见面？ = where shall we meet?)",
    "topic": "Actions",
-   "note": "พบกัน, เจอกัน"
+   "note": "พบกัน, เจอกัน (我们在哪儿见面？ = เราจะเจอกันที่ไหน)"
   },
   {
    "lang": "zh",
@@ -4069,117 +4069,117 @@
    "kind": "word",
    "text": "上网",
    "pron": "shàng wǎng",
-   "meaning": "Go online",
+   "meaning": "Go online (宿舍可以上网吗？ = is there internet in the dorm?)",
    "topic": "Actions",
-   "note": "เล่นอินเทอร์เน็ต"
+   "note": "เล่นอินเทอร์เน็ต (宿舍可以上网吗？ = หอพักใช้อินเทอร์เน็ตได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下课",
    "pron": "xià kè",
-   "meaning": "Class is over",
+   "meaning": "Class is over (下课以后去吃饭吧 = let's eat after class)",
    "topic": "Actions",
-   "note": "เลิกเรียน"
+   "note": "เลิกเรียน (下课以后去吃饭吧 = เลิกเรียนแล้วไปกินข้าวกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "游泳",
    "pron": "yóuyǒng",
-   "meaning": "Swim",
+   "meaning": "Swim (我会游泳 = I can swim)",
    "topic": "Actions",
-   "note": "ว่ายน้ำ"
+   "note": "ว่ายน้ำ (我会游泳 = ฉันว่ายน้ำเป็น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "跑步",
    "pron": "pǎo bù",
-   "meaning": "Run / jog",
+   "meaning": "Run / jog (我每天早上跑步 = I go running every morning)",
    "topic": "Actions",
-   "note": "วิ่ง"
+   "note": "วิ่ง (我每天早上跑步 = ฉันวิ่งทุกเช้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "打球",
    "pron": "dǎ qiú",
-   "meaning": "Play a ball game",
+   "meaning": "Play a ball game (周末我们去打球 = let's play ball at the weekend)",
    "topic": "Actions",
-   "note": "เล่นบอล"
+   "note": "เล่นบอล (周末我们去打球 = สุดสัปดาห์เราไปเล่นบอลกัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "爬",
    "pron": "pá",
-   "meaning": "Climb",
+   "meaning": "Climb (爬到山上 = climb to the top of the hill)",
    "topic": "Actions",
-   "note": "ปีน"
+   "note": "ปีน (爬到山上 = ปีนขึ้นไปบนภูเขา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "爬山",
    "pron": "pá shān",
-   "meaning": "Climb a mountain",
+   "meaning": "Climb a mountain (周末我们去爬山 = let's go hiking at the weekend)",
    "topic": "Actions",
-   "note": "ปีนเขา"
+   "note": "ปีนเขา (周末我们去爬山 = สุดสัปดาห์เราไปปีนเขากัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "呼吸",
    "pron": "hūxī",
-   "meaning": "Breathe",
+   "meaning": "Breathe (深呼吸 = take a deep breath)",
    "topic": "Actions",
-   "note": "หายใจ"
+   "note": "หายใจ (深呼吸 = หายใจลึก ๆ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "出发",
    "pron": "chūfā",
-   "meaning": "Set off",
+   "meaning": "Set off (我们八点出发 = we set off at eight)",
    "topic": "Actions",
-   "note": "ออกเดินทาง"
+   "note": "ออกเดินทาง (我们八点出发 = เราออกเดินทางแปดโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "上班",
    "pron": "shàng bān",
-   "meaning": "Go to work",
+   "meaning": "Go to work (我爸爸八点上班 = my dad starts work at eight)",
    "topic": "Actions",
-   "note": "ไปทำงาน"
+   "note": "ไปทำงาน (我爸爸八点上班 = พ่อของฉันเข้างานแปดโมง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "聊天儿",
    "pron": "liáo tiānr",
-   "meaning": "Chat",
+   "meaning": "Chat (我们聊聊天儿吧 = let's have a chat)",
    "topic": "Actions",
-   "note": "คุยเล่น"
+   "note": "คุยเล่น (我们聊聊天儿吧 = เรามาคุยกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "怕",
    "pron": "pà",
-   "meaning": "To be afraid of",
+   "meaning": "To be afraid of (我怕冷 = I can't stand the cold)",
    "topic": "Actions",
-   "note": "กลัว"
+   "note": "กลัว (我怕冷 = ฉันขี้หนาว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "懂",
    "pron": "dǒng",
-   "meaning": "To understand",
+   "meaning": "To understand (你懂了吗？ = do you understand?)",
    "topic": "Actions",
-   "note": "เข้าใจ"
+   "note": "เข้าใจ (你懂了吗？ = คุณเข้าใจไหม)"
   },
   {
    "lang": "zh",
@@ -4204,18 +4204,18 @@
    "kind": "word",
    "text": "听到",
    "pron": "tīngdào",
-   "meaning": "To hear",
+   "meaning": "To hear (你听到了吗？ = did you hear that?)",
    "topic": "Actions",
-   "note": "ได้ยิน"
+   "note": "ได้ยิน (你听到了吗？ = คุณได้ยินไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "看到",
    "pron": "kàndào",
-   "meaning": "To see",
+   "meaning": "To see (我看到你的信息了 = I saw your message)",
    "topic": "Actions",
-   "note": "เห็น, มองเห็น"
+   "note": "เห็น, มองเห็น (我看到你的信息了 = ฉันเห็นข้อความของคุณแล้ว)"
   },
   {
    "lang": "zh",
@@ -4231,9 +4231,9 @@
    "kind": "word",
    "text": "结束",
    "pron": "jiéshù",
-   "meaning": "To end / finish",
+   "meaning": "To end / finish (考试结束了 = the exam is over)",
    "topic": "Actions",
-   "note": "จบ, สิ้นสุด"
+   "note": "จบ, สิ้นสุด (考试结束了 = สอบเสร็จแล้ว)"
   },
   {
    "lang": "zh",
@@ -4249,9 +4249,9 @@
    "kind": "word",
    "text": "帮忙",
    "pron": "bāng máng",
-   "meaning": "To help / do a favour",
+   "meaning": "To help / do a favour (谢谢你帮忙 = thanks for helping)",
    "topic": "Actions",
-   "note": "ช่วยเหลือ"
+   "note": "ช่วยเหลือ (谢谢你帮忙 = ขอบคุณที่ช่วย)"
   },
   {
    "lang": "zh",
@@ -4285,45 +4285,45 @@
    "kind": "word",
    "text": "漂亮",
    "pron": "piàoliang",
-   "meaning": "Beautiful / pretty",
+   "meaning": "Beautiful / pretty (这件衣服很漂亮 = these clothes are pretty)",
    "topic": "Describing",
-   "note": "สวย"
+   "note": "สวย (这件衣服很漂亮 = เสื้อตัวนี้สวยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "好",
    "pron": "hǎo",
-   "meaning": "Good",
+   "meaning": "Good (这个很好 = this one is very good)",
    "topic": "Describing",
-   "note": "ดี"
+   "note": "ดี (这个很好 = อันนี้ดีมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "大",
    "pron": "dà",
-   "meaning": "Big",
+   "meaning": "Big (这个房间很大 = this room is big)",
    "topic": "Describing",
-   "note": "ใหญ่"
+   "note": "ใหญ่ (这个房间很大 = ห้องนี้ใหญ่มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "小",
    "pron": "xiǎo",
-   "meaning": "Small",
+   "meaning": "Small (我的宿舍很小 = my dorm room is small)",
    "topic": "Describing",
-   "note": "เล็ก"
+   "note": "เล็ก (我的宿舍很小 = ห้องในหอของฉันเล็กมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "高",
    "pron": "gāo",
-   "meaning": "High / tall",
+   "meaning": "High / tall (他很高 = he's very tall)",
    "topic": "Describing",
-   "note": "สูง"
+   "note": "สูง (他很高 = เขาสูงมาก)"
   },
   {
    "lang": "zh",
@@ -4339,108 +4339,108 @@
    "kind": "word",
    "text": "特别",
    "pron": "tèbié",
-   "meaning": "Especially / special",
+   "meaning": "Especially / special (今天特别冷 = it's especially cold today)",
    "topic": "Describing",
-   "note": "เป็นพิเศษ, พิเศษ"
+   "note": "เป็นพิเศษ, พิเศษ (今天特别冷 = วันนี้หนาวเป็นพิเศษ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "甜",
    "pron": "tián",
-   "meaning": "Sweet",
+   "meaning": "Sweet (这个蛋糕太甜了 = this cake is too sweet)",
    "topic": "Describing",
-   "note": "หวาน"
+   "note": "หวาน (这个蛋糕太甜了 = เค้กนี้หวานเกินไป)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "忙",
    "pron": "máng",
-   "meaning": "Busy",
+   "meaning": "Busy (我今天很忙 = I'm busy today)",
    "topic": "Describing",
-   "note": "ยุ่ง"
+   "note": "ยุ่ง (我今天很忙 = วันนี้ฉันยุ่งมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "累",
    "pron": "lèi",
-   "meaning": "Tired",
+   "meaning": "Tired (我很累 = I'm very tired)",
    "topic": "Describing",
-   "note": "เหนื่อย"
+   "note": "เหนื่อย (我很累 = ฉันเหนื่อยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "高兴",
    "pron": "gāoxìng",
-   "meaning": "Happy / glad",
+   "meaning": "Happy / glad (认识你很高兴 = nice to meet you)",
    "topic": "Describing",
-   "note": "ดีใจ"
+   "note": "ดีใจ (认识你很高兴 = ยินดีที่ได้รู้จัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "饿",
    "pron": "è",
-   "meaning": "Hungry",
+   "meaning": "Hungry (我饿了 = I'm hungry)",
    "topic": "Describing",
-   "note": "หิว"
+   "note": "หิว (我饿了 = ฉันหิวแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "渴",
    "pron": "kě",
-   "meaning": "Thirsty",
+   "meaning": "Thirsty (我很渴 = I'm very thirsty)",
    "topic": "Describing",
-   "note": "กระหายน้ำ"
+   "note": "กระหายน้ำ (我很渴 = ฉันหิวน้ำมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "困",
    "pron": "kùn",
-   "meaning": "Sleepy / trapped",
+   "meaning": "Sleepy / trapped (我困了 = I'm sleepy)",
    "topic": "Describing",
-   "note": "ง่วง, ติดอยู่"
+   "note": "ง่วง, ติดอยู่ (我困了 = ฉันง่วงแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "错",
    "pron": "cuò",
-   "meaning": "Wrong / fault",
+   "meaning": "Wrong / fault (我错了 = I was wrong)",
    "topic": "Describing",
-   "note": "ผิด, ความผิด"
+   "note": "ผิด, ความผิด (我错了 = ฉันผิดเอง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "新鲜",
    "pron": "xīnxiān",
-   "meaning": "Fresh",
+   "meaning": "Fresh (这些水果很新鲜 = this fruit is very fresh)",
    "topic": "Describing",
-   "note": "สด"
+   "note": "สด (这些水果很新鲜 = ผลไม้พวกนี้สดมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "非常",
    "pron": "fēicháng",
-   "meaning": "Very / extremely",
+   "meaning": "Very / extremely (非常好 = very good)",
    "topic": "Describing",
-   "note": "มาก, อย่างยิ่ง"
+   "note": "มาก, อย่างยิ่ง (非常好 = ดีมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "远",
    "pron": "yuǎn",
-   "meaning": "Far",
+   "meaning": "Far (学校离这儿很远 = school is far from here)",
    "topic": "Describing",
-   "note": "ไกล"
+   "note": "ไกล (学校离这儿很远 = โรงเรียนอยู่ไกลจากที่นี่)"
   },
   {
    "lang": "zh",
@@ -4456,27 +4456,27 @@
    "kind": "word",
    "text": "快",
    "pron": "kuài",
-   "meaning": "Fast / quick",
+   "meaning": "Fast / quick (他跑得很快 = he runs very fast)",
    "topic": "Describing",
-   "note": "เร็ว"
+   "note": "เร็ว (他跑得很快 = เขาวิ่งเร็วมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "慢",
    "pron": "màn",
-   "meaning": "Slow",
+   "meaning": "Slow (请说慢一点 = please speak a bit slower)",
    "topic": "Describing",
-   "note": "ช้า"
+   "note": "ช้า (请说慢一点 = ช่วยพูดช้าลงหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "新",
    "pron": "xīn",
-   "meaning": "New",
+   "meaning": "New (我买了一个新手机 = I bought a new phone)",
    "topic": "Describing",
-   "note": "ใหม่"
+   "note": "ใหม่ (我买了一个新手机 = ฉันซื้อโทรศัพท์ใหม่)"
   },
   {
    "lang": "zh",
@@ -4492,99 +4492,99 @@
    "kind": "word",
    "text": "低",
    "pron": "dī",
-   "meaning": "Low",
+   "meaning": "Low (今天温度很低 = the temperature is low today)",
    "topic": "Describing",
-   "note": "ต่ำ"
+   "note": "ต่ำ (今天温度很低 = วันนี้อุณหภูมิต่ำมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "近",
    "pron": "jìn",
-   "meaning": "Near / close",
+   "meaning": "Near / close (超市很近 = the supermarket is close)",
    "topic": "Describing",
-   "note": "ใกล้"
+   "note": "ใกล้ (超市很近 = ซูเปอร์มาร์เก็ตอยู่ใกล้มาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "上",
    "pron": "shàng",
-   "meaning": "Up / on / above",
+   "meaning": "Up / on / above (书在桌子上 = the book is on the table)",
    "topic": "Directions",
-   "note": "บน, ขึ้น"
+   "note": "บน, ขึ้น (书在桌子上 = หนังสืออยู่บนโต๊ะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下",
    "pron": "xià",
-   "meaning": "Down / below",
+   "meaning": "Down / below (猫在床下 = the cat is under the bed)",
    "topic": "Directions",
-   "note": "ล่าง, ลง"
+   "note": "ล่าง, ลง (猫在床下 = แมวอยู่ใต้เตียง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "上面",
    "pron": "shàngmian",
-   "meaning": "On top / above",
+   "meaning": "On top / above (手机在书上面 = the phone is on top of the book)",
    "topic": "Directions",
-   "note": "ข้างบน"
+   "note": "ข้างบน (手机在书上面 = โทรศัพท์อยู่บนหนังสือ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "下面",
    "pron": "xiàmian",
-   "meaning": "Under / below",
+   "meaning": "Under / below (包在桌子下面 = the bag is under the table)",
    "topic": "Directions",
-   "note": "ข้างล่าง"
+   "note": "ข้างล่าง (包在桌子下面 = กระเป๋าอยู่ใต้โต๊ะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "前",
    "pron": "qián",
-   "meaning": "Front / before",
+   "meaning": "Front / before (三天前 = three days ago)",
    "topic": "Directions",
-   "note": "หน้า, ก่อน"
+   "note": "หน้า, ก่อน (三天前 = สามวันก่อน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "后",
    "pron": "hòu",
-   "meaning": "Back / after",
+   "meaning": "Back / after (吃饭后 = after eating)",
    "topic": "Directions",
-   "note": "หลัง"
+   "note": "หลัง (吃饭后 = หลังกินข้าว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "前面",
    "pron": "qiánmian",
-   "meaning": "In front",
+   "meaning": "In front (银行在前面 = the bank is just ahead)",
    "topic": "Directions",
-   "note": "ข้างหน้า"
+   "note": "ข้างหน้า (银行在前面 = ธนาคารอยู่ข้างหน้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "后面",
    "pron": "hòumian",
-   "meaning": "Behind / at the back",
+   "meaning": "Behind / at the back (厕所在后面 = the toilet is at the back)",
    "topic": "Directions",
-   "note": "ข้างหลัง"
+   "note": "ข้างหลัง (厕所在后面 = ห้องน้ำอยู่ข้างหลัง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "左",
    "pron": "zuǒ",
-   "meaning": "Left",
+   "meaning": "Left (往左走 = go left)",
    "topic": "Directions",
-   "note": "ซ้าย"
+   "note": "ซ้าย (往左走 = เดินไปทางซ้าย)"
   },
   {
    "lang": "zh",
@@ -4600,261 +4600,261 @@
    "kind": "word",
    "text": "里",
    "pron": "lǐ",
-   "meaning": "Inside / in",
+   "meaning": "Inside / in (包里有什么？ = what's in the bag?)",
    "topic": "Directions",
-   "note": "ใน, ข้างใน"
+   "note": "ใน, ข้างใน (包里有什么？ = ในกระเป๋ามีอะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "边",
    "pron": "biān",
-   "meaning": "Side",
+   "meaning": "Side (路边 = the side of the road)",
    "topic": "Directions",
-   "note": "ข้าง, ด้าน"
+   "note": "ข้าง, ด้าน (路边 = ริมถนน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "面",
    "pron": "miàn",
-   "meaning": "Side / face / surface",
+   "meaning": "Side / face / surface (对面 = opposite / across)",
    "topic": "Directions",
-   "note": "ด้าน, หน้า, ผิว"
+   "note": "ด้าน, หน้า, ผิว (对面 = ฝั่งตรงข้าม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "这儿",
    "pron": "zhèr",
-   "meaning": "Here",
+   "meaning": "Here (请坐这儿 = please sit here)",
    "topic": "Directions",
-   "note": "ที่นี่"
+   "note": "ที่นี่ (请坐这儿 = เชิญนั่งตรงนี้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "那儿",
    "pron": "nàr",
-   "meaning": "There",
+   "meaning": "There (你在那儿等我 = wait for me there)",
    "topic": "Directions",
-   "note": "ที่นั่น"
+   "note": "ที่นั่น (你在那儿等我 = คุณรอฉันอยู่ตรงนั้น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "地方",
    "pron": "dìfang",
-   "meaning": "Place",
+   "meaning": "Place (这是什么地方？ = what is this place?)",
    "topic": "Directions",
-   "note": "ที่, สถานที่"
+   "note": "ที่, สถานที่ (这是什么地方？ = ที่นี่คือที่ไหน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "方向",
    "pron": "fāngxiàng",
-   "meaning": "Direction",
+   "meaning": "Direction (我不知道方向 = I don't know which way to go)",
    "topic": "Directions",
-   "note": "ทิศทาง"
+   "note": "ทิศทาง (我不知道方向 = ฉันไม่รู้ทิศทาง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "方",
    "pron": "fāng",
-   "meaning": "Square / side",
+   "meaning": "Square / side (东方 = the East)",
    "topic": "Directions",
-   "note": "สี่เหลี่ยม, ด้าน"
+   "note": "สี่เหลี่ยม, ด้าน (东方 = ทิศตะวันออก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "地",
    "pron": "dì",
-   "meaning": "Earth / ground",
+   "meaning": "Earth / ground (地上有水 = there's water on the floor)",
    "topic": "Directions",
-   "note": "พื้นดิน, โลก"
+   "note": "พื้นดิน, โลก (地上有水 = บนพื้นมีน้ำ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "东",
    "pron": "dōng",
-   "meaning": "East",
+   "meaning": "East (往东走 = go east)",
    "topic": "Directions",
-   "note": "ตะวันออก"
+   "note": "ตะวันออก (往东走 = เดินไปทางทิศตะวันออก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "南",
    "pron": "nán",
-   "meaning": "South",
+   "meaning": "South (往南走 = go south)",
    "topic": "Directions",
-   "note": "ใต้"
+   "note": "ใต้ (往南走 = เดินไปทางทิศใต้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "西",
    "pron": "xī",
-   "meaning": "West",
+   "meaning": "West (往西走 = go west)",
    "topic": "Directions",
-   "note": "ตะวันตก"
+   "note": "ตะวันตก (往西走 = เดินไปทางทิศตะวันตก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "北",
    "pron": "běi",
-   "meaning": "North",
+   "meaning": "North (往北走 = go north)",
    "topic": "Directions",
-   "note": "เหนือ"
+   "note": "เหนือ (往北走 = เดินไปทางทิศเหนือ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "东北",
    "pron": "dōngběi",
-   "meaning": "Northeast",
+   "meaning": "Northeast (中国东北很冷 = Northeast China is very cold)",
    "topic": "Directions",
-   "note": "ตะวันออกเฉียงเหนือ"
+   "note": "ตะวันออกเฉียงเหนือ (中国东北很冷 = ภาคตะวันออกเฉียงเหนือของจีนหนาวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "东南",
    "pron": "dōngnán",
-   "meaning": "Southeast",
+   "meaning": "Southeast (学校在城市的东南 = the school is in the southeast of the city)",
    "topic": "Directions",
-   "note": "ตะวันออกเฉียงใต้"
+   "note": "ตะวันออกเฉียงใต้ (学校在城市的东南 = โรงเรียนอยู่ทางตะวันออกเฉียงใต้ของเมือง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "西北",
    "pron": "xīběi",
-   "meaning": "Northwest",
+   "meaning": "Northwest (西北风 = north-west wind)",
    "topic": "Directions",
-   "note": "ตะวันตกเฉียงเหนือ"
+   "note": "ตะวันตกเฉียงเหนือ (西北风 = ลมตะวันตกเฉียงเหนือ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "西南",
    "pron": "xīnán",
-   "meaning": "Southwest",
+   "meaning": "Southwest (重庆在中国西南 = Chongqing is in southwest China)",
    "topic": "Directions",
-   "note": "ตะวันตกเฉียงใต้"
+   "note": "ตะวันตกเฉียงใต้ (重庆在中国西南 = ฉงชิ่งอยู่ทางตะวันตกเฉียงใต้ของจีน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "前边",
    "pron": "qiánbian",
-   "meaning": "In front",
+   "meaning": "In front (前边是公园 = the park is just ahead)",
    "topic": "Directions",
-   "note": "ข้างหน้า"
+   "note": "ข้างหน้า (前边是公园 = ข้างหน้าเป็นสวนสาธารณะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "后边",
    "pron": "hòubian",
-   "meaning": "Behind",
+   "meaning": "Behind (学校后边有超市 = there's a supermarket behind the school)",
    "topic": "Directions",
-   "note": "ข้างหลัง"
+   "note": "ข้างหลัง (学校后边有超市 = ข้างหลังโรงเรียนมีซูเปอร์มาร์เก็ต)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "上边",
    "pron": "shàngbian",
-   "meaning": "On top / above",
+   "meaning": "On top / above (上边是我的房间 = my room is upstairs)",
    "topic": "Directions",
-   "note": "ข้างบน"
+   "note": "ข้างบน (上边是我的房间 = ข้างบนเป็นห้องของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "里边",
    "pron": "lǐbian",
-   "meaning": "Inside",
+   "meaning": "Inside (请到里边坐 = please sit inside)",
    "topic": "Directions",
-   "note": "ข้างใน"
+   "note": "ข้างใน (请到里边坐 = เชิญนั่งข้างใน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "外边",
    "pron": "wàibian",
-   "meaning": "Outside",
+   "meaning": "Outside (外边下雨了 = it's raining outside)",
    "topic": "Directions",
-   "note": "ข้างนอก"
+   "note": "ข้างนอก (外边下雨了 = ข้างนอกฝนตกแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "旁边",
    "pron": "pángbiān",
-   "meaning": "Next to / beside",
+   "meaning": "Next to / beside (银行旁边有药店 = there's a pharmacy next to the bank)",
    "topic": "Directions",
-   "note": "ข้าง ๆ"
+   "note": "ข้าง ๆ (银行旁边有药店 = ข้าง ๆ ธนาคารมีร้านขายยา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "东边",
    "pron": "dōngbian",
-   "meaning": "East side",
+   "meaning": "East side (食堂在东边 = the canteen is on the east side)",
    "topic": "Directions",
-   "note": "ทางทิศตะวันออก"
+   "note": "ทางทิศตะวันออก (食堂在东边 = โรงอาหารอยู่ทางตะวันออก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "南边",
    "pron": "nánbian",
-   "meaning": "South side",
+   "meaning": "South side (南边是宿舍 = the dorms are on the south side)",
    "topic": "Directions",
-   "note": "ทางทิศใต้"
+   "note": "ทางทิศใต้ (南边是宿舍 = ทางใต้เป็นหอพัก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "西边",
    "pron": "xībian",
-   "meaning": "West side",
+   "meaning": "West side (太阳在西边 = the sun is in the west)",
    "topic": "Directions",
-   "note": "ทางทิศตะวันตก"
+   "note": "ทางทิศตะวันตก (太阳在西边 = พระอาทิตย์อยู่ทางทิศตะวันตก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "北边",
    "pron": "běibian",
-   "meaning": "North side",
+   "meaning": "North side (北边有一个公园 = there's a park to the north)",
    "topic": "Directions",
-   "note": "ทางทิศเหนือ"
+   "note": "ทางทิศเหนือ (北边有一个公园 = ทางเหนือมีสวนสาธารณะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "这里",
    "pron": "zhèli",
-   "meaning": "Here",
+   "meaning": "Here (这里是图书馆 = this is the library)",
    "topic": "Directions",
-   "note": "ที่นี่"
+   "note": "ที่นี่ (这里是图书馆 = ที่นี่คือห้องสมุด)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "那里",
    "pron": "nàli",
-   "meaning": "There",
+   "meaning": "There (那里人很多 = it's crowded there)",
    "topic": "Directions",
-   "note": "ที่นั่น"
+   "note": "ที่นั่น (那里人很多 = ที่นั่นคนเยอะมาก)"
   },
   {
    "lang": "zh",
@@ -4870,18 +4870,18 @@
    "kind": "word",
    "text": "个",
    "pron": "gè",
-   "meaning": "General measure word",
+   "meaning": "General measure word (三个人 = three people)",
    "topic": "Measure words",
-   "note": "ลักษณนามทั่วไป (อัน, คน, ชิ้น)"
+   "note": "ลักษณนามทั่วไป (อัน, คน, ชิ้น) (三个人 = สามคน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "本",
    "pron": "běn",
-   "meaning": "Measure word for books",
+   "meaning": "Measure word for books (一本书 = one book)",
    "topic": "Measure words",
-   "note": "เล่ม"
+   "note": "เล่ม (一本书 = หนังสือหนึ่งเล่ม)"
   },
   {
    "lang": "zh",
@@ -4906,9 +4906,9 @@
    "kind": "word",
    "text": "间",
    "pron": "jiān",
-   "meaning": "Measure word for rooms",
+   "meaning": "Measure word for rooms (一间教室 = one classroom)",
    "topic": "Measure words",
-   "note": "ห้อง (ลักษณนาม)"
+   "note": "ห้อง (ลักษณนาม) (一间教室 = ห้องเรียนหนึ่งห้อง)"
   },
   {
    "lang": "zh",
@@ -4942,9 +4942,9 @@
    "kind": "word",
    "text": "公斤",
    "pron": "gōngjīn",
-   "meaning": "Kilogram",
+   "meaning": "Kilogram (我五十公斤 = I weigh 50 kilos)",
    "topic": "Measure words",
-   "note": "กิโลกรัม"
+   "note": "กิโลกรัม (我五十公斤 = ฉันหนักห้าสิบกิโล)"
   },
   {
    "lang": "zh",
@@ -4978,9 +4978,9 @@
    "kind": "word",
    "text": "分",
    "pron": "fēn",
-   "meaning": "Fen, 0.01 yuan / minute / divide",
+   "meaning": "Fen, 0.01 yuan / minute / divide (五分钟 = five minutes)",
    "topic": "Measure words",
-   "note": "เฟิน (0.01 หยวน), นาที, แบ่ง"
+   "note": "เฟิน (0.01 หยวน), นาที, แบ่ง (五分钟 = ห้านาที)"
   },
   {
    "lang": "zh",
@@ -5230,171 +5230,171 @@
    "kind": "word",
    "text": "衣服",
    "pron": "yīfu",
-   "meaning": "Clothes",
+   "meaning": "Clothes (我去洗衣服 = I'm going to do the laundry)",
    "topic": "Things",
-   "note": "เสื้อผ้า"
+   "note": "เสื้อผ้า (我去洗衣服 = ฉันไปซักเสื้อผ้า)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "桌子",
    "pron": "zhuōzi",
-   "meaning": "Table / desk",
+   "meaning": "Table / desk (书在桌子上 = the book is on the desk)",
    "topic": "Things",
-   "note": "โต๊ะ"
+   "note": "โต๊ะ (书在桌子上 = หนังสืออยู่บนโต๊ะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "椅子",
    "pron": "yǐzi",
-   "meaning": "Chair",
+   "meaning": "Chair (这把椅子很舒服 = this chair is comfortable)",
    "topic": "Things",
-   "note": "เก้าอี้"
+   "note": "เก้าอี้ (这把椅子很舒服 = เก้าอี้ตัวนี้นั่งสบาย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "东西",
    "pron": "dōngxi",
-   "meaning": "Thing / stuff",
+   "meaning": "Thing / stuff (我去买东西 = I'm going shopping)",
    "topic": "Things",
-   "note": "ของ, สิ่งของ"
+   "note": "ของ, สิ่งของ (我去买东西 = ฉันไปซื้อของ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "钱",
    "pron": "qián",
-   "meaning": "Money",
+   "meaning": "Money (我没有钱了 = I've run out of money)",
    "topic": "Things",
-   "note": "เงิน"
+   "note": "เงิน (我没有钱了 = ฉันไม่มีเงินแล้ว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "杯子",
    "pron": "bēizi",
-   "meaning": "Cup / glass",
+   "meaning": "Cup / glass (这是我的杯子 = this is my cup)",
    "topic": "Things",
-   "note": "แก้ว"
+   "note": "แก้ว (这是我的杯子 = นี่คือแก้วของฉัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "门",
    "pron": "mén",
-   "meaning": "Door / gate",
+   "meaning": "Door / gate (请关门 = please close the door)",
    "topic": "Things",
-   "note": "ประตู"
+   "note": "ประตู (请关门 = กรุณาปิดประตู)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "电话",
    "pron": "diànhuà",
-   "meaning": "Telephone / phone call",
+   "meaning": "Telephone / phone call (你的电话号码是多少？ = what's your phone number?)",
    "topic": "Things",
-   "note": "โทรศัพท์"
+   "note": "โทรศัพท์ (你的电话号码是多少？ = เบอร์โทรศัพท์ของคุณคืออะไร)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "电",
    "pron": "diàn",
-   "meaning": "Electricity",
+   "meaning": "Electricity (宿舍没电了 = the dorm has no power)",
    "topic": "Things",
-   "note": "ไฟฟ้า"
+   "note": "ไฟฟ้า (宿舍没电了 = หอพักไฟดับ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "钟",
    "pron": "zhōng",
-   "meaning": "Clock / bell",
+   "meaning": "Clock / bell (墙上有一个钟 = there's a clock on the wall)",
    "topic": "Things",
-   "note": "นาฬิกา, ระฆัง"
+   "note": "นาฬิกา, ระฆัง (墙上有一个钟 = บนผนังมีนาฬิกาหนึ่งเรือน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "车",
    "pron": "chē",
-   "meaning": "Car / vehicle",
+   "meaning": "Car / vehicle (我们打车去吧 = let's take a taxi)",
    "topic": "Things",
-   "note": "รถ"
+   "note": "รถ (我们打车去吧 = เรานั่งแท็กซี่ไปกันเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "声",
    "pron": "shēng",
-   "meaning": "Sound / voice",
+   "meaning": "Sound / voice (小声一点 = a bit quieter, please)",
    "topic": "Things",
-   "note": "เสียง"
+   "note": "เสียง (小声一点 = เบาเสียงหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "床",
    "pron": "chuáng",
-   "meaning": "Bed",
+   "meaning": "Bed (我的床很小 = my bed is small)",
    "topic": "Things",
-   "note": "เตียง"
+   "note": "เตียง (我的床很小 = เตียงของฉันเล็กมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "被子",
    "pron": "bèizi",
-   "meaning": "Quilt / blanket",
+   "meaning": "Quilt / blanket (冬天要厚被子 = you need a thick quilt in winter)",
    "topic": "Things",
-   "note": "ผ้าห่ม"
+   "note": "ผ้าห่ม (冬天要厚被子 = หน้าหนาวต้องใช้ผ้าห่มหนา)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "枕头",
    "pron": "zhěntou",
-   "meaning": "Pillow",
+   "meaning": "Pillow (我要一个枕头 = I need a pillow)",
    "topic": "Things",
-   "note": "หมอน"
+   "note": "หมอน (我要一个枕头 = ฉันต้องการหมอนหนึ่งใบ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "木头",
    "pron": "mùtou",
-   "meaning": "Wood / log",
+   "meaning": "Wood / log (这张桌子是木头的 = this table is made of wood)",
    "topic": "Things",
-   "note": "ไม้"
+   "note": "ไม้ (这张桌子是木头的 = โต๊ะตัวนี้ทำจากไม้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "石头",
    "pron": "shítou",
-   "meaning": "Stone / rock",
+   "meaning": "Stone / rock (河边有很多石头 = there are lots of stones by the river)",
    "topic": "Things",
-   "note": "หิน"
+   "note": "หิน (河边有很多石头 = ริมแม่น้ำมีก้อนหินเยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "电视",
    "pron": "diànshì",
-   "meaning": "TV",
+   "meaning": "TV (我不常看电视 = I don't often watch TV)",
    "topic": "Things",
-   "note": "โทรทัศน์"
+   "note": "โทรทัศน์ (我不常看电视 = ฉันไม่ค่อยดูทีวี)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "电影",
    "pron": "diànyǐng",
-   "meaning": "Film / movie",
+   "meaning": "Film / movie (我们去看电影吧 = let's go and see a film)",
    "topic": "Things",
-   "note": "ภาพยนตร์, หนัง"
+   "note": "ภาพยนตร์, หนัง (我们去看电影吧 = เราไปดูหนังกันเถอะ)"
   },
   {
    "lang": "zh",
@@ -5410,45 +5410,45 @@
    "kind": "word",
    "text": "电子",
    "pron": "diànzǐ",
-   "meaning": "Electron / electronic",
+   "meaning": "Electron / electronic (电子票 = e-ticket)",
    "topic": "Things",
-   "note": "อิเล็กทรอนิกส์"
+   "note": "อิเล็กทรอนิกส์ (电子票 = ตั๋วอิเล็กทรอนิกส์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "电子词典",
    "pron": "diànzǐ cídiǎn",
-   "meaning": "Electronic dictionary",
+   "meaning": "Electronic dictionary (我用电子词典查字 = I look words up in an electronic dictionary)",
    "topic": "Things",
-   "note": "พจนานุกรมอิเล็กทรอนิกส์"
+   "note": "พจนานุกรมอิเล็กทรอนิกส์ (我用电子词典查字 = ฉันใช้พจนานุกรมอิเล็กทรอนิกส์เปิดหาคำ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "书包",
    "pron": "shūbāo",
-   "meaning": "Schoolbag",
+   "meaning": "Schoolbag (我的书包很重 = my schoolbag is heavy)",
    "topic": "Things",
-   "note": "กระเป๋านักเรียน"
+   "note": "กระเป๋านักเรียน (我的书包很重 = กระเป๋านักเรียนของฉันหนักมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "报纸",
    "pron": "bàozhǐ",
-   "meaning": "Newspaper",
+   "meaning": "Newspaper (爷爷每天看报纸 = grandpa reads the newspaper every day)",
    "topic": "Things",
-   "note": "หนังสือพิมพ์"
+   "note": "หนังสือพิมพ์ (爷爷每天看报纸 = คุณปู่อ่านหนังสือพิมพ์ทุกวัน)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "杂志",
    "pron": "zázhì",
-   "meaning": "Magazine",
+   "meaning": "Magazine (我买了一本杂志 = I bought a magazine)",
    "topic": "Things",
-   "note": "นิตยสาร"
+   "note": "นิตยสาร (我买了一本杂志 = ฉันซื้อนิตยสารหนึ่งเล่ม)"
   },
   {
    "lang": "zh",
@@ -5464,36 +5464,36 @@
    "kind": "word",
    "text": "事",
    "pron": "shì",
-   "meaning": "Matter / thing to do",
+   "meaning": "Matter / thing to do (我有事 = I have something to do)",
    "topic": "Things",
-   "note": "เรื่อง, ธุระ"
+   "note": "เรื่อง, ธุระ (我有事 = ฉันมีธุระ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "票",
    "pron": "piào",
-   "meaning": "Ticket",
+   "meaning": "Ticket (我买了两张票 = I bought two tickets)",
    "topic": "Things",
-   "note": "ตั๋ว"
+   "note": "ตั๋ว (我买了两张票 = ฉันซื้อตั๋วสองใบ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "礼物",
    "pron": "lǐwù",
-   "meaning": "Gift / present",
+   "meaning": "Gift / present (这是给你的礼物 = this is a gift for you)",
    "topic": "Things",
-   "note": "ของขวัญ"
+   "note": "ของขวัญ (这是给你的礼物 = นี่คือของขวัญสำหรับคุณ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "筷子",
    "pron": "kuàizi",
-   "meaning": "Chopsticks",
+   "meaning": "Chopsticks (我会用筷子 = I can use chopsticks)",
    "topic": "Things",
-   "note": "ตะเกียบ"
+   "note": "ตะเกียบ (我会用筷子 = ฉันใช้ตะเกียบเป็น)"
   },
   {
    "lang": "zh",
@@ -5509,117 +5509,117 @@
    "kind": "word",
    "text": "纸",
    "pron": "zhǐ",
-   "meaning": "Paper",
+   "meaning": "Paper (给我一张纸 = give me a sheet of paper)",
    "topic": "Things",
-   "note": "กระดาษ"
+   "note": "กระดาษ (给我一张纸 = ขอกระดาษหนึ่งแผ่น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "地图",
    "pron": "dìtú",
-   "meaning": "Map",
+   "meaning": "Map (看一下地图 = have a look at the map)",
    "topic": "Things",
-   "note": "แผนที่"
+   "note": "แผนที่ (看一下地图 = ดูแผนที่หน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "画儿",
    "pron": "huàr",
-   "meaning": "Painting / drawing",
+   "meaning": "Painting / drawing (这张画儿很漂亮 = this painting is beautiful)",
    "topic": "Things",
-   "note": "ภาพวาด"
+   "note": "ภาพวาด (这张画儿很漂亮 = ภาพนี้สวยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "卡",
    "pron": "kǎ",
-   "meaning": "Card",
+   "meaning": "Card (可以刷卡吗？ = can I pay by card?)",
    "topic": "Things",
-   "note": "บัตร"
+   "note": "บัตร (可以刷卡吗？ = รูดบัตรได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "光盘",
    "pron": "guāngpán",
-   "meaning": "CD / disc",
+   "meaning": "CD / disc (这是一张光盘 = this is a CD)",
    "topic": "Things",
-   "note": "แผ่นซีดี"
+   "note": "แผ่นซีดี (这是一张光盘 = นี่คือแผ่นซีดี)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "路",
    "pron": "lù",
-   "meaning": "Road",
+   "meaning": "Road (这条路很长 = this road is long)",
    "topic": "Things",
-   "note": "ถนน"
+   "note": "ถนน (这条路很长 = ถนนสายนี้ยาวมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "电视机",
    "pron": "diànshìjī",
-   "meaning": "TV set",
+   "meaning": "TV set (宿舍里有电视机 = there's a TV in the dorm)",
    "topic": "Things",
-   "note": "เครื่องโทรทัศน์"
+   "note": "เครื่องโทรทัศน์ (宿舍里有电视机 = ในหอพักมีโทรทัศน์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "洗衣机",
    "pron": "xǐyījī",
-   "meaning": "Washing machine",
+   "meaning": "Washing machine (洗衣机在一楼 = the washing machine is on the ground floor)",
    "topic": "Things",
-   "note": "เครื่องซักผ้า"
+   "note": "เครื่องซักผ้า (洗衣机在一楼 = เครื่องซักผ้าอยู่ชั้นหนึ่ง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "空调",
    "pron": "kōngtiáo",
-   "meaning": "Air conditioner",
+   "meaning": "Air conditioner (请开空调 = please turn on the air conditioning)",
    "topic": "Things",
-   "note": "แอร์"
+   "note": "แอร์ (请开空调 = กรุณาเปิดแอร์)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "笔记本电脑",
    "pron": "bǐjìběn diànnǎo",
-   "meaning": "Laptop",
+   "meaning": "Laptop (我带了笔记本电脑 = I brought my laptop)",
    "topic": "Things",
-   "note": "โน้ตบุ๊ก"
+   "note": "โน้ตบุ๊ก (我带了笔记本电脑 = ฉันเอาแล็ปท็อปมาด้วย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "剪刀",
    "pron": "jiǎndāo",
-   "meaning": "Scissors",
+   "meaning": "Scissors (借我一把剪刀 = lend me some scissors)",
    "topic": "Things",
-   "note": "กรรไกร"
+   "note": "กรรไกร (借我一把剪刀 = ขอยืมกรรไกรหน่อย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "毛巾",
    "pron": "máojīn",
-   "meaning": "Towel",
+   "meaning": "Towel (别忘了带毛巾 = don't forget your towel)",
    "topic": "Things",
-   "note": "ผ้าขนหนู"
+   "note": "ผ้าขนหนู (别忘了带毛巾 = อย่าลืมเอาผ้าเช็ดตัวไปด้วย)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "人民币",
    "pron": "Rénmínbì",
-   "meaning": "RMB, Chinese money",
+   "meaning": "RMB, Chinese money (一百块人民币 = one hundred yuan (RMB))",
    "topic": "Shopping",
-   "note": "เงินหยวน (เหรินหมินปี้)"
+   "note": "เงินหยวน (เหรินหมินปี้) (一百块人民币 = เงินหยวนหนึ่งร้อยหยวน)"
   },
   {
    "lang": "zh",
@@ -5635,36 +5635,36 @@
    "kind": "word",
    "text": "一共",
    "pron": "yígòng",
-   "meaning": "Altogether / in all",
+   "meaning": "Altogether / in all (一共多少钱？ = how much altogether?)",
    "topic": "Shopping",
-   "note": "ทั้งหมด, รวม"
+   "note": "ทั้งหมด, รวม (一共多少钱？ = ทั้งหมดเท่าไหร่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "贵",
    "pron": "guì",
-   "meaning": "Expensive",
+   "meaning": "Expensive (太贵了！ = it's too expensive!)",
    "topic": "Shopping",
-   "note": "แพง"
+   "note": "แพง (太贵了！ = แพงเกินไป)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "便宜",
    "pron": "piányi",
-   "meaning": "Cheap",
+   "meaning": "Cheap (便宜一点儿吧 = make it a bit cheaper, please)",
    "topic": "Shopping",
-   "note": "ถูก (ราคา)"
+   "note": "ถูก (ราคา) (便宜一点儿吧 = ลดหน่อยได้ไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "营业员",
    "pron": "yíngyèyuán",
-   "meaning": "Shop assistant",
+   "meaning": "Shop assistant (问一下营业员 = ask the shop assistant)",
    "topic": "Shopping",
-   "note": "พนักงานขาย"
+   "note": "พนักงานขาย (问一下营业员 = ถามพนักงานขายดู)"
   },
   {
    "lang": "zh",
@@ -5680,9 +5680,9 @@
    "kind": "word",
    "text": "要",
    "pron": "yào",
-   "meaning": "Want / need / will",
+   "meaning": "Want / need / will (我要这个 = I want this one)",
    "topic": "Shopping",
-   "note": "ต้องการ, เอา, จะ"
+   "note": "ต้องการ, เอา, จะ (我要这个 = ฉันเอาอันนี้)"
   },
   {
    "lang": "zh",
@@ -5698,171 +5698,171 @@
    "kind": "word",
    "text": "需要",
    "pron": "xūyào",
-   "meaning": "Need",
+   "meaning": "Need (你需要帮忙吗？ = do you need help?)",
    "topic": "Shopping",
-   "note": "ต้องการ, จำเป็น"
+   "note": "ต้องการ, จำเป็น (你需要帮忙吗？ = คุณต้องการความช่วยเหลือไหม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "裤子",
    "pron": "kùzi",
-   "meaning": "Trousers / pants",
+   "meaning": "Trousers / pants (这条裤子太长了 = these trousers are too long)",
    "topic": "Clothes",
-   "note": "กางเกง"
+   "note": "กางเกง (这条裤子太长了 = กางเกงตัวนี้ยาวเกินไป)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "短裤",
    "pron": "duǎnkù",
-   "meaning": "Shorts",
+   "meaning": "Shorts (夏天我穿短裤 = I wear shorts in summer)",
    "topic": "Clothes",
-   "note": "กางเกงขาสั้น"
+   "note": "กางเกงขาสั้น (夏天我穿短裤 = หน้าร้อนฉันใส่กางเกงขาสั้น)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "裙子",
    "pron": "qúnzi",
-   "meaning": "Skirt",
+   "meaning": "Skirt (她穿了一条红裙子 = she's wearing a red skirt)",
    "topic": "Clothes",
-   "note": "กระโปรง"
+   "note": "กระโปรง (她穿了一条红裙子 = เธอใส่กระโปรงสีแดง)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "帽子",
    "pron": "màozi",
-   "meaning": "Hat / cap",
+   "meaning": "Hat / cap (外面很冷，戴帽子吧 = it's cold out, wear a hat)",
    "topic": "Clothes",
-   "note": "หมวก"
+   "note": "หมวก (外面很冷，戴帽子吧 = ข้างนอกหนาว ใส่หมวกเถอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "鞋",
    "pron": "xié",
-   "meaning": "Shoes",
+   "meaning": "Shoes (这双鞋多少钱？ = how much are these shoes?)",
    "topic": "Clothes",
-   "note": "รองเท้า"
+   "note": "รองเท้า (这双鞋多少钱？ = รองเท้าคู่นี้เท่าไหร่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "袜子",
    "pron": "wàzi",
-   "meaning": "Socks",
+   "meaning": "Socks (我买了三双袜子 = I bought three pairs of socks)",
    "topic": "Clothes",
-   "note": "ถุงเท้า"
+   "note": "ถุงเท้า (我买了三双袜子 = ฉันซื้อถุงเท้าสามคู่)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "T恤衫",
    "pron": "T xùshān",
-   "meaning": "T-shirt",
+   "meaning": "T-shirt (这件T恤衫很便宜 = this T-shirt is cheap)",
    "topic": "Clothes",
-   "note": "เสื้อยืด"
+   "note": "เสื้อยืด (这件T恤衫很便宜 = เสื้อยืดตัวนี้ราคาถูก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "衬衫",
    "pron": "chènshān",
-   "meaning": "Shirt",
+   "meaning": "Shirt (他穿白衬衫 = he's wearing a white shirt)",
    "topic": "Clothes",
-   "note": "เสื้อเชิ้ต"
+   "note": "เสื้อเชิ้ต (他穿白衬衫 = เขาใส่เสื้อเชิ้ตสีขาว)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "毛衣",
    "pron": "máoyī",
-   "meaning": "Sweater",
+   "meaning": "Sweater (冬天穿毛衣 = wear a sweater in winter)",
    "topic": "Clothes",
-   "note": "เสื้อไหมพรม"
+   "note": "เสื้อไหมพรม (冬天穿毛衣 = หน้าหนาวใส่เสื้อไหมพรม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "棉衣",
    "pron": "miányī",
-   "meaning": "Padded cotton jacket",
+   "meaning": "Padded cotton jacket (北方冬天要穿棉衣 = in the north you need a padded jacket in winter)",
    "topic": "Clothes",
-   "note": "เสื้อบุนวม"
+   "note": "เสื้อบุนวม (北方冬天要穿棉衣 = ภาคเหนือของจีนหน้าหนาวต้องใส่เสื้อนวม)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "围巾",
    "pron": "wéijīn",
-   "meaning": "Scarf",
+   "meaning": "Scarf (这条围巾很暖和 = this scarf is very warm)",
    "topic": "Clothes",
-   "note": "ผ้าพันคอ"
+   "note": "ผ้าพันคอ (这条围巾很暖和 = ผ้าพันคอผืนนี้อุ่นมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "领带",
    "pron": "lǐngdài",
-   "meaning": "Tie",
+   "meaning": "Tie (他今天戴了领带 = he's wearing a tie today)",
    "topic": "Clothes",
-   "note": "เนกไท"
+   "note": "เนกไท (他今天戴了领带 = วันนี้เขาผูกเนกไท)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "木",
    "pron": "mù",
-   "meaning": "Tree / wood",
+   "meaning": "Tree / wood (树木 = trees)",
    "topic": "Nature",
-   "note": "ต้นไม้, ไม้"
+   "note": "ต้นไม้, ไม้ (树木 = ต้นไม้)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "树",
    "pron": "shù",
-   "meaning": "Tree",
+   "meaning": "Tree (学校里有很多树 = there are many trees at school)",
    "topic": "Nature",
-   "note": "ต้นไม้"
+   "note": "ต้นไม้ (学校里有很多树 = ในโรงเรียนมีต้นไม้เยอะ)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "花",
    "pron": "huā",
-   "meaning": "Flower",
+   "meaning": "Flower (这朵花很漂亮 = this flower is beautiful)",
    "topic": "Nature",
-   "note": "ดอกไม้"
+   "note": "ดอกไม้ (这朵花很漂亮 = ดอกไม้ดอกนี้สวยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "河",
    "pron": "hé",
-   "meaning": "River",
+   "meaning": "River (河边很漂亮 = the riverside is beautiful)",
    "topic": "Nature",
-   "note": "แม่น้ำ"
+   "note": "แม่น้ำ (河边很漂亮 = ริมแม่น้ำสวยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "风景",
    "pron": "fēngjǐng",
-   "meaning": "Scenery",
+   "meaning": "Scenery (这里的风景很好 = the scenery here is lovely)",
    "topic": "Nature",
-   "note": "ทิวทัศน์"
+   "note": "ทิวทัศน์ (这里的风景很好 = ทิวทัศน์ที่นี่สวยมาก)"
   },
   {
    "lang": "zh",
    "kind": "word",
    "text": "空气",
    "pron": "kōngqì",
-   "meaning": "Air",
+   "meaning": "Air (山上的空气很好 = the air on the mountain is fresh)",
    "topic": "Nature",
-   "note": "อากาศ (ที่หายใจ)"
+   "note": "อากาศ (ที่หายใจ) (山上的空气很好 = อากาศบนภูเขาดีมาก)"
   },
   {
    "lang": "zh",
