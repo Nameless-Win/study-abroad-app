@@ -8,7 +8,6 @@ A free companion app for international students. It works offline, needs no acco
 
 Watch the 1½-minute video (Android and iPhone, English captions):
 
-<a href="https://nameless-win.github.io/study-abroad-app/install/"><img src="install/poster.jpg" alt="Install the app on your phone: tap to watch the video" width="300"></a>
 
 https://github.com/user-attachments/assets/a3e7fa7c-f411-43c7-84e1-9cc7025a9d4b
 
