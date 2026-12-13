@@ -448,6 +448,8 @@ input[readonly]{opacity:.85}
 .skiplist li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
 .skiplist li b{font-weight:600}
 .skiplist li span{color:var(--muted);text-align:right;flex:none}
+.updlist{margin:8px 0 4px}
+.updlist summary{cursor:pointer;color:var(--jade);font-weight:600;font-size:.9rem;padding:4px 0}
 .gamebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
 .gamebar .secondary:disabled{opacity:.45;cursor:default}
 /* Match game */
@@ -1082,7 +1084,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 <script>
 (function(){
   // Bump on every publish (date + a letter for several in one day). "Check for updates" compares it with the website's copy.
-  const APP_VERSION = "2026-12-13e";
+  const APP_VERSION = "2026-12-14a";
   // Approximate starting rates (units per 1 US dollar). Students should replace them with real rates.
   const DEF = {USD:1, CNY:7.1, THB:33.6, JPY:150, KRW:1380, TWD:31, HKD:7.8, SGD:1.3, MYR:4.3, VND:25500, IDR:16000, PHP:57, INR:85, LAK:21500, KHR:4000, MMK:2100,
     AUD:1.5, NZD:1.7, CAD:1.38, GBP:0.76, EUR:0.88, CHF:0.82, SEK:9.6, NOK:10.3, DKK:6.6, CZK:21.5, PLN:3.7, HUF:350, RUB:85, TRY:40, AED:3.67, MXN:18.5, BRL:5.5};
@@ -1223,7 +1225,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       <p>The page opens on <b>Words</b> and <b>Sentences</b>. Tap one to see its topics and list; the <b>↩</b> button takes you back. Each entry is a word or a sentence: you choose when you add it, and it stays that way.</p>
       <p>To change or delete an entry, tap <b>Edit</b>, then tap it. In Edit mode you can also tick several entries and move them to another topic together.</p>
       <p><b>Manage topics</b> lets you rename a topic, move everything in it to another topic (to merge topics), or delete it. If a topic still has entries, you're asked to move them first; deleting the topic anyway deletes them too.</p>
-      <p><b>Download</b> saves this language's words to a file. Send it to a friend, or keep it as a copy. <b>Add from file</b> adds the words from such a file (or from a full backup). <b>Word lists</b> opens a page of lists you can download, like 394 basic Chinese words. Words you already have are skipped, never changed, and you'll see a list of what was skipped.</p>`,
+      <p><b>Download</b> saves this language's words to a file. Send it to a friend, or keep it as a copy. <b>Add from file</b> adds the words from such a file (or from a full backup). <b>Word lists</b> opens a page of lists you can download, like the basic Chinese words. Nothing is ever deleted. If a word you already have has a newer meaning or example in the file, you can choose to <b>update</b> it: its topic, list and practice progress are kept, and words you changed yourself are only updated if you tick that too. You'll see a list of what was skipped. The games show only the short meaning, without the example in brackets.</p>`,
     cards: `<p>Write addresses and places in the local language — your dorm, your university gate, a favourite restaurant. Copying the address from a map app works well.</p>
       <p>Tap a card to show it full screen in big text, ready to show a taxi driver or delivery rider. Tap again to close.</p>
       <p>To change or delete a card, tap <b>Edit</b>, then tap the card.</p>`,
@@ -4131,7 +4133,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
           b.innerHTML = '<span class="mt" dir="auto"></span>'; b.querySelector(".mt").textContent = w.text; b.querySelector(".mt").lang = tag;
           if ([...w.text].length > 6) b.querySelector(".mt").classList.add("long");   // sentences a size smaller, so one long one doesn't make every box tall
           if (game.hint && game.mode.id==="wm" && w.pron){ const s = document.createElement("small"); s.textContent = w.pron; b.appendChild(s); }
-        } else b.textContent = w[field];
+        } else b.textContent = field==="meaning" ? shortMean(w.meaning) : w[field];
         b.dataset.side = side; b.dataset.id = id;
         if (game.done.has(id)){ b.classList.add("ok"); b.disabled = true; }
         else if (game.flash && game.flash[side]===id) b.classList.add("bad");
@@ -4177,6 +4179,9 @@ button.dfield{padding:0 12px;color:var(--ink)}
   const plainP = s=> String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   // the English tiles: first meaning only ("A / B"), without notes in brackets
   const cleanMeaning = s=> String(s||"").split(" / ")[0].replace(/\s*\([^)]*\)/g, "").trim();
+  // games show the meaning without its explanation or example in brackets ("Because (因为下雨…)" → "Because");
+  // the full meaning stays in the list and the big view
+  const shortMean = s=> String(s||"").replace(/\s*[(（][^)）]*[)）]/g, "").trim() || String(s||"");
   const meaningWords = w=> cleanMeaning(w.meaning).split(/\s+/).map(trimP).filter(Boolean);
   // how many characters one pinyin word stands for: one per syllable, plus 儿 for an -r ending (nàr 那儿, yìdiǎnr 一点儿)
   function sylCount(p){
@@ -4309,7 +4314,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     if (game.type==="build"){
       ask.textContent = "Translate this sentence";
       if (r.en){ prompt.appendChild(zh(w.text)); if (game.hint && w.pron) prompt.appendChild(sm(w.pron)); }
-      else { const m = el("div", "en"); m.textContent = w.meaning; prompt.appendChild(m); }
+      else { const m = el("div", "en"); m.textContent = shortMean(w.meaning); prompt.appendChild(m); }
       const line = el("div", "sgline"); line.setAttribute("aria-label", "Your answer");
       r.picked.forEach(k=>{ const b = tile(r.bank[k], !r.en && game.hint); b.setAttribute("aria-label", "Remove "+r.bank[k].t); b.onclick = ()=>{ r.picked = r.picked.filter(x=>x!==k); renderGame(); }; line.appendChild(b); });
       if (!r.picked.length){ const h = el("span", "sghint"); h.textContent = "Tap the tiles below in the right order"; line.appendChild(h); }
@@ -4333,7 +4338,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
         const pc = tk.every(x=>x.p) ? gapParts(w.pron, tk.map(x=>x.p), r.gi) : null;
         if (pc) prompt.appendChild(sm(pc[0]+"____"+pc[1]));
       }
-      const m = el("div", "en"); m.textContent = w.meaning; prompt.appendChild(m);
+      const m = el("div", "en"); m.textContent = shortMean(w.meaning); prompt.appendChild(m);
       const opts = el("div", "sgbank");
       r.opts.forEach((x,i)=>{ const b = tile(x, false); b.setAttribute("aria-pressed", r.pick===i); b.onclick = ()=>{ r.pick = r.pick===i ? null : i; renderGame(); }; opts.appendChild(b); });
       body.appendChild(opts);
@@ -4346,7 +4351,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     } else {
       const fb = el("div", "sgfeed "+r.result); fb.setAttribute("role","status");
       const h = el("b"); h.textContent = r.result==="ok" ? "✓ Correct!" : "✗ Not quite. The answer is:"; fb.appendChild(h);
-      if (game.type==="build" && r.en){ const a = el("div", "en"); a.textContent = w.meaning; fb.appendChild(a); }
+      if (game.type==="build" && r.en){ const a = el("div", "en"); a.textContent = shortMean(w.meaning); fb.appendChild(a); }
       else { if (w.pron) fb.appendChild(sm(w.pron)); fb.appendChild(zh(w.text)); }   // the meaning is already above
       const c = el("button", "btn-yes"); c.id = "sgNext"; c.textContent = "Continue";
       c.onclick = ()=>{ nextRound(); if (!game.round){ game.end = Date.now(); recordGame(); } renderGame(); };
@@ -4732,7 +4737,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     });
     const card = el("div", "sgprompt wcard");
     if (w.pron){ const p = el("div", "wpin"); p.textContent = w.pron; card.appendChild(p); }
-    const m = el("div", "en"); m.textContent = w.meaning; card.appendChild(m);
+    const m = el("div", "en"); m.textContent = shortMean(w.meaning); card.appendChild(m);
     const sw = state.write[w.id] || {}, t = el("small");
     t.textContent = topicOf(w)+(sw.learning ? " · ✏️ Learning"+(sw.n ? " · right "+cnt(sw.run||0,"time","times")+" in a row" : " · first try")
       : sw.n ? " · written "+cnt(sw.n,"time","times") : " · first review"); card.appendChild(t);
@@ -4857,7 +4862,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     const ask = el("p", "sgask"); ask.textContent = "Which one is it?";
     const card = el("div", "sgprompt wcard");
     if (r.w.pron){ const p = el("div", "wpin"); p.textContent = r.w.pron; card.appendChild(p); }
-    const m = el("div", "en"); m.textContent = r.w.meaning; card.appendChild(m);
+    const m = el("div", "en"); m.textContent = shortMean(r.w.meaning); card.appendChild(m);
     const grid = el("div", "pickgrid");
     r.opts.forEach((x, i)=>{
       const b = el("button", "pickopt"); b.lang = tag; b.textContent = x.text; if ([...x.text].length > 4) b.classList.add("long");
@@ -4877,7 +4882,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       const fb = el("div", "sgfeed "+(ok ? "ok" : "bad")); fb.setAttribute("role","status");
       const h = el("b"); h.textContent = ok ? "✓ Correct!" : "✗ Not quite. It’s:"; fb.appendChild(h);
       const z = el("div", "zh"); z.lang = tag; z.textContent = r.w.text; fb.appendChild(z);
-      if (!ok) fb.appendChild(Object.assign(el("small"), {textContent:"You picked "+chosen.text+(chosen.pron ? " ("+chosen.pron+")" : "")+" — “"+chosen.meaning+"”."}));
+      if (!ok) fb.appendChild(Object.assign(el("small"), {textContent:"You picked "+chosen.text+(chosen.pron ? " ("+chosen.pron+")" : "")+" — “"+shortMean(chosen.meaning)+"”."}));
       const c = el("button", "btn-yes"); c.id = "pickNext"; c.textContent = "Continue";
       c.onclick = ()=>{ pickNext(); if (!game.round){ game.end = Date.now(); recordDay(game.total, game.wrong, game.end-game.start); } renderGame(); };
       const foot = el("div", "sgfoot"); foot.append(fb, c); body.appendChild(foot);
@@ -5057,6 +5062,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       n.lang = editing && editing.lang ? editing.lang : L.id;
       const same = langWords().find(x=>x.id!==n.id && sameWord(x.text, n.text));
       if (same){ $("wfErr").textContent = "“"+same.text+"” is already saved in "+topicOf(same)+" ("+same.meaning+"). Edit that one instead."; $("wfText").focus(); return; }
+      if (editing && ["pron","meaning","note"].some(k=>(editing[k]||"")!==n[k])) n.own = 1;   // changed by hand: a word list file won't overwrite it unless asked
       if (editing) Object.assign(editing, n); else state.words.push(n);
       state.hiddenTopics = state.hiddenTopics.filter(t=>t!==n.topic);
       lastTopic = n.topic; formOpen.word = null; save(); render();
@@ -5065,9 +5071,11 @@ button.dfield{padding:0 12px;color:var(--ink)}
   }
 
   // ----- Words to and from a file: keep a copy, or share a word list with friends -----
-  // Adding from a file never changes or deletes saved words: words already saved (same text, same language) are skipped
-  // and listed in a report afterwards. A full app backup file works too (its words are read).
-  let wordImport = null;   // {phase:"preview"|"done", fileName, add:[], skipped:[{text, meaning, why}], added}
+  // Adding from a file never deletes saved words. Words already saved (same text, same language) are skipped, unless the file
+  // has a different pronunciation, meaning or note: then the preview offers to update them (on by default), keeping their
+  // topic, type and practice progress. Words the student changed by hand (w.own) are only updated if they also tick that.
+  // A full app backup file works too (its words are read).
+  let wordImport = null;   // {phase, fileName, add:[], upd:[{id, text, from, to, own}], doUpd, doOwn, skipped:[{text, meaning, why}], added, updated}
   function downloadWords(){
     const L = wordLang(), words = langWords();
     if (!words.length) return;
@@ -5089,17 +5097,24 @@ button.dfield{padding:0 12px;color:var(--ink)}
     if (!raw){ $("wordFileErr").textContent = "That file doesn't have words from this app. Use a file made with Download words (or Download backup)."; renderWordImport(); return; }
     const known = id=> LANGS.some(l=>l.id===id), fallback = known(fileLang) ? fileLang : wordLang().id;
     const str = (x, n)=> String(x==null ? "" : x).trim().slice(0, n);
-    const add = [], skipped = [];
+    const add = [], skipped = [], upd = [];
     raw.forEach(r=>{
       r = r || {};
       const w = {lang: known(r.lang) ? r.lang : fallback, text:str(r.text,150), pron:str(r.pron,150), meaning:str(r.meaning,150), topic:str(r.topic,30)||"Other", note:str(r.note,150)};
       w.kind = r.kind==="word" || r.kind==="sentence" ? r.kind : guessKind(w.text);
+      const old = w.text && w.meaning && state.words.find(x=>(x.lang||fallback)===w.lang && sameWord(x.text, w.text));
+      if (old){
+        // an empty field in the file never wipes what's saved
+        const to = {}; ["pron","meaning","note"].forEach(k=>{ if (w[k] && w[k]!==(old[k]||"")) to[k] = w[k]; });
+        if (Object.keys(to).length && !upd.some(u=>u.id===old.id)){
+          upd.push({id:old.id, text:old.text, from:{pron:old.pron||"", meaning:old.meaning, note:old.note||""}, to, own:!!old.own}); return; }
+      }
       const why = !w.text || !w.meaning ? "missing word or meaning"
-        : state.words.some(x=>(x.lang||fallback)===w.lang && sameWord(x.text, w.text)) ? "already saved"
+        : old ? "already saved"
         : add.some(x=>x.lang===w.lang && sameWord(x.text, w.text)) ? "twice in the file" : "";
       if (why) skipped.push({text:w.text||"(no word)", meaning:w.meaning, why}); else add.push(w);
     });
-    wordImport = {phase:"preview", fileName:f.name, add, skipped};
+    wordImport = {phase:"preview", fileName:f.name, add, skipped, upd, doUpd:true, doOwn:false};
     renderWordImport();
     $("wordImport").scrollIntoView({block:"nearest"});
   }
@@ -5111,24 +5126,53 @@ button.dfield{padding:0 12px;color:var(--ink)}
     const langs = [...new Set(wi.add.map(w=>w.lang))];
     const inLangs = langs.length ? " to "+langs.map(langName).join(", ") : "";
     if (wi.phase==="preview"){
-      cb.innerHTML = '<h3></h3><p></p><p></p><div class="btns"><button class="btn-yes" id="wiYes"></button><button class="secondary" id="wiNo">Cancel</button></div>';
+      const upd = wi.upd||[], ownN = upd.filter(u=>u.own).length;
+      const chosen = ()=> wi.doUpd ? upd.filter(u=>!u.own || wi.doOwn) : [];
+      cb.innerHTML = '<h3></h3><p></p><div id="wiUpd"></div><p></p><div class="btns"><button class="btn-yes" id="wiYes"></button><button class="secondary" id="wiNo">Cancel</button></div>';
       cb.querySelector("h3").textContent = "Add words from “"+wi.fileName+"”?";
       const ps = cb.querySelectorAll("p");
-      ps[0].textContent = wi.add.length ? cnt(wi.add.length,"new word","new words")+" will be added"+inLangs+". Words you already have are not changed." : "There's nothing new to add.";
-      ps[1].textContent = wi.skipped.length ? cnt(wi.skipped.length,"word","words")+" will be skipped — you'll see which ones after." : "";
-      const yes = cb.querySelector("#wiYes"); yes.textContent = wi.add.length ? "Add "+cnt(wi.add.length,"word","words") : "Add words"; yes.disabled = !wi.add.length;
+      ps[0].textContent = wi.add.length ? cnt(wi.add.length,"new word","new words")+" will be added"+inLangs+"." : "There are no new words to add.";
+      ps[1].textContent = wi.skipped.length ? cnt(wi.skipped.length,"word","words")+" will be skipped (already saved the same, or incomplete) — you'll see which ones after." : "";
+      const yes = cb.querySelector("#wiYes");
+      const paintYes = ()=>{ const a = wi.add.length, u = chosen().length;
+        yes.textContent = a && u ? "Add "+a+" · update "+u : u ? "Update "+cnt(u,"word","words") : a ? "Add "+cnt(a,"word","words") : "Add words";
+        yes.disabled = !a && !u; };
+      if (upd.length){
+        const box = cb.querySelector("#wiUpd");
+        const mk = (id, on, title, detail, change)=>{ const l = document.createElement("label"); l.className = "check";
+          l.innerHTML = '<input type="checkbox"><span><b></b><small></small></span>';
+          const i = l.querySelector("input"); i.id = id; i.checked = on; i.onchange = ()=>change(i.checked);
+          l.querySelector("b").textContent = title; l.querySelector("small").textContent = detail; box.appendChild(l); return l; };
+        const plain = upd.length - ownN;
+        mk("wiDoUpd", wi.doUpd, "Update "+cnt(upd.length,"word","words")+" I already have",
+          "The file has a new meaning, "+(wordLang().pron ? wordLang().pron.toLowerCase()+" " : "")+"or note for them. Their topic, Learning / Learned list and practice progress are kept.",
+          v=>{ wi.doUpd = v; if (own) own.hidden = !v; paintYes(); });
+        const own = ownN ? mk("wiDoOwn", wi.doOwn, "Also update "+cnt(ownN,"word","words")+" I changed myself",
+          "Leave this off to keep your own meaning"+(plain ? "; the other "+plain+" are still updated." : "."), v=>{ wi.doOwn = v; paintYes(); }) : null;
+        if (own) own.hidden = !wi.doUpd;
+        const det = document.createElement("details"); det.className = "updlist";
+        det.innerHTML = '<summary>See what changes</summary><ul class="skiplist" id="wiUpdList"></ul>';
+        upd.forEach(u=>{ const li = document.createElement("li"); li.innerHTML = '<b dir="auto"></b><span></span>';
+          li.querySelector("b").textContent = u.text+" — "+(u.to.meaning||u.from.meaning)+(u.to.pron ? " · "+u.to.pron : "");
+          li.querySelector("span").textContent = u.own ? "changed by you" : u.to.meaning ? "new meaning" : u.to.pron ? "new "+(wordLang().pron||"pronunciation").toLowerCase() : "new note";
+          det.querySelector("ul").appendChild(li); });
+        box.appendChild(det);
+      }
+      paintYes();
       yes.onclick = ()=>{
-        const now = Date.now();
+        const now = Date.now(), use = chosen(), ids = new Set(use.map(u=>u.id));
         wi.add.forEach((w,i)=>state.words.push(Object.assign({id:uid(), t:now - i}, w)));   // keep the file's order, newest first
-        wi.phase = "done"; wi.added = wi.add.length;
+        use.forEach(u=>{ const w = state.words.find(x=>x.id===u.id); if (w){ Object.assign(w, u.to); delete w.own; } });
+        upd.filter(u=>!ids.has(u.id)).forEach(u=>wi.skipped.push({text:u.text, meaning:u.from.meaning, why: u.own && wi.doUpd ? "you changed it, kept yours" : "already saved, not updated"}));
+        wi.phase = "done"; wi.added = wi.add.length; wi.updated = use.length;
         save(); render();
-        toast("ok", "Added "+cnt(wi.added,"word","words")+(wi.skipped.length ? ", skipped "+wi.skipped.length+"." : "."));
+        toast("ok", [wi.added ? "Added "+cnt(wi.added,"word","words") : "", wi.updated ? "updated "+cnt(wi.updated,"word","words") : ""].filter(Boolean).join(", ").replace(/^u/,"U")+(wi.skipped.length ? ", skipped "+wi.skipped.length+"." : "."));
       };
       cb.querySelector("#wiNo").onclick = ()=>{ wordImport = null; renderWordImport(); };
       if (!wi.add.length) appendSkipList(cb, wi.skipped);
     } else {
       cb.innerHTML = '<h3></h3><p></p><div class="btns"><button class="secondary" id="wiClose">Close</button></div>';
-      cb.querySelector("h3").textContent = wi.added ? "Added "+cnt(wi.added,"word","words")+inLangs : "No words added";
+      cb.querySelector("h3").textContent = wi.added || wi.updated ? [wi.added ? "Added "+cnt(wi.added,"word","words")+inLangs : "", wi.updated ? "updated "+cnt(wi.updated,"word","words") : ""].filter(Boolean).join(" · ").replace(/^u/,"U") : "No words added";
       const other = langs.filter(id=>id!==wordLang().id);
       cb.querySelector("p").textContent = (other.length ? "Some are in "+other.map(langName).join(", ")+" — tap Change to see them. " : "")+
         (wi.skipped.length ? "Skipped "+cnt(wi.skipped.length,"word","words")+":" : "Nothing was skipped.");
