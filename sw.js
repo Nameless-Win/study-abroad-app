@@ -2,7 +2,7 @@
 // Pages are served from that copy straight away, and a fresh copy is fetched in the background,
 // so an update shows the next time the app is opened. Bump VERSION when files are added or removed
 // or when this file's logic changes.
-const VERSION = "v6";   // v5: always ask the server for a fresh copy (GitHub Pages lets browsers reuse files for 10 min); v6: + stroke checker library
+const VERSION = "v7";   // v5: always ask the server for a fresh copy (GitHub Pages lets browsers reuse files for 10 min); v6: + stroke checker library; v7: install/ page and video skip the worker
 const CACHE = "study-abroad-" + VERSION;
 const FILES = ["./", "./index.html", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png",
@@ -23,6 +23,7 @@ self.addEventListener("fetch", e=>{
   const req = e.request, url = new URL(req.url);
   if (req.method!=="GET" || url.origin!==location.origin) return;   // only the site's own files
   if (url.searchParams.has("update-check")) return;                 // "Check for updates" goes straight to the server
+  if (url.pathname.includes("/install/")) return;                   // the install video streams from the server (not kept on the phone; Safari needs real range requests)
   e.respondWith(caches.open(CACHE).then(async cache=>{
     // "no-cache" makes the browser ask the server whether the file changed (a tiny request when it hasn't),
     // instead of reusing its own copy for up to 10 minutes, which made updates arrive late

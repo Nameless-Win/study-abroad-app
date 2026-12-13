@@ -786,6 +786,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       <div class="titlewrap"><span style="font-weight:600">App version</span><button class="help" data-help="update" aria-label="How do updates work?">?</button></div>
       <div data-helpbox="update"></div>
       <p class="note" style="margin-top:4px" id="verLine"></p>
+      <p class="note" style="margin-top:4px"><a class="link" id="installLink" href="install/" target="_blank" rel="noopener">How to install it on your phone (video) ↗</a></p>
       <div class="pbtns" style="margin-top:10px"><button class="secondary" id="updCheck">Check for updates</button><button class="btn-yes" id="updNow" hidden>Update now</button></div>
       <p class="note" id="updMsg" aria-live="polite"></p>
     </div>
@@ -1081,7 +1082,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 <script>
 (function(){
   // Bump on every publish (date + a letter for several in one day). "Check for updates" compares it with the website's copy.
-  const APP_VERSION = "2026-12-13d";
+  const APP_VERSION = "2026-12-13e";
   // Approximate starting rates (units per 1 US dollar). Students should replace them with real rates.
   const DEF = {USD:1, CNY:7.1, THB:33.6, JPY:150, KRW:1380, TWD:31, HKD:7.8, SGD:1.3, MYR:4.3, VND:25500, IDR:16000, PHP:57, INR:85, LAK:21500, KHR:4000, MMK:2100,
     AUD:1.5, NZD:1.7, CAD:1.38, GBP:0.76, EUR:0.88, CHF:0.82, SEK:9.6, NOK:10.3, DKK:6.6, CZK:21.5, PLN:3.7, HUF:350, RUB:85, TRY:40, AED:3.67, MXN:18.5, BRL:5.5};
@@ -3010,8 +3011,20 @@ button.dfield{padding:0 12px;color:var(--ink)}
     for (let k = today && today.games ? 0 : 1; k < 400 && days[dayISO(k)] && days[dayISO(k)].games; k++) n++;
     return {n, today: !!(today && today.games)};
   }
+  // opened in a browser (not from the home screen): offer the install video, until "Not now"
+  function installCard(box){
+    const standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone===true;
+    let hidden = false; try{ hidden = localStorage.getItem("cn-install-hidden")==="1"; }catch(e){}
+    if (standalone || hidden || !/^https?:$/.test(location.protocol)) return;
+    const c = document.createElement("div"); c.className = "card"; c.id = "hInstall";
+    c.innerHTML = '<div class="hhead"><h2>Put the app on your home screen</h2></div><p class="hmuted">It opens like a real app and works offline. A short video shows how, for Android and iPhone.</p>'+
+      '<div class="btns" style="margin-top:10px"><a class="btn-yes" href="install/" style="text-decoration:none">Show me how</a><button class="link" id="hInstallNo" style="margin-left:14px">Not now</button></div>';
+    c.querySelector("#hInstallNo").onclick = ()=>{ try{ localStorage.setItem("cn-install-hidden","1"); }catch(e){} c.remove(); };
+    box.appendChild(c);
+  }
   function renderHome(){
     const box = $("homeBox"); box.innerHTML = "";
+    installCard(box);
     const t = todayISO(), hm = nowHM(), d = new Date();
     // Today: the class on now or next
     { const b = homeCard(box, "hToday", "Today", "classes", d.toLocaleDateString("en-US",{weekday:"long", day:"numeric", month:"short"}));
