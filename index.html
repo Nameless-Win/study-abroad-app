@@ -1022,7 +1022,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 <script>
 (function(){
   // Bump on every publish (date + a letter for several in one day). "Check for updates" compares it with the website's copy.
-  const APP_VERSION = "2026-11-28a";
+  const APP_VERSION = "2026-12-13a";
   // Approximate starting rates (units per 1 US dollar). Students should replace them with real rates.
   const DEF = {USD:1, CNY:7.1, THB:33.6, JPY:150, KRW:1380, TWD:31, HKD:7.8, SGD:1.3, MYR:4.3, VND:25500, IDR:16000, PHP:57, INR:85, LAK:21500, KHR:4000, MMK:2100,
     AUD:1.5, NZD:1.7, CAD:1.38, GBP:0.76, EUR:0.88, CHF:0.82, SEK:9.6, NOK:10.3, DKK:6.6, CZK:21.5, PLN:3.7, HUF:350, RUB:85, TRY:40, AED:3.67, MXN:18.5, BRL:5.5};
@@ -4519,7 +4519,11 @@ button.dfield{padding:0 12px;color:var(--ink)}
           const st = document.createElement("small"); st.className = "wst";
           st.textContent = topicOf(w)+" · "+(set==="learning" ? (s.n ? "right "+cnt(s.run||0,"time","times")+" in a row" : "not written yet") : when(s.due)+(s.n ? " · written "+cnt(s.n,"time","times") : ""));
           cm.appendChild(st);
-          r.onclick = ()=>{ close(); showWordBig(w); };
+          // the list waits behind the big view and comes back (same list, search and scroll) when it closes (owner's request)
+          r.onclick = ()=>{ const sc = [...host.querySelectorAll(".charsheet,.ssbody")].map(e=>e.scrollTop);
+            host.hidden = true;
+            showWordBig(w, ()=>{ if (!host.isConnected) return; host.hidden = false; paint();
+              host.querySelectorAll(".charsheet,.ssbody").forEach((e,i)=>{ e.scrollTop = sc[i]||0; }); }); };
           list.appendChild(r); }); };
       fill();
       if (ws.length){ const go = document.createElement("button"); go.className = "btn-yes"; go.id = "wlPlay"; go.textContent = "▶ Practise "+WSET[set];
@@ -4578,7 +4582,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     host.querySelector("[data-x]").focus();
   }
 
-  function showWordBig(w){
+  function showWordBig(w, onClose){
     const h = $("bigHost"); h.innerHTML = "";
     const d = document.createElement("div"); d.className = "bigshow"+([...w.text].length<=6 ? " short" : ""); d.setAttribute("role","dialog"); d.setAttribute("aria-label", w.meaning);
     d.innerHTML = '<div class="lt" dir="auto"></div><div class="pr"></div><div class="en"></div><div class="nt" dir="auto"></div><div class="bigacts"></div><div class="hint">Tap anywhere to close</div>';
@@ -4612,10 +4616,10 @@ button.dfield{padding:0 12px;color:var(--ink)}
       const n = langWords().filter(x=>x.id!==w.id && x.text.includes(c)).length; if (!n) return;
       const b = document.createElement("button"); b.className = "bigch"; b.lang = wordLang().tag; b.textContent = c+" · "+n+" more";
       b.setAttribute("aria-label", "Your other words with "+c);
-      b.onclick = ev=>{ ev.stopPropagation(); h.innerHTML = ""; showChars(c); };
+      b.onclick = ev=>{ ev.stopPropagation(); h.innerHTML = ""; const old = $("charSheet"); if (old) old.remove(); showChars(c); };
       acts.appendChild(b);
     });
-    d.onclick = ()=>{ h.innerHTML = ""; renderWords(); };
+    d.onclick = ()=>{ h.innerHTML = ""; renderWords(); if (onClose) onClose(); };
     h.appendChild(d);
   }
   function renderWordForm(){
