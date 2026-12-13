@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-12-09T04:04:01+00:00",
+ "exportedAt": "2026-12-13T08:20:19+00:00",
  "words": [
   {
    "lang": "zh",
@@ -1696,6 +1696,15 @@
    "meaning": "Pain / to ache",
    "topic": "Body",
    "note": "เจ็บ, ปวด"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "身体",
+   "pron": "shēntǐ",
+   "meaning": "Body / health (身体很好 = in good health)",
+   "topic": "Body",
+   "note": "ร่างกาย, สุขภาพ (身体很好 = สุขภาพดี)"
   },
   {
    "lang": "zh",
@@ -3509,6 +3518,15 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "比",
+   "pron": "bǐ",
+   "meaning": "Than / compared with (我比他高 = I'm taller than him)",
+   "topic": "Little words",
+   "note": "กว่า, เมื่อเทียบกับ (我比他高 = ฉันสูงกว่าเขา)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "休息",
    "pron": "xiūxi",
    "meaning": "Rest",
@@ -4202,6 +4220,24 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "跳舞",
+   "pron": "tiàowǔ",
+   "meaning": "To dance (我喜欢跳舞 = I like dancing)",
+   "topic": "Actions",
+   "note": "เต้นรำ (我喜欢跳舞 = ฉันชอบเต้นรำ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "唱歌",
+   "pron": "chànggē",
+   "meaning": "To sing (她唱歌很好听 = she sings well)",
+   "topic": "Actions",
+   "note": "ร้องเพลง (她唱歌很好听 = เธอร้องเพลงเพราะ)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "漂亮",
    "pron": "piàoliang",
    "meaning": "Beautiful / pretty",
@@ -4774,6 +4810,15 @@
    "meaning": "There",
    "topic": "Directions",
    "note": "ที่นั่น"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "离",
+   "pron": "lí",
+   "meaning": "Away from / distance (学校离这儿很近 = the school is close to here)",
+   "topic": "Directions",
+   "note": "ห่างจาก (学校离这儿很近 = โรงเรียนอยู่ใกล้ที่นี่)"
   },
   {
    "lang": "zh",

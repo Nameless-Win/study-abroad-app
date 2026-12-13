@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-11-28T09:02:13+00:00",
+ "exportedAt": "2026-12-13T08:20:19+00:00",
  "words": [
   {
    "lang": "zh",
@@ -2267,24 +2267,6 @@
   {
    "lang": "zh",
    "kind": "word",
-   "text": "唱歌",
-   "pron": "chànggē",
-   "meaning": "Sing",
-   "topic": "Hobbies",
-   "note": "ร้องเพลง"
-  },
-  {
-   "lang": "zh",
-   "kind": "word",
-   "text": "跳舞",
-   "pron": "tiàowǔ",
-   "meaning": "Dance",
-   "topic": "Hobbies",
-   "note": "เต้นรำ"
-  },
-  {
-   "lang": "zh",
-   "kind": "word",
    "text": "画画",
    "pron": "huàhuà",
    "meaning": "Draw / paint",
@@ -2362,6 +2344,24 @@
    "meaning": "Spring Festival",
    "topic": "Hobbies",
    "note": "ตรุษจีน"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "钓鱼",
+   "pron": "diàoyú",
+   "meaning": "Go fishing",
+   "topic": "Hobbies",
+   "note": "ตกปลา"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "弹钢琴",
+   "pron": "tán gāngqín",
+   "meaning": "Play the piano",
+   "topic": "Hobbies",
+   "note": "เล่นเปียโน"
   },
   {
    "lang": "zh",
