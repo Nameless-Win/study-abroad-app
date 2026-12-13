@@ -273,6 +273,40 @@ input[readonly]{opacity:.85}
 @media (max-width:420px){ .tile .v{font-size:1.15rem} }
 
 /* Bottom navigation */
+/* Home (owner's request): short cards, each opens its page */
+.hcard{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);border:0;cursor:pointer}
+.hcard .hhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.hcard .hhead small{color:var(--muted);font-size:.82rem;font-weight:600;margin-left:auto}
+.hcard .hgo{color:var(--muted);font-size:1.4rem;line-height:1}
+.hline{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:.95rem}
+.hline .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hline .s{flex:none;color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
+.hdot{width:10px;height:10px;border-radius:50%;flex:none}
+.hbig{font-size:1.45rem;font-weight:700;font-variant-numeric:tabular-nums}
+.hbig.ok{color:var(--ok-text)} .hbig.warn{color:var(--warn-text)} .hbig.bad{color:var(--bad-text)}
+.hbar{height:8px;border-radius:4px;background:var(--field);overflow:hidden;margin:6px 0 6px}
+.hbar i{display:block;height:100%;border-radius:4px}
+.hmuted{color:var(--muted);font-size:.9rem;margin:2px 0}
+.hcard .pill2{flex:none}
+/* More: Supplies, Documents, Help */
+.morebtn{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--field);color:var(--ink);font:inherit;cursor:pointer;margin-top:10px;position:relative}
+.morebtn svg{width:28px;height:28px;flex:none}
+.morebtn span{flex:1;min-width:0}
+.morebtn b{display:block;font-size:1.05rem}
+.morebtn small{display:block;color:var(--muted);font-size:.85rem}
+.morebtn .badge2{flex:none;min-width:22px;height:22px;border-radius:11px;background:var(--bad);color:#fff;font-size:.75rem;font-weight:700;display:grid;place-items:center;padding:0 6px}
+.backmore{display:inline-flex;align-items:center;gap:4px;margin:0 0 12px;font-size:.95rem}
+/* Supplies */
+.suprow{cursor:default;align-items:flex-start}
+.suprow .main div{white-space:normal}
+.supctl{display:flex;align-items:center;gap:4px;flex:none;align-self:center}
+.supctl button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--field);color:var(--ink);font-size:1.25rem;font-weight:600;cursor:pointer;line-height:1}
+.supctl b{min-width:30px;text-align:center;font-variant-numeric:tabular-nums;font-size:1.05rem}
+.lvlseg{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
+.lvlseg button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;color:var(--ink)}
+.lvlseg button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.supacts{display:flex;align-items:center;gap:12px;margin-top:6px;flex-wrap:wrap}
+.supacts .link{font-size:.86rem}
 .bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
 .bottomnav .in{display:flex;width:100%;max-width:560px}
 .bottomnav button{position:relative;flex:1;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;border-radius:12px;color:var(--muted);font-size:.74rem;font-weight:600;cursor:pointer;min-height:52px}
@@ -872,6 +906,29 @@ button.dfield{padding:0 12px;color:var(--ink)}
 
   <div id="alerts"></div>
 
+  <!-- ===== Home: a short summary of everything (owner's request) ===== -->
+  <section id="pgHome" class="pg" hidden><div id="homeBox"></div></section>
+
+  <!-- ===== More: Supplies, Documents, Help ===== -->
+  <section id="pgMore" class="pg" hidden>
+    <div class="card"><div class="head" style="margin-bottom:2px"><h2>More</h2></div><div id="moreBox"></div></div>
+  </section>
+
+  <!-- ===== Supplies: things at home that run out ===== -->
+  <section id="pgSupplies" class="pg" hidden>
+    <button class="link backmore" data-backmore>‹ More</button>
+    <div class="card" id="shopCard" hidden>
+      <div class="head"><h2>Shopping list</h2><span class="sectionnote" id="shopCount" style="margin:0"></span></div>
+      <div id="shopList"></div>
+    </div>
+    <div class="card">
+      <div class="head"><div class="titlewrap"><h2>Supplies</h2><button class="help" data-help="supplies" aria-label="How do supplies work?">?</button></div><div class="headbtns"><button class="secondary editbtn" id="supEdit" style="padding:7px 14px">Edit</button><button class="link" id="supNew">+ Add</button></div></div>
+      <div data-helpbox="supplies"></div>
+      <div id="supForm"></div>
+      <div id="supList"></div>
+    </div>
+  </section>
+
   <!-- ===== Classes ===== -->
   <section id="pgClasses" class="pg" hidden>
     <div class="card">
@@ -937,6 +994,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 
   <!-- ===== Documents ===== -->
   <section id="pgDocs" class="pg" hidden>
+    <button class="link backmore" data-backmore>‹ More</button>
     <div class="card">
       <div class="head"><div class="titlewrap"><h2>Documents</h2><button class="help" data-help="docs" aria-label="How do document reminders work?">?</button></div><div class="headbtns"><button class="secondary editbtn" id="docEdit" style="padding:7px 14px">Edit</button><button class="link" id="docNew">+ Add</button></div></div>
       <div data-helpbox="docs"></div>
@@ -947,6 +1005,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 
   <!-- ===== Help ===== -->
   <section id="pgHelp" class="pg" hidden>
+    <button class="link backmore" data-backmore>‹ More</button>
     <div class="card">
       <div class="head"><div class="titlewrap"><h2>Show the driver</h2><button class="help" data-help="cards" aria-label="How do driver cards work?">?</button></div><div class="headbtns"><button class="secondary editbtn" id="cardEdit" style="padding:7px 14px">Edit</button><button class="link" id="cardNew">+ Add</button></div></div>
       <div data-helpbox="cards"></div>
@@ -1009,11 +1068,11 @@ button.dfield{padding:0 12px;color:var(--ink)}
 </div>
 <div id="toastHost" aria-live="assertive"></div>
 <nav class="bottomnav" aria-label="Main"><div class="in">
+  <button data-tab="home"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v9.5a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9"/><path d="M10 20.5v-6h4v6"/></svg></span>Home</button>
   <button data-tab="money"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/><path d="M6 6V5a2 2 0 0 1 2-2h8"/></svg></span>Money</button>
   <button data-tab="classes"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M7.5 13.5h3M13.5 13.5h3M7.5 17h3"/></svg></span>Classes<span class="badge" id="bdgClasses" hidden></span></button>
   <button data-tab="words"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6l-4.5 4v-4H7a3 3 0 0 1-3-3z"/><path d="M9 13l3-7 3 7M10.1 10.6h3.8"/></svg></span>Words</button>
-  <button data-tab="docs"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H7a2.5 2.5 0 0 0-2.5 2.5v14A2.5 2.5 0 0 0 7 21.5h10a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg></span>Documents<span class="badge" id="bdgDocs" hidden></span></button>
-  <button data-tab="help"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4"/><path d="M5.3 5.3l3.9 3.9M14.8 14.8l3.9 3.9M18.7 5.3l-3.9 3.9M9.2 14.8l-3.9 3.9"/></svg></span>Help</button>
+  <button data-tab="more"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>More<span class="badge" id="bdgMore" hidden></span></button>
 </div></nav>
 <div id="bigHost"></div>
 <button class="fab" id="calcBtn" aria-label="Open calculator" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="2.5" width="15" height="19" rx="3"/><rect x="7.5" y="5.5" width="9" height="4" rx="1"/><path d="M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></button>
@@ -1022,7 +1081,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 <script>
 (function(){
   // Bump on every publish (date + a letter for several in one day). "Check for updates" compares it with the website's copy.
-  const APP_VERSION = "2026-12-13b";
+  const APP_VERSION = "2026-12-13c";
   // Approximate starting rates (units per 1 US dollar). Students should replace them with real rates.
   const DEF = {USD:1, CNY:7.1, THB:33.6, JPY:150, KRW:1380, TWD:31, HKD:7.8, SGD:1.3, MYR:4.3, VND:25500, IDR:16000, PHP:57, INR:85, LAK:21500, KHR:4000, MMK:2100,
     AUD:1.5, NZD:1.7, CAD:1.38, GBP:0.76, EUR:0.88, CHF:0.82, SEK:9.6, NOK:10.3, DKK:6.6, CZK:21.5, PLN:3.7, HUF:350, RUB:85, TRY:40, AED:3.67, MXN:18.5, BRL:5.5};
@@ -1061,9 +1120,9 @@ button.dfield{padding:0 12px;color:var(--ink)}
   const catById = Object.fromEntries(CATS.map(c=>[c.id,c]));
 
   // rateLog: [{from:"YYYY-MM-DD", CNY, THB}] (per 1 USD), sorted by from
-  function blankState(){ return { rateLog:[{from:"2000-01-01", CNY:7.10, THB:33.6}], expenses:[], view:"CNY", lastCur:"CNY", budgets:{}, theme:"auto", dailyLimit:null, recurring:[], country:null, local:"CNY", home:"THB", showUSD:true, classes:[], breaks:[], tasks:[], docs:[], cards:[], contacts:[], words:[], wordLang:null, wordStats:{days:{}, miss:{}}, hiddenTopics:[], write:{}, writeAll:null, writeMode:"free", iou:[], alertsHiddenOn:null }; }
+  function blankState(){ return { rateLog:[{from:"2000-01-01", CNY:7.10, THB:33.6}], expenses:[], view:"CNY", lastCur:"CNY", budgets:{}, theme:"auto", dailyLimit:null, recurring:[], country:null, local:"CNY", home:"THB", showUSD:true, classes:[], breaks:[], tasks:[], docs:[], cards:[], contacts:[], words:[], wordLang:null, wordStats:{days:{}, miss:{}}, hiddenTopics:[], write:{}, writeAll:null, writeMode:"free", iou:[], supplies:[], alertsHiddenOn:null }; }
   let state = blankState();
-  let mainTab = "money";
+  let mainTab = "home";   // home · money · classes · words · more (supplies, docs, help open from More)
   let page = "home", repScope = "month";
   let addMode = "single", paidBy = "me";
   let splitItems = [];
@@ -1125,6 +1184,17 @@ button.dfield{padding:0 12px;color:var(--ink)}
       <p>Enter the amount, the day of the month you pay, the month it starts and how many months it lasts — for example 12 months from January to December. Tick <b>No end date</b> if it just keeps going.</p>
       <p>On each payment day the app adds the bill to your spending by itself, using that day's exchange rate. Months that have already passed are added straight away.</p>
       <p><b>Stop</b> ends a bill early. Payments already added stay. If one month's payment is wrong, just delete it from the list — it won't come back.</p>`,
+    supplies: `<p>Keep track of things at home that run out, like rice, drinking water, eggs or soy sauce, so you know <b>before</b> they run out.</p>
+      <p>There are two kinds:</p>
+      <p><b>Count it</b> for things you can count, like eggs or water bottles. Tap <b>−</b> when you use one and <b>+</b> when you get one. You choose when to be reminded, for example at 3 or fewer.<br>
+      <b>Full · Half · Low · Out</b> for things you can’t count, like oil or rice. Tap how much is left. You’re reminded at <b>Low</b>.</p>
+      <p>Anything low or out goes on the <b>Shopping list</b> at the top, shows on Home and in <b>Needs your attention</b>. The colours: <b style="color:var(--ok-text)">green</b> enough, <b style="color:var(--warn-text)">yellow</b> running low, <b style="color:var(--bad-text)">red</b> all gone.</p>
+      <p>When you buy more, tap <b>Bought</b>. It fills the stock up again and can add the cost to your spending:</p>
+      <p><b>Just me</b>: the price is your spending.<br>
+      <b>Shared</b> with people you live with, and <b>you paid</b>: the whole price comes off your balance (that money left your pocket) and your friends’ part waits in <b>Friends owe you</b> until they pay you back.<br>
+      <b>Shared</b> and <b>a friend paid</b>: your part waits in <b>You owe friends</b> and counts when you pay them back.</p>
+      <p>Each item remembers how many people share it, so next time it’s already set. To change or delete an item, tap <b>Edit</b>, then tap it.</p>`,
+    home: ``,
     timetable: `<p>Add each class once with the days it happens, its time, room and teacher. It then repeats every week.</p>
       <p>To change anything, tap <b>Edit timetable</b>. While editing, tap a class to change or delete it, or tap <b>+ Add class</b>. Tap <b>Done</b> when you're finished — this stops accidental changes.</p>
       <p><b>Week</b> shows the whole week like a school timetable. <b>Day</b> shows one day as a list.</p>
@@ -1266,7 +1336,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
 
   // ---------- storage ----------
   let colRef = null;
-  function settings(){ return {v:2, updatedAt:state.updatedAt||0, rateLog:state.rateLog, view:state.view, lastCur:state.lastCur, budgets:state.budgets, theme:state.theme, dailyLimit:state.dailyLimit, recurring:state.recurring, classes:state.classes, breaks:state.breaks, tasks:state.tasks, docs:state.docs, cards:state.cards, contacts:state.contacts, words:state.words, wordLang:state.wordLang, wordStats:state.wordStats, hiddenTopics:state.hiddenTopics, write:state.write, writeAll:state.writeAll, writeMode:state.writeMode, iou:state.iou, alertsHiddenOn:state.alertsHiddenOn, country:state.country, local:state.local, home:state.home, showUSD:state.showUSD}; }
+  function settings(){ return {v:2, updatedAt:state.updatedAt||0, rateLog:state.rateLog, view:state.view, lastCur:state.lastCur, budgets:state.budgets, theme:state.theme, dailyLimit:state.dailyLimit, recurring:state.recurring, classes:state.classes, breaks:state.breaks, tasks:state.tasks, docs:state.docs, cards:state.cards, contacts:state.contacts, words:state.words, wordLang:state.wordLang, wordStats:state.wordStats, hiddenTopics:state.hiddenTopics, write:state.write, writeAll:state.writeAll, writeMode:state.writeMode, iou:state.iou, supplies:state.supplies, alertsHiddenOn:state.alertsHiddenOn, country:state.country, local:state.local, home:state.home, showUSD:state.showUSD}; }
   function snapshot(){ return Object.assign(settings(), {expenses:state.expenses}); }
   function monthDoc(m){ return {month:m, expenses:state.expenses.filter(e=>e.date && e.date.slice(0,7)===m)}; }
   // months: list of "YYYY-MM" whose spending changed
@@ -1355,7 +1425,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     if (["auto","light","dark"].includes(d.theme)) state.theme = d.theme;
     if (d.dailyLimit>0) state.dailyLimit = +d.dailyLimit;
     if (Array.isArray(d.recurring)) state.recurring = JSON.parse(JSON.stringify(d.recurring));
-    ["classes","breaks","tasks","docs","cards","contacts","words","iou"].forEach(k=>{ if (Array.isArray(d[k])) state[k] = JSON.parse(JSON.stringify(d[k])); });
+    ["classes","breaks","tasks","docs","cards","contacts","words","iou","supplies"].forEach(k=>{ if (Array.isArray(d[k])) state[k] = JSON.parse(JSON.stringify(d[k])); });
     if (typeof d.wordLang==="string") state.wordLang = d.wordLang;
     // words saved before each word kept its language belong to the language in use then;
     // entries saved before Words/Sentences existed are sorted by their text (they can be changed)
@@ -2855,6 +2925,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
   function attention(){
     const out = [];
     state.docs.forEach(d=>{ if (!d.expiry) return; const n=daysUntil(d.expiry); if (n<=(d.remind||30)) out.push({tab:"docs", lvl:docLevel(d), text: d.name+(n<0?" expired "+inWords(n):" expires "+inWords(n)), sort:n}); });
+    (state.supplies||[]).forEach(x=>{ const l = supLevel(x); if (l!=="ok") out.push({tab:"supplies", lvl:l, text: x.name+(l==="bad" ? " — all gone" : " — running low"), sort:3}); });
     state.tasks.forEach(t=>{ if (t.done) return; const n=daysUntil(t.due); if (n<=2) out.push({tab:"classes", lvl:"bad", text:(t.type==="exam"?"Exam: ":"")+t.title+(n<0?" — overdue":" — due "+inWords(n)), sort:n}); });
     return out.sort((a,b)=>a.sort-b.sort);
   }
@@ -2863,7 +2934,8 @@ button.dfield{padding:0 12px;color:var(--ink)}
     const setup = !state.country;
     document.querySelector(".bottomnav").hidden = setup;
     if (setup) mainTab = "money";
-    document.querySelectorAll(".bottomnav [data-tab]").forEach(b=>{ if (b.dataset.tab===mainTab) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
+    const navTab = ["supplies","docs","help"].includes(mainTab) ? "more" : mainTab;
+    document.querySelectorAll(".bottomnav [data-tab]").forEach(b=>{ if (b.dataset.tab===navTab) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
     const money = mainTab==="money";
     if (!money){
       ["monthBar"].forEach(id=>$(id).hidden = true);
@@ -2876,12 +2948,18 @@ button.dfield{padding:0 12px;color:var(--ink)}
     $("pgWords").hidden = mainTab!=="words";
     $("pgDocs").hidden = mainTab!=="docs";
     $("pgHelp").hidden = mainTab!=="help";
-    // badges
+    $("pgHome").hidden = mainTab!=="home";
+    $("pgMore").hidden = mainTab!=="more";
+    $("pgSupplies").hidden = mainTab!=="supplies";
+    // badges: Classes for deadlines; More for documents and supplies
     const att = attention();
-    const bc = att.filter(a=>a.tab==="classes").length, bd = att.filter(a=>a.tab==="docs").length;
+    const bc = att.filter(a=>a.tab==="classes").length, bm = att.filter(a=>a.tab==="docs" || a.tab==="supplies").length;
     $("bdgClasses").hidden = !bc; $("bdgClasses").textContent = bc;
-    $("bdgDocs").hidden = !bd; $("bdgDocs").textContent = bd;
+    $("bdgMore").hidden = !bm; $("bdgMore").textContent = bm;
     renderAlerts(att);
+    if (mainTab==="home") renderHome();
+    if (mainTab==="more") renderMore(att);
+    if (mainTab==="supplies") renderSupplies();
     if (mainTab==="classes"){ renderToday(); renderTimetable(); renderTasks(); renderBreaks(); }
     if (mainTab==="words") renderWords();
     if (mainTab==="docs") renderDocs();
@@ -2890,7 +2968,8 @@ button.dfield{padding:0 12px;color:var(--ink)}
 
   function renderAlerts(att){
     const box = $("alerts"); box.innerHTML = "";
-    if (!state.country || !att.length || state.alertsHiddenOn===todayISO()) return;
+    if (mainTab==="supplies") att = att.filter(a=>a.tab!=="supplies");   // already on the shopping list there
+    if (!state.country || !att.length || state.alertsHiddenOn===todayISO() || mainTab==="home") return;
     const wrap = document.createElement("div"); wrap.className = "alerts"+(att.some(a=>a.lvl==="bad")?"":" warn");
     wrap.innerHTML = '<div class="ahead"><span>Needs your attention</span><button class="link" style="font-size:.8rem">Hide for today</button></div>';
     wrap.querySelector("button").onclick = ()=>{ state.alertsHiddenOn = todayISO(); save(); render(); };
@@ -2902,6 +2981,312 @@ button.dfield{padding:0 12px;color:var(--ink)}
     });
     if (att.length>3){ const m=document.createElement("div"); m.className="sectionnote"; m.style.margin="4px 0 0"; m.textContent="and "+(att.length-3)+" more"; wrap.appendChild(m); }
     box.appendChild(wrap);
+  }
+
+
+  // ----- Home (owner's request): a short summary of everything; each card opens its page -----
+  function homeCard(box, id, title, tab, aside){
+    const c = document.createElement("button"); c.className = "card hcard"; c.id = id;
+    c.innerHTML = '<div class="hhead"><h2></h2><small></small><span class="hgo" aria-hidden="true">›</span></div><div class="hbody"></div>';
+    c.querySelector("h2").textContent = title; c.querySelector("small").textContent = aside || "";
+    c.onclick = ()=>{ goTab(tab); };
+    box.appendChild(c); return c.querySelector(".hbody");
+  }
+  // one line: optional colour dot, text, and a pill or grey text on the right
+  function hline(host, text, opts){
+    opts = opts || {};
+    const l = document.createElement("div"); l.className = "hline";
+    if (opts.dot){ const d = document.createElement("span"); d.className = "hdot"; d.style.background = opts.dot; l.appendChild(d); }
+    const t = document.createElement("span"); t.className = "t"; t.textContent = text; l.appendChild(t);
+    if (opts.pill){ const p = document.createElement("span"); p.className = "pill2 "+opts.pill[0]; p.textContent = opts.pill[1]; l.appendChild(p); }
+    if (opts.side){ const sd = document.createElement("span"); sd.className = "s"; sd.textContent = opts.side; l.appendChild(sd); }
+    host.appendChild(l); return l;
+  }
+  function hnote(host, text){ const p = document.createElement("p"); p.className = "hmuted"; p.textContent = text; host.appendChild(p); return p; }
+  function inMins(m){ return m<60 ? "in "+m+" min" : "in "+Math.floor(m/60)+" h"+(m%60 ? " "+(m%60)+" min" : ""); }
+  function wordStreak(){
+    const days = state.wordStats.days || {}, dayISO = k=>{ const x = new Date(); x.setDate(x.getDate()-k); return iso(x); };
+    const today = days[todayISO()]; let n = 0;
+    for (let k = today && today.games ? 0 : 1; k < 400 && days[dayISO(k)] && days[dayISO(k)].games; k++) n++;
+    return {n, today: !!(today && today.games)};
+  }
+  function renderHome(){
+    const box = $("homeBox"); box.innerHTML = "";
+    const t = todayISO(), hm = nowHM(), d = new Date();
+    // Today: the class on now or next
+    { const b = homeCard(box, "hToday", "Today", "classes", d.toLocaleDateString("en-US",{weekday:"long", day:"numeric", month:"short"}));
+      const br = inBreak(t), list = classesOn(wd(d));
+      if (!state.classes.length) hnote(b, "Add your timetable in Classes and your day shows up here.");
+      else if (br) hline(b, "No classes today — "+br.name, {dot:"var(--ok)"});
+      else if (!list.length) hline(b, "No classes today", {dot:"var(--ok)"});
+      else {
+        const now = list.find(c=>c.start<=hm && hm<c.end), next = list.find(c=>c.start>hm), done = list.filter(c=>c.end<=hm).length;
+        if (now) hline(b, now.name+(now.room ? " · "+now.room : ""), {dot:now.color, pill:["ink","Now · until "+now.end]});
+        if (next) hline(b, next.name+" · "+next.start+(next.room ? " · "+next.room : ""), {dot:next.color, pill:["ok","Next · "+inMins(minsBetween(hm, next.start))]});
+        if (!now && !next) hline(b, "Classes done for today ✓", {dot:"var(--ok)"});
+        hnote(b, cnt(list.length,"class","classes")+" today"+(done ? " · "+done+" done" : ""));
+      }
+    }
+    // Coming up: exams and deadlines in the next 7 days
+    { const open = state.tasks.filter(x=>!x.done).sort((a,b)=>a.due.localeCompare(b.due));
+      if (open.length){
+        const soon = open.filter(x=>daysUntil(x.due)<=7), b = homeCard(box, "hSoon", "Coming up", "classes", "next 7 days");
+        if (!soon.length) hline(b, "Nothing due this week ✓", {dot:"var(--ok)"});
+        soon.slice(0,4).forEach(x=>{ const n = daysUntil(x.due), lv = taskLevel(x);
+          hline(b, (x.type==="exam" ? "Exam: " : "")+x.title, {pill:[lv, n<0 ? "Overdue" : inWords(n)]}); });
+        if (soon.length>4) hnote(b, "and "+(soon.length-4)+" more");
+      }
+    }
+    // Money this month
+    { const m = ym(d), L = LOC(), b = homeCard(box, "hMoney", "Money", "money", monthName(m).split(" ")[0]);
+      const spent = spentLocal(m), bud = state.budgets[m];
+      if (bud>0){
+        const left = bud - spent, lv = levelFor(spent, bud);
+        const big = document.createElement("div"); big.className = "hbig "+lv; big.textContent = left>0 ? fmt(left,L)+" left" : "Out of balance"+(left<0 ? " ("+signed(left,L)+")" : ""); b.appendChild(big);
+        const bar = document.createElement("div"); bar.className = "hbar"; bar.innerHTML = "<i></i>";
+        bar.firstChild.style.cssText = "width:"+Math.max(0, Math.min(100, left/bud*100))+"%;background:var(--"+lv+")"; b.appendChild(bar);
+        hnote(b, fmt(spent,L)+" spent of "+fmt(bud,L)+" · "+Math.round(spent/bud*100)+"%");
+      } else {
+        const big = document.createElement("div"); big.className = "hbig"; big.textContent = fmt(spent,L)+" spent"; b.appendChild(big);
+        hnote(b, "Set a budget in Money to see what’s left.");
+      }
+      const td = state.expenses.filter(e=>e.date===t).reduce((s2,e)=>s2+inCur(e,L),0);
+      if (state.dailyLimit>0){ const dl = dayLevel(td);
+        hline(b, "Today "+fmt(td,L)+" of "+fmt(state.dailyLimit,L), {dot:"var(--"+(dl==="over" ? "bad" : dl||"ok")+")", side: dl==="over" ? "over the limit" : Math.round(td/state.dailyLimit*100)+"%"}); }
+      else if (td>0) hline(b, "Today "+fmt(td,L));
+      const owed = state.expenses.reduce((s2,e)=>s2+conv(owedOf(e), e.cur, L, e.r||rateFor(e.date)),0);
+      const iou = (state.iou||[]).reduce((s2,e)=>s2+conv(e.amount, e.cur, L, e.r||rateFor(e.date)),0);
+      if (owed>0.004) hline(b, "Friends owe you", {side:fmt(owed,L)});
+      if (iou>0.004) hline(b, "You owe friends", {side:fmt(iou,L)});
+    }
+    // Supplies running low
+    { const all = state.supplies||[], low = supLow(), b = homeCard(box, "hSupplies", low.length ? "Running low" : "Supplies", "supplies", low.length ? cnt(low.length,"item","items") : "");
+      if (!all.length) hnote(b, "Keep track of rice, water, soy sauce… and get a reminder before they run out.");
+      else if (!low.length) hline(b, "Everything is stocked ✓ · "+cnt(all.length,"item","items"), {dot:"var(--ok)"});
+      low.slice(0,5).forEach(x=>{ const l = supLevel(x); hline(b, x.name, {pill:[l, supStatus(x)]}); });
+      if (low.length>5) hnote(b, "and "+(low.length-5)+" more");
+      if (low.length) hnote(b, "Tap to see your shopping list.");
+    }
+    // Documents: only when one needs attention
+    { const due = state.docs.filter(x=>x.expiry && daysUntil(x.expiry)<=(x.remind||30)).sort((a,b)=>a.expiry.localeCompare(b.expiry));
+      if (due.length){ const b = homeCard(box, "hDocs", "Documents", "docs");
+        due.slice(0,3).forEach(x=>{ const n = daysUntil(x.expiry); hline(b, x.name, {pill:[docLevel(x), n<0 ? "Expired" : "expires "+inWords(n)]}); });
+        if (due.length>3) hnote(b, "and "+(due.length-3)+" more"); }
+    }
+    // Words: reviews due and the streak
+    if (langWords().length){
+      const b = homeCard(box, "hWords", "Words", "words"), st = wordStreak();
+      if (writeWords().length){ const due = dueWords("mix").length; hline(b, due ? "✍ "+cnt(due,"word","words")+" to review today" : "✍ No writing review due ✓", {dot: due ? "var(--warn)" : "var(--ok)"}); }
+      hline(b, st.n ? "🔥 "+cnt(st.n,"day","days")+" in a row"+(st.today ? "" : " — practise today to keep it") : "Practise today to start a streak");
+    }
+  }
+
+  // ----- More: Supplies, Documents, Help -----
+  function renderMore(att){
+    const box = $("moreBox"); box.innerHTML = "";
+    const low = supLow().length, nd = att.filter(a=>a.tab==="docs").length;
+    const item = (tab, icon, title, sub, badge)=>{
+      const b = document.createElement("button"); b.className = "morebtn"; b.id = "more_"+tab;
+      b.innerHTML = icon+'<span><b></b><small></small></span>'+(badge ? '<span class="badge2">'+badge+'</span>' : "");
+      b.querySelector("b").textContent = title; b.querySelector("small").textContent = sub;
+      b.onclick = ()=>goTab(tab); box.appendChild(b); };
+    const ic = d=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg>';
+    const ns = (state.supplies||[]).length;
+    item("supplies", ic('<path d="M5 8h14l-1.3 11a2 2 0 0 1-2 1.8H8.3a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>'), "Supplies",
+      !ns ? "Rice, water, soy sauce… know before they run out" : low ? cnt(low,"item","items")+" running low · shopping list" : "Everything is stocked · "+cnt(ns,"item","items"), low);
+    item("docs", ic('<path d="M14 2.5H7a2.5 2.5 0 0 0-2.5 2.5v14A2.5 2.5 0 0 0 7 21.5h10a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/>'), "Documents",
+      nd ? cnt(nd,"document needs","documents need")+" attention" : state.docs.length ? cnt(state.docs.length,"document","documents")+" · visa, passport, insurance…" : "Visa, passport, insurance… with expiry reminders", nd);
+    item("help", ic('<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4"/><path d="M5.3 5.3l3.9 3.9M14.8 14.8l3.9 3.9M18.7 5.3l-3.9 3.9M9.2 14.8l-3.9 3.9"/>'), "Help",
+      "Show the driver, emergency numbers, important contacts", 0);
+  }
+
+  // ----- Supplies (owner's idea): things at home that run out -----
+  // {id, t, name, kind:"count"|"level", qty, min, level 0 out · 1 low · 2 half · 3 full, people (1 = just me), cat, lastBuy, lastPrice}
+  const SUP_LEVELS = ["Out","Low","Half","Full"];
+  const SUP_QUICK = [["Drinking water","count",6,2],["Rice","level"],["Eggs","count",10,3],["Cooking oil","level"],["Soy sauce","level"],["Toilet paper","count",6,2],["Washing powder","level"],["Instant noodles","count",5,2]];
+  let supBuy = null;   // {id, where}: the item whose "Bought" step is open, in the shopping list or the full list
+  function supLevel(x){ if (x.kind==="count") return x.qty<=0 ? "bad" : x.qty<=(x.min||0) ? "warn" : "ok"; return x.level<=0 ? "bad" : x.level===1 ? "warn" : "ok"; }
+  function supStatus(x){ return x.kind==="count" ? (x.qty<=0 ? "Out" : x.qty+" left") : SUP_LEVELS[x.level]; }
+  function supLow(){ return (state.supplies||[]).filter(x=>supLevel(x)!=="ok").sort((a,b)=>RANK[supLevel(b)]-RANK[supLevel(a)] || a.name.localeCompare(b.name)); }
+  function sharedLabel(n){ return n>1 ? "shared by "+n+" people" : "just me"; }
+  // after − / + or a level tap: say so when it just went on the shopping list
+  function supChanged(x, before){
+    const now = supLevel(x); save();
+    if (RANK[now] > RANK[before]) toast(now, x.name+(now==="bad" ? ": all gone." : ": running low"+(x.kind==="count" ? " ("+x.qty+" left)." : "."))+" It’s on your shopping list.");
+    render();
+  }
+  function supRow(x, where){
+    const lv = supLevel(x), ed = listEdit.sup && where==="list";
+    const r = document.createElement("div"); r.className = "lrow suprow"+(ed ? " ed" : ""); r.dataset.sup = x.id;
+    r.innerHTML = '<span class="bar3"></span><div class="main"><div></div><small></small><span class="lvlseg" role="group"></span><span class="supacts"></span></div>';
+    r.querySelector(".bar3").style.background = "var(--"+lv+")";
+    r.querySelector(".main div").textContent = x.name;
+    const sm = r.querySelector("small");
+    sm.textContent = x.kind==="count" ? (x.qty<=0 ? "All gone" : x.qty+" left")+" · remind at "+(x.min||0)+" · "+sharedLabel(x.people||1)
+      : SUP_LEVELS[x.level]+" · "+sharedLabel(x.people||1);
+    sm.style.color = lv==="ok" ? "" : "var(--"+lv+"-text)";
+    const seg = r.querySelector(".lvlseg");
+    if (x.kind==="count"){
+      seg.remove();
+      const c = document.createElement("div"); c.className = "supctl";
+      c.innerHTML = '<button aria-label="Used one">−</button><b></b><button aria-label="Got one more">+</button>';
+      c.querySelector("b").textContent = x.qty;
+      const bs = c.querySelectorAll("button");
+      bs[0].onclick = ()=>{ if (x.qty<=0) return; const before = supLevel(x); x.qty--; supChanged(x, before); };
+      bs[1].onclick = ()=>{ const before = supLevel(x); x.qty++; supChanged(x, before); };
+      bs[0].setAttribute("aria-label", "Used one "+x.name); bs[1].setAttribute("aria-label", "One more "+x.name);
+      r.appendChild(c);
+    } else {
+      seg.setAttribute("aria-label", "How much "+x.name+" is left");
+      [3,2,1,0].forEach(v=>{ const b = document.createElement("button"); b.textContent = SUP_LEVELS[v]; b.setAttribute("aria-pressed", x.level===v);
+        b.onclick = ()=>{ if (x.level===v) return; const before = supLevel(x); x.level = v; supChanged(x, before); }; seg.appendChild(b); });
+    }
+    const acts = r.querySelector(".supacts");
+    const buy = document.createElement("button"); buy.className = "link"; buy.textContent = "Bought more"; buy.dataset.buy = x.id;
+    const open = supBuy && supBuy.id===x.id && supBuy.where===where;
+    buy.setAttribute("aria-expanded", !!open);
+    buy.onclick = ()=>{ supBuy = open ? null : {id:x.id, where}; renderSupplies(); };
+    acts.appendChild(buy);
+    if (ed){ const m = r.querySelector(".main div"); const go = ()=>{ formOpen.sup = x.id; supBuy = null; renderSupplies(); };
+      m.setAttribute("role","button"); m.tabIndex = 0; m.style.cursor = "pointer"; m.setAttribute("aria-label","Edit "+x.name);
+      m.onclick = go; m.onkeydown = e=>{ if (e.key==="Enter") go(); }; }
+    return r;
+  }
+  function renderSupplies(){
+    if (!Array.isArray(state.supplies)) state.supplies = [];
+    if (supBuy && !state.supplies.some(x=>x.id===supBuy.id)) supBuy = null;
+    // shopping list: everything low or out
+    const low = supLow();
+    $("shopCard").hidden = !low.length;
+    $("shopCount").textContent = low.length ? cnt(low.length,"thing","things")+" to buy" : "";
+    const sh = $("shopList"); sh.innerHTML = "";
+    low.forEach(x=>{ sh.appendChild(supRow(x, "shop")); if (supBuy && supBuy.id===x.id && supBuy.where==="shop") sh.appendChild(supBuyForm(x)); });
+    // the full list, A to Z so rows don't jump when you tap
+    const host = $("supList"); host.innerHTML = "";
+    paintEdit("supEdit", "sup", state.supplies.length, host);
+    if (!state.supplies.length) host.insertAdjacentHTML("beforeend", '<p class="empty" style="padding:10px 0 6px">Nothing yet. Add the things you buy again and again:</p>');
+    if (!formOpen.sup){
+      const q = document.createElement("div"); q.className = "quick";
+      SUP_QUICK.filter(([n])=>!state.supplies.some(x=>x.name.toLowerCase()===n.toLowerCase())).forEach(([n])=>{
+        const b = document.createElement("button"); b.textContent = "+ "+n; b.onclick = ()=>{ formOpen.sup = "new:"+n; supBuy = null; renderSupplies(); }; q.appendChild(b); });
+      if (q.children.length) host.appendChild(q);
+    }
+    [...state.supplies].sort((a,b)=>a.name.localeCompare(b.name)).forEach(x=>{
+      host.appendChild(supRow(x, "list"));
+      if (supBuy && supBuy.id===x.id && supBuy.where==="list") host.appendChild(supBuyForm(x));
+    });
+    renderSupForm();
+    renderHelp();
+  }
+  // "Bought more": fill the stock up and, if wanted, add the cost to spending (alone, or shared with people you live with)
+  function supBuyForm(x){
+    const L = LOC(), f = document.createElement("div"); f.className = "form"; f.id = "supBuyForm";
+    f.innerHTML = (x.kind==="count" ? '<label for="sbQty">How many did you buy?</label><input id="sbQty" type="text" inputmode="numeric" autocomplete="off">'
+        : '<p class="sectionnote" style="margin:0">It goes back to <b>Full</b>.</p>')+
+      '<label class="check"><input type="checkbox" id="sbSpend">Add the cost to my spending</label>'+
+      '<div id="sbMoney"><label for="sbPrice">How much did it cost? ('+L+')</label><input id="sbPrice" type="text" inputmode="decimal" autocomplete="off" data-calc="1">'+
+        '<div class="subl">Who is it for?</div><div class="stepper" id="sbPeople"><button aria-label="Fewer people">−</button><span></span><button aria-label="More people">+</button></div>'+
+        '<div id="sbPaidWrap"><div class="subl">Who paid?</div><div class="modes" role="group" aria-label="Who paid" style="margin-top:0"><button data-sbpaid="me">I paid</button><button data-sbpaid="other">A friend paid</button></div></div>'+
+        '<p class="sectionnote" id="sbNote" style="margin-top:10px"></p></div>'+
+      '<div class="err" id="sbErr"></div><div class="btns"><button class="btn-yes" id="sbYes">Save</button><button class="secondary" id="sbNo">Cancel</button></div>';
+    const q = sel=>f.querySelector(sel);
+    let people = x.people||1, paid = x.lastPaid==="other" ? "other" : "me";
+    if (x.kind==="count") q("#sbQty").value = x.lastBuy || "";
+    q("#sbSpend").checked = x.spend!==false;
+    q("#sbPrice").value = x.lastPrice || "";
+    const paint = ()=>{
+      const on = q("#sbSpend").checked, price = parseNum(q("#sbPrice").value);
+      q("#sbMoney").hidden = !on;
+      q("#sbPeople span").textContent = people>1 ? "Shared by "+people : "Just me";
+      q("#sbPaidWrap").hidden = people<2;
+      f.querySelectorAll("[data-sbpaid]").forEach(b=>b.setAttribute("aria-pressed", b.dataset.sbpaid===paid));
+      const share = price>0 ? round2(price/people) : 0, P = n=>fmt(n,L);
+      q("#sbNote").textContent = !(price>0) ? "" : people<2 ? P(price)+" is added to your spending today."
+        : paid==="me" ? "You paid "+P(price)+" for "+people+" people. "+P(price)+" comes off your balance, and your friends owe you "+P(round2(price-share))+" (it shows in Friends owe you until they pay you back). Your share is "+P(share)+"."
+        : "A friend paid. Your share, "+P(share)+", waits in You owe friends and comes off your balance when you pay them back.";
+    };
+    q("#sbSpend").onchange = paint; q("#sbPrice").addEventListener("input", ()=>{ q("#sbErr").textContent = ""; paint(); });
+    const st = q("#sbPeople").querySelectorAll("button");
+    st[0].onclick = ()=>{ if (people>1){ people--; paint(); } };
+    st[1].onclick = ()=>{ if (people<20){ people++; paint(); } };
+    f.querySelectorAll("[data-sbpaid]").forEach(b=>b.onclick = ()=>{ paid = b.dataset.sbpaid; paint(); });
+    paint();
+    q("#sbNo").onclick = ()=>{ supBuy = null; renderSupplies(); };
+    q("#sbYes").onclick = ()=>{
+      const n = x.kind==="count" ? parseNum(q("#sbQty").value) : 0;
+      if (x.kind==="count" && !(n>=1 && Number.isInteger(n))){ q("#sbErr").textContent = "Enter how many you bought, like 6."; return; }
+      const spend = q("#sbSpend").checked, price = parseNum(q("#sbPrice").value);
+      if (spend && !(price>0)){ q("#sbErr").textContent = "Enter what it cost, or untick “Add the cost to my spending”."; return; }
+      if (x.kind==="count"){ x.qty = (x.qty||0) + n; x.lastBuy = n; } else x.level = 3;
+      x.spend = spend; x.people = people;
+      let msg = x.name+": "+(x.kind==="count" ? x.qty+" now." : "full again.");
+      if (spend){
+        x.lastPrice = round2(price); x.lastPaid = people>1 ? paid : "me";
+        const date = todayISO(), m = date.slice(0,7), before = spentLocal(m);
+        const e = {id:uid(), t:Date.now(), amount: people>1 ? round2(price/people) : round2(price), cur:L, desc:x.name, cat:x.cat||"food", date, r:rateFor(date), supply:x.id};
+        if (people>1) e.split = {total:round2(price), paidBy: paid, items:[{name:x.name, price:round2(price), people}]};
+        if (people>1 && paid==="other"){ state.iou.push(e); msg += " You owe "+fmt(e.amount,L)+" — it’s in You owe friends."; supBuy = null; save(); render(); toast("ok", msg); return; }
+        state.expenses.push(e);
+        msg += people>1 ? " "+fmt(price,L)+" added to spending; friends owe you "+fmt(owedOf(e),L)+"." : " "+fmt(price,L)+" added to your spending.";
+        supBuy = null; save([m]); render(); toast("ok", msg);
+        setTimeout(()=>checkCrossing(m, before), 2500);
+        return;
+      }
+      supBuy = null; save(); render(); toast("ok", msg);
+    };
+    return f;
+  }
+  function renderSupForm(){
+    const host = $("supForm"); host.innerHTML = "";
+    $("supNew").hidden = !!formOpen.sup;
+    if (!formOpen.sup) return;
+    const editing = state.supplies.find(x=>x.id===formOpen.sup);
+    const preset = String(formOpen.sup).startsWith("new:") ? formOpen.sup.slice(4) : "";
+    const qk = SUP_QUICK.find(([n])=>n===preset);
+    const x = editing || {name:preset, kind: qk ? qk[1] : "count", qty: qk && qk[2]!=null ? qk[2] : 0, min: qk && qk[3]!=null ? qk[3] : 1, level:3, people:1, cat: ["Toilet paper","Washing powder"].includes(preset) ? "shopping" : "food"};
+    let kind = x.kind, people = x.people||1, level = x.level;
+    const f = document.createElement("div"); f.className = "form";
+    f.innerHTML = '<div class="grid"><div class="full"><label for="suName">What is it?</label><input id="suName" type="text" maxlength="40" placeholder="e.g. Soy sauce"></div>'+
+      '<div class="full"><div class="subl" style="margin-top:0">How do you keep track?</div><div class="modes" role="group" aria-label="How to keep track" style="margin-top:0"><button data-sukind="count">Count it</button><button data-sukind="level">Full · Half · Low · Out</button></div></div>'+
+      '<div data-k="count"><label for="suQty">How many do you have now?</label><input id="suQty" type="text" inputmode="numeric" autocomplete="off"></div>'+
+      '<div data-k="count"><label for="suMin">Remind me at (or fewer)</label><input id="suMin" type="text" inputmode="numeric" autocomplete="off"></div>'+
+      '<div class="full" data-k="level"><div class="subl" style="margin-top:0">How much is left now?</div><span class="lvlseg" id="suLevel" role="group" aria-label="How much is left"></span></div>'+
+      '<div><div class="subl" style="margin-top:0">Usually for</div><div class="stepper" id="suPeople"><button aria-label="Fewer people">−</button><span></span><button aria-label="More people">+</button></div></div>'+
+      '<div><label for="suCat">Category (for spending)</label><select id="suCat"></select></div></div>'+
+      '<div class="err" id="suErr"></div><div class="btns"><button class="btn-yes" id="suSave">'+(editing ? "Save changes" : "Add")+'</button><button class="secondary" id="suCancel">Cancel</button>'+
+      (editing ? '<button class="link" id="suDel" style="color:var(--bad-text);margin-left:auto">Delete</button>' : "")+'</div>';
+    host.appendChild(f);
+    const q = sel=>f.querySelector(sel);
+    q("#suName").value = x.name; q("#suQty").value = x.qty||0; q("#suMin").value = x.min||0;
+    q("#suCat").innerHTML = CATS.map(c=>'<option value="'+c.id+'">'+c.name+'</option>').join(""); q("#suCat").value = x.cat||"food";
+    const paint = ()=>{
+      f.querySelectorAll("[data-sukind]").forEach(b=>b.setAttribute("aria-pressed", b.dataset.sukind===kind));
+      f.querySelectorAll("[data-k]").forEach(el=>el.hidden = el.dataset.k!==kind);
+      q("#suPeople span").textContent = people>1 ? "Shared by "+people : "Just me";
+      const seg = q("#suLevel"); seg.innerHTML = "";
+      [3,2,1,0].forEach(v=>{ const b = document.createElement("button"); b.type = "button"; b.textContent = SUP_LEVELS[v]; b.setAttribute("aria-pressed", level===v); b.onclick = ()=>{ level = v; paint(); }; seg.appendChild(b); });
+    };
+    f.querySelectorAll("[data-sukind]").forEach(b=>b.onclick = ()=>{ kind = b.dataset.sukind; paint(); });
+    const st = q("#suPeople").querySelectorAll("button");
+    st[0].onclick = ()=>{ if (people>1){ people--; paint(); } };
+    st[1].onclick = ()=>{ if (people<20){ people++; paint(); } };
+    paint();
+    q("#suCancel").onclick = ()=>{ formOpen.sup = null; delPending = null; renderSupplies(); };
+    if (editing) q("#suDel").onclick = ()=>{
+      if (delPending!=="su"+x.id){ delPending = "su"+x.id; q("#suDel").textContent = "Tap again to delete"; return; }
+      state.supplies = state.supplies.filter(y=>y.id!==x.id); formOpen.sup = null; delPending = null; save(); render(); toast("ok", "Deleted "+x.name+"."); };
+    q("#suSave").onclick = ()=>{
+      const name = q("#suName").value.trim(), qty = parseNum(q("#suQty").value), min = parseNum(q("#suMin").value);
+      if (!name){ q("#suErr").textContent = "Write what it is, like Soy sauce."; return; }
+      if (state.supplies.some(y=>y!==editing && y.name.trim().toLowerCase()===name.toLowerCase())){ q("#suErr").textContent = "“"+name+"” is already in your supplies."; return; }
+      if (kind==="count" && (!(qty>=0) || !Number.isInteger(qty) || !(min>=0) || !Number.isInteger(min))){ q("#suErr").textContent = "Enter whole numbers, like 6 now and remind at 2."; return; }
+      const n = {name, kind, people, cat:q("#suCat").value};
+      if (kind==="count"){ n.qty = qty; n.min = min; } else n.level = level;
+      if (editing) Object.assign(editing, n); else state.supplies.push(Object.assign({id:uid(), t:Date.now()}, n));
+      formOpen.sup = null; delPending = null; save(); render();
+      const it = editing || state.supplies[state.supplies.length-1];
+      toast(supLevel(it)==="ok" ? "ok" : supLevel(it), supLevel(it)==="ok" ? (editing ? "Saved." : "Added "+name+".") : name+" is on your shopping list.");
+    };
   }
 
   // ----- Today -----
@@ -5033,7 +5418,11 @@ button.dfield{padding:0 12px;color:var(--ink)}
   }
 
   // ----- wiring -----
-  document.querySelectorAll(".bottomnav [data-tab]").forEach(b=>b.onclick=()=>{ mainTab=b.dataset.tab; formOpen={}; renewing=null; delPending=null; ttEdit=false; Object.keys(listEdit).forEach(k=>listEdit[k]=false); langPicking=false; wordsAll=false; game=null; wordKind=null; manageOpen=false; topicAct=null; wordSel.clear(); payback=null; render(); window.scrollTo(0,0); });
+  // switching page closes every open form and edit mode, so nothing is changed by accident
+  function goTab(tab){ mainTab = tab; formOpen={}; renewing=null; delPending=null; ttEdit=false; Object.keys(listEdit).forEach(k=>listEdit[k]=false); langPicking=false; wordsAll=false; game=null; wordKind=null; manageOpen=false; topicAct=null; wordSel.clear(); payback=null; render(); window.scrollTo(0,0); supBuy=null; }
+  document.querySelectorAll(".bottomnav [data-tab]").forEach(b=>b.onclick=()=>goTab(b.dataset.tab));
+  document.querySelectorAll("[data-backmore]").forEach(b=>b.onclick=()=>goTab("more"));
+  $("supNew").onclick = ()=>{ formOpen.sup = "new:"; renderSupplies(); };
   $("classNew").onclick = ()=>{ formOpen.class="new"; renderClassForm(); };
   $("ttEditBtn").onclick = ()=>{ ttEdit = !ttEdit; if (!ttEdit){ formOpen.class=null; delPending=null; } renderTimetable(); if (!ttEdit) toast("ok","Timetable saved."); };
   document.querySelectorAll("[data-tt]").forEach(b=>b.onclick=()=>{ ttView=b.dataset.tt; renderTimetable(); });
@@ -5053,7 +5442,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
   $("wordDown").onclick = downloadWords;
   $("wordFileIn").addEventListener("change", ()=>{ const f = $("wordFileIn").files && $("wordFileIn").files[0]; $("wordFileIn").value = ""; if (f) readWordFile(f); });
   $("gameClose").onclick = ()=>{ game = null; renderWords(); };
-  [["spendEdit","spend",()=>render()],["wordEdit","word",()=>renderWords()],["taskEdit","task",()=>renderTasks()],["breakEdit","brk",()=>renderBreaks()],["docEdit","doc",()=>renderDocs()],["cardEdit","card",()=>renderCards()],["contactEdit","contact",()=>renderContacts()]].forEach(([id,k,draw])=>{
+  [["spendEdit","spend",()=>render()],["wordEdit","word",()=>renderWords()],["taskEdit","task",()=>renderTasks()],["breakEdit","brk",()=>renderBreaks()],["docEdit","doc",()=>renderDocs()],["cardEdit","card",()=>renderCards()],["contactEdit","contact",()=>renderContacts()],["supEdit","sup",()=>{ supBuy = null; renderSupplies(); }]].forEach(([id,k,draw])=>{
     $(id).onclick = ()=>{ listEdit[k] = !listEdit[k]; if (!listEdit[k]){ formOpen[k]=null; delPending=null; } draw(); };
   });
   document.addEventListener("keydown", e=>{
@@ -5216,6 +5605,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
     ["classes", "Classes", ()=>cnt(state.classes.length,"class","classes")+", "+cnt(state.tasks.length,"deadline","deadlines")+", "+cnt(state.breaks.length,"holiday","holidays")],
     ["words", "Words & phrases", ()=>cnt(state.words.length,"word or phrase","words and phrases")],
     ["docs", "Documents", ()=>cnt(state.docs.length,"document","documents")+" and "+cnt(state.docs.reduce((s,d)=>s+(d.photos||[]).length,0),"photo","photos")],
+    ["supplies", "Supplies", ()=>cnt((state.supplies||[]).length,"item","items")],
     ["help", "Driver cards & contacts", ()=>cnt(state.cards.length,"card","cards")+", "+cnt(state.contacts.length,"contact","contacts")],
     ["profile", "Name & picture", ()=>profile.name || (profile.photo ? "Your picture" : "Not set")]
   ];
@@ -5262,7 +5652,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       state = blankState(); entryCur = LOC();
       profile = {name:"", photo:"", updatedAt:0};
       try{ localStorage.removeItem("cn-spending"); localStorage.removeItem("cn-spending-profile"); }catch(e){}
-      mainTab = "money"; page = "home"; viewMonth = ym(new Date()); applyTheme();
+      mainTab = "home"; page = "home"; viewMonth = ym(new Date()); applyTheme();
     } else {
       if (has("money")){
         spendPhotoIds().forEach(id=>photoDel(id));
@@ -5275,6 +5665,7 @@ button.dfield{padding:0 12px;color:var(--ink)}
       if (has("words")){ state.words = []; state.wordLang = null; state.wordStats = {days:{}, miss:{}}; state.hiddenTopics = []; state.write = {}; state.writeAll = null; }
       if (has("docs")){ state.docs.forEach(d=>(d.photos||[]).forEach(id=>photoDel(id))); state.docs = []; }
       if (has("help")){ state.cards = []; state.contacts = []; }
+      if (has("supplies")){ state.supplies = []; }
       if (has("profile")){ profile = {name:"", photo:"", updatedAt:0}; saveProfile(); }
       save();
     }
