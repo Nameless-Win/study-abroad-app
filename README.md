@@ -10,6 +10,10 @@ Watch the 1½-minute video (Android and iPhone, English captions):
 
 <a href="https://nameless-win.github.io/study-abroad-app/install/"><img src="install/poster.jpg" alt="Install the app on your phone: tap to watch the video" width="300"></a>
 
+https://github.com/user-attachments/assets/a3e7fa7c-f411-43c7-84e1-9cc7025a9d4b
+
+
+
 **[▶ Watch the video and read the steps](https://nameless-win.github.io/study-abroad-app/install/)** · [Download the video (MP4)](install/install.mp4)
 
 - **Android (Chrome):** open the link → tap **⋮** → **Install app** (or **Add to Home screen**) → **Install**.
