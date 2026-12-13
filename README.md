@@ -30,6 +30,8 @@ A 2-minute video of the word games: how to get a word list, start a game, and pl
 
 <a href="https://nameless-win.github.io/study-abroad-app/word-lists/#games"><img src="install/games-poster.jpg" alt="The word games: tap to watch the video" width="300"></a>
 
+
+
 **[▶ Watch the games video](https://nameless-win.github.io/study-abroad-app/word-lists/#games)** · [Download the video (MP4)](install/games.mp4)
 
 ## What's inside
