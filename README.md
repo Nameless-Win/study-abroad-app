@@ -1,3 +1,7 @@
+
+
+
+
 # Studying Abroad
 
 A free companion app for international students. It works offline, needs no account, and keeps everything on your own phone.
@@ -9,7 +13,7 @@ A free companion app for international students. It works offline, needs no acco
 Watch the 1½-minute video (Android and iPhone):
 
 
-https://github.com/user-attachments/assets/a3e7fa7c-f411-43c7-84e1-9cc7025a9d4b
+https://github.com/user-attachments/assets/058f8b9b-cca3-4946-bf95-c6daa733c76d
 
 
 
