@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-12-13T15:40:27+00:00",
+ "exportedAt": "2026-12-19T13:49:28+00:00",
  "words": [
   {
    "lang": "zh",
@@ -1574,15 +1574,6 @@
   {
    "lang": "zh",
    "kind": "word",
-   "text": "旅游",
-   "pron": "lǚyóu",
-   "meaning": "Travel / tourism (我喜欢去旅游 = I like travelling)",
-   "topic": "Travel",
-   "note": "ท่องเที่ยว (我喜欢去旅游 = ฉันชอบไปเที่ยว)"
-  },
-  {
-   "lang": "zh",
-   "kind": "word",
    "text": "护照",
    "pron": "hùzhào",
    "meaning": "Passport (请出示护照 = please show your passport)",
@@ -1714,6 +1705,15 @@
    "meaning": "Guesthouse / small hotel (这家旅馆很便宜 = this guesthouse is cheap)",
    "topic": "Travel",
    "note": "เกสต์เฮาส์, โรงแรมเล็ก (这家旅馆很便宜 = เกสต์เฮาส์นี้ราคาถูก)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "景点",
+   "pron": "jǐngdiǎn",
+   "meaning": "Tourist attraction (这个景点很有名 = this tourist attraction is famous)",
+   "topic": "Travel",
+   "note": "สถานที่ท่องเที่ยว (这个景点很有名 = สถานที่ท่องเที่ยวนี้มีชื่อเสียงมาก)"
   },
   {
    "lang": "zh",
@@ -2258,15 +2258,6 @@
   {
    "lang": "zh",
    "kind": "word",
-   "text": "打篮球",
-   "pron": "dǎ lánqiú",
-   "meaning": "Play basketball (他喜欢打篮球 = he likes playing basketball)",
-   "topic": "Hobbies",
-   "note": "เล่นบาสเกตบอล (他喜欢打篮球 = เขาชอบเล่นบาสเกตบอล)"
-  },
-  {
-   "lang": "zh",
-   "kind": "word",
    "text": "画画",
    "pron": "huàhuà",
    "meaning": "Draw / paint (她画画画得很好 = she draws very well)",
@@ -2362,6 +2353,15 @@
    "meaning": "Play the piano (她会弹钢琴 = she can play the piano)",
    "topic": "Hobbies",
    "note": "เล่นเปียโน (她会弹钢琴 = เธอเล่นเปียโนเป็น)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "打乒乓球",
+   "pron": "dǎ pīngpāngqiú",
+   "meaning": "Play table tennis (我们一起打乒乓球吧 = let's play table tennis together)",
+   "topic": "Hobbies",
+   "note": "เล่นปิงปอง (我们一起打乒乓球吧 = เรามาเล่นปิงปองด้วยกันเถอะ)"
   },
   {
    "lang": "zh",

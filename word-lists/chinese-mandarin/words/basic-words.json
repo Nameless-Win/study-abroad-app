@@ -3,7 +3,7 @@
  "version": 1,
  "lang": "zh",
  "language": "Chinese (Mandarin)",
- "exportedAt": "2026-12-13T15:40:27+00:00",
+ "exportedAt": "2026-12-19T13:49:28+00:00",
  "words": [
   {
    "lang": "zh",
@@ -2429,6 +2429,15 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "公共汽车",
+   "pron": "gōnggòng qìchē",
+   "meaning": "Bus (我坐公共汽车去学校 = I take the bus to school)",
+   "topic": "Transport",
+   "note": "รถเมล์, รถประจำทาง (我坐公共汽车去学校 = ฉันนั่งรถเมล์ไปโรงเรียน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "老师",
    "pron": "lǎoshī",
    "meaning": "Teacher (王老师好！ = hello, Teacher Wang!)",
@@ -4283,6 +4292,33 @@
   {
    "lang": "zh",
    "kind": "word",
+   "text": "骑",
+   "pron": "qí",
+   "meaning": "To ride (a bike, horse…) (我骑自行车去上课 = I ride a bike to class)",
+   "topic": "Actions",
+   "note": "ขี่ (我骑自行车去上课 = ฉันขี่จักรยานไปเรียน)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "打篮球",
+   "pron": "dǎ lánqiú",
+   "meaning": "Play basketball (他喜欢打篮球 = he likes playing basketball)",
+   "topic": "Actions",
+   "note": "เล่นบาสเกตบอล (他喜欢打篮球 = เขาชอบเล่นบาสเกตบอล)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "旅游",
+   "pron": "lǚyóu",
+   "meaning": "Travel / tourism (我喜欢去旅游 = I like travelling)",
+   "topic": "Actions",
+   "note": "ท่องเที่ยว (我喜欢去旅游 = ฉันชอบไปเที่ยว)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
    "text": "漂亮",
    "pron": "piàoliang",
    "meaning": "Beautiful / pretty (这件衣服很漂亮 = these clothes are pretty)",
@@ -5611,6 +5647,15 @@
    "meaning": "Towel (别忘了带毛巾 = don't forget your towel)",
    "topic": "Things",
    "note": "ผ้าขนหนู (别忘了带毛巾 = อย่าลืมเอาผ้าเช็ดตัวไปด้วย)"
+  },
+  {
+   "lang": "zh",
+   "kind": "word",
+   "text": "足球",
+   "pron": "zúqiú",
+   "meaning": "Football / soccer (你喜欢足球吗？ = do you like football?)",
+   "topic": "Things",
+   "note": "ฟุตบอล (你喜欢足球吗？ = คุณชอบฟุตบอลไหม)"
   },
   {
    "lang": "zh",
